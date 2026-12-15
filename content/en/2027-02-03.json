@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-03",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Have Seasons? 🌸☀️🍂❄️ | Wonder Buddies #shorts",
+ "description": "Why do we have seasons? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "seasons for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we have seasons?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we have seasons?",
+   "show": [
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Our Earth is a little tilted, like it's leaning to one side.",
+   "show": [
+    "globe showing europe-africa",
+    "upside-down face"
+   ]
+  },
+  {
+   "say": "As Earth travels around the sun, different parts lean closer to the sun.",
+   "show": [
+    "sun",
+    "globe showing americas"
+   ]
+  },
+  {
+   "say": "When your part leans toward the sun, it's summer!",
+   "show": [
+    "sun",
+    "beach with umbrella"
+   ],
+   "big": "SUMMER!"
+  },
+  {
+   "say": "When it leans away, it's winter. Spring and fall are in between.",
+   "show": [
+    "snowflake",
+    "fallen leaf"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

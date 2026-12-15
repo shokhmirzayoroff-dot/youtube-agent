@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-28",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Is a Comet? ☄️ | Wonder Buddies #shorts",
+ "description": "What is a comet? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "comets for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is a comet?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is a comet?",
+   "show": [
+    "comet"
+   ]
+  },
+  {
+   "say": "A comet is like a giant dirty snowball in space.",
+   "show": [
+    "comet",
+    "snowflake"
+   ],
+   "big": "SPACE SNOWBALL"
+  },
+  {
+   "say": "It's made of ice, dust, and rock.",
+   "show": [
+    "ice",
+    "rock"
+   ]
+  },
+  {
+   "say": "When it gets close to the sun, it warms up and grows a long glowing tail.",
+   "show": [
+    "comet",
+    "sun"
+   ]
+  },
+  {
+   "say": "The tail always points away from the sun!",
+   "show": [
+    "comet",
+    "right arrow"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

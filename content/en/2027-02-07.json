@@ -1,0 +1,68 @@
+{
+ "date": "2027-02-07",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Are Shooting Stars? 🌠 | Wonder Buddies #shorts",
+ "description": "What are shooting stars? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "shooting stars for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What are shooting stars?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What are shooting stars?",
+   "show": [
+    "shooting star"
+   ]
+  },
+  {
+   "say": "Shooting stars aren't really stars!",
+   "show": [
+    "shooting star",
+    "cross mark"
+   ],
+   "big": "NOT STARS!"
+  },
+  {
+   "say": "They're little space rocks zooming into our air.",
+   "show": [
+    "rock",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "They go so fast that they heat up and glow.",
+   "show": [
+    "fire",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Most are smaller than a pebble, and they burn up high in the sky.",
+   "show": [
+    "rock",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "On some nights, called meteor showers, you can see lots of them. Make a wish!",
+   "show": [
+    "shooting star",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

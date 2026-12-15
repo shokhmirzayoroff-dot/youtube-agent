@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-26",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Is a Spider an Insect? 🕷️ | Wonder Buddies #shorts",
+ "description": "Is a spider an insect? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "spiders for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Is a spider an insect?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Is a spider an insect?",
+   "show": [
+    "spider"
+   ]
+  },
+  {
+   "say": "No! Insects have six legs, but spiders have eight.",
+   "show": [
+    "spider",
+    "bug"
+   ],
+   "big": "8 LEGS"
+  },
+  {
+   "say": "Most spiders have eight eyes too!",
+   "show": [
+    "spider",
+    "eye"
+   ]
+  },
+  {
+   "say": "Spider silk is very, very strong for how thin it is.",
+   "show": [
+    "spider web",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Many spiders help us by eating pesky flies and mosquitoes.",
+   "show": [
+    "spider",
+    "mosquito"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

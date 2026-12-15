@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-21",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Do'st boshga, dushman oyoqqa qaraydi: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Do'st boshga, dushman oyoqqa qaraydi\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Do'st boshga, dushman oyoqqa qaraydi!",
+   "show": [
+    "people hugging",
+    "eye"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Haqiqiy do'st yaxshi tomoningizni ko'radi, yomon niyatli odam esa faqat kamchilik qidiradi.",
+   "show": [
+    "eye",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Shuning uchun sizni qo'llab-quvvatlaydigan do'stlarni qadrlang.",
+   "show": [
+    "handshake",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Esda tuting: Do'st boshga, dushman oyoqqa qaraydi!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

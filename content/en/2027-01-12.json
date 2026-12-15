@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-12",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We See Lightning Before Thunder? ⚡ | Wonder Buddies #shorts",
+ "description": "Why do we see lightning before we hear thunder? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "lightning and thunder for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we see lightning before we hear thunder?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we see lightning before we hear thunder?",
+   "show": [
+    "cloud with lightning"
+   ]
+  },
+  {
+   "say": "Lightning is a giant spark of electricity in the sky.",
+   "show": [
+    "high voltage",
+    "cloud"
+   ]
+  },
+  {
+   "say": "Its heat makes the air burst out super fast. That makes the boom we call thunder!",
+   "show": [
+    "collision",
+    "speaker high volume"
+   ],
+   "big": "BOOM!"
+  },
+  {
+   "say": "Light travels much faster than sound. So we see the flash first.",
+   "show": [
+    "eye",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Then the sound of thunder reaches our ears a little later.",
+   "show": [
+    "ear",
+    "hourglass not done"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

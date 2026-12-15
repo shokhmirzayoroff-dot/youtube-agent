@@ -1,0 +1,60 @@
+{
+ "date": "2027-03-18",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yetti o'lchab, bir kes: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Yetti o'lchab, bir kes\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Yetti o'lchab, bir kes!",
+   "show": [
+    "scissors",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Muhim qaror qabul qilishdan oldin yaxshilab o'ylab ko'ring.",
+   "show": [
+    "straight ruler",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Qimmat narsa sotib olishdan oldin narxlarni solishtirsangiz, keyin afsuslanmaysiz.",
+   "show": [
+    "thinking face",
+    "money bag"
+   ]
+  },
+  {
+   "say": "Esda tuting: Yetti o'lchab, bir kes!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

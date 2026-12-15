@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-03",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Venerada bir kun bir yildan uzun! 🪐 #shorts",
+ "description": "Venerada bir kun bir yildan uzun! 🪐\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "venera",
+  "kosmos",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: Venerada bir kun bir yildan uzunroq!",
+   "show": [
+    "ringed planet"
+   ]
+  },
+  {
+   "say": "Venera o'z o'qi atrofida juda sekin aylanadi. Bir aylanish Yerning ikki yuz qirqdan ortiq kuniga teng.",
+   "show": [
+    "repeat button",
+    "calendar"
+   ],
+   "big": "243 KUN"
+  },
+  {
+   "say": "Quyosh atrofini esa u ikki yuz yigirma besh kunda aylanib chiqadi.",
+   "show": [
+    "sun",
+    "calendar"
+   ],
+   "big": "225 KUN"
+  },
+  {
+   "say": "Bundan tashqari, Venerada Quyosh g'arbdan chiqib, sharqdan botadi!",
+   "show": [
+    "sunrise",
+    "upside-down face"
+   ]
+  },
+  {
+   "say": "Venera Quyosh tizimidagi eng issiq sayyora hamdir.",
+   "show": [
+    "fire",
+    "thermometer"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

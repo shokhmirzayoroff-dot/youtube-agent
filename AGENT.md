@@ -7,7 +7,7 @@ script into a video at 16:00 Tashkent and YouTube publishes it at 18:00 Tashkent
 ## Steps
 
 1. Work in this repository on `main` (pull first).
-2. Find the dates: the 7 days after the newest file in `content/uz/` (and the same for `content/en/`).
+2. Find the dates: the 7 days after the newest file in `content/uz/` (and the same for `content/en/`). Scripts are written months ahead, so this extends the buffer; that is expected.
    Never overwrite an existing file. If today's or tomorrow's file is missing, write those first.
 3. Read `content/topics.md` and pick topics that are **not** in it.
 4. Write one JSON file per channel per day, following the calendar and rules below.

@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-20",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Volcanoes Erupt? 🌋 | Wonder Buddies #shorts",
+ "description": "How do volcanoes erupt? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "volcanoes for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do volcanoes erupt?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do volcanoes erupt?",
+   "show": [
+    "volcano"
+   ]
+  },
+  {
+   "say": "Deep under the ground, it's so hot that rocks melt. This is called magma.",
+   "show": [
+    "fire",
+    "rock"
+   ]
+  },
+  {
+   "say": "Magma is lighter than the rocks around it, so it slowly pushes up.",
+   "show": [
+    "up arrow",
+    "volcano"
+   ]
+  },
+  {
+   "say": "When the pressure gets too big, the volcano erupts!",
+   "show": [
+    "volcano",
+    "collision"
+   ],
+   "big": "ERUPT!"
+  },
+  {
+   "say": "When magma comes out of the ground, we call it lava.",
+   "show": [
+    "volcano",
+    "fire"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

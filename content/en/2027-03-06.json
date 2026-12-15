@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-06",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Solar Panels Work? ☀️ | Wonder Buddies #shorts",
+ "description": "How can sunlight make electricity? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "solar panels for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How can sunlight make electricity?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How can sunlight make electricity?",
+   "show": [
+    "sun"
+   ]
+  },
+  {
+   "say": "Solar panels are special flat panels that catch sunlight.",
+   "show": [
+    "sun",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "When sunlight hits them, they make electricity!",
+   "show": [
+    "high voltage",
+    "sun"
+   ],
+   "big": "SUN POWER!"
+  },
+  {
+   "say": "That electricity can light up houses and charge cars.",
+   "show": [
+    "house",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Sunlight is free, clean, and helps our planet.",
+   "show": [
+    "globe showing europe-africa",
+    "green heart"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

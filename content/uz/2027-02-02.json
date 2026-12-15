@@ -1,0 +1,70 @@
+{
+ "date": "2027-02-02",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Call it a day — inglizcha ibora 🌇 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Call it a day\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "call it a day",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Call it a day.",
+   "show": [
+    "briefcase"
+   ],
+   "big": "CALL IT A DAY",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: buni kun deb atamoq. Ma'nosi esa: bugungi ishni shu yerda tugatish!",
+   "show": [
+    "briefcase",
+    "sunset"
+   ]
+  },
+  {
+   "say": "Uzoq ishlab charchagan bo'lsangiz, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "briefcase"
+   ]
+  },
+  {
+   "say": "We worked hard today. Let's call it a day.",
+   "show": [
+    "sunset",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Bugun yaxshi ishladik. Shu yerda tugataylik.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

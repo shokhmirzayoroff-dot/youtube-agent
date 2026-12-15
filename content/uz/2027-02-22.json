@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-22",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Umrimizning uchdan biri uyquda o'tadi! 😴 #shorts",
+ "description": "Umrimizning uchdan biri uyquda o'tadi! 😴\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "uyqu",
+  "salomatlik",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Uyqu haqida qiziqarli faktlar!",
+   "show": [
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "Inson umrining taxminan uchdan bir qismini uxlab o'tkazadi.",
+   "show": [
+    "sleeping face",
+    "calendar"
+   ],
+   "big": "UMRNING 1/3"
+  },
+  {
+   "say": "Uyqu paytida miya kun davomida o'rganganlarimizni tartibga solib, xotirada saqlaydi.",
+   "show": [
+    "brain",
+    "books"
+   ]
+  },
+  {
+   "say": "Tushlarimizning ko'pi uyquning ko'z tez harakatlanadigan bosqichida ko'riladi.",
+   "show": [
+    "eye",
+    "thought balloon"
+   ]
+  },
+  {
+   "say": "Kattalarga har kecha yetti-to'qqiz soat uyqu tavsiya qilinadi.",
+   "show": [
+    "alarm clock",
+    "bed"
+   ],
+   "big": "7-9 SOAT"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

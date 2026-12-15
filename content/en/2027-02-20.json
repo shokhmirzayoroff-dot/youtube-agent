@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-20",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Trains Stay on the Track? 🚆 | Wonder Buddies #shorts",
+ "description": "How do trains stay on the tracks? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do trains work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do trains stay on the tracks?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do trains stay on the tracks?",
+   "show": [
+    "train"
+   ]
+  },
+  {
+   "say": "Train wheels have a special lip on the inside edge.",
+   "show": [
+    "train",
+    "gear"
+   ]
+  },
+  {
+   "say": "The lip keeps the wheels sitting right on the rails.",
+   "show": [
+    "railway track",
+    "train"
+   ]
+  },
+  {
+   "say": "Many trains use electric motors to zoom along.",
+   "show": [
+    "high voltage",
+    "train"
+   ]
+  },
+  {
+   "say": "Some fast trains can go much faster than cars!",
+   "show": [
+    "train",
+    "dashing away"
+   ],
+   "big": "ZOOM!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

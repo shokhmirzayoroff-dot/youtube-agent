@@ -1,0 +1,60 @@
+{
+ "date": "2027-03-11",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Vaqting ketdi — baxting ketdi: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Vaqting ketdi — baxting ketdi\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Vaqting ketdi — baxting ketdi!",
+   "show": [
+    "hourglass done",
+    "four leaf clover"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Vaqt qaytib kelmaydi, shuning uchun uni bekorga sarflamang.",
+   "show": [
+    "four leaf clover",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Telefonda soatlab vaqt o'tkazish o'rniga, foydali ish qilsangiz, kelajagingiz yorqin bo'ladi.",
+   "show": [
+    "mobile phone",
+    "alarm clock"
+   ]
+  },
+  {
+   "say": "Esda tuting: Vaqting ketdi — baxting ketdi!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

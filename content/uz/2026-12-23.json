@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-23",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Amir Temur haqida 4 ta qiziq fakt ⚔️ #shorts",
+ "description": "Amir Temur haqida 4 ta qiziq fakt ⚔️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "amir temur",
+  "tarix",
+  "temuriylar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Sohibqiron Amir Temur haqida qiziqarli faktlar!",
+   "show": [
+    "crown",
+    "crossed swords"
+   ]
+  },
+  {
+   "say": "Amir Temur bir ming uch yuz o'ttiz oltinchi yilda Kesh, ya'ni hozirgi Shahrisabz yaqinida tug'ilgan.",
+   "show": [
+    "calendar",
+    "castle"
+   ],
+   "big": "1336"
+  },
+  {
+   "say": "U Samarqandni o'z davlatining poytaxti qilib, uni dunyoning eng go'zal shaharlaridan biriga aylantirgan.",
+   "show": [
+    "mosque",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Shahrisabzdagi ulkan Oqsaroy saroyining qoldiqlari bugun ham saqlanib qolgan.",
+   "show": [
+    "classical building"
+   ]
+  },
+  {
+   "say": "Temur shaxmatni juda yaxshi ko'rgan. Uning nomi bilan kattaroq taxtali Temur shaxmati ham ma'lum.",
+   "show": [
+    "chess pawn",
+    "crown"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

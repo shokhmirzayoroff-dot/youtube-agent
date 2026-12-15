@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-07",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Mehnatning tagi — rohat: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Mehnatning tagi — rohat\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Mehnatning tagi — rohat!",
+   "show": [
+    "seedling",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Bugun qilgan mehnatingiz ertaga sizga rohat va quvonch keltiradi.",
+   "show": [
+    "flexed biceps",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Dehqon bahorda yerni ekib, kuzda mo'l hosil yig'adi.",
+   "show": [
+    "sheaf of rice",
+    "smiling face with smiling eyes"
+   ]
+  },
+  {
+   "say": "Esda tuting: Mehnatning tagi — rohat!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

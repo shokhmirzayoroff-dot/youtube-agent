@@ -1,0 +1,59 @@
+{
+ "date": "2027-01-11",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yer — ulkan magnit! 🧲 Kompas nega shimolni ko'rsatadi? #shorts",
+ "description": "Yer — ulkan magnit! 🧲 Kompas nega shimolni ko'rsatadi?\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "magnit",
+  "kompas",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Yerimiz aslida ulkan magnit ekanini bilasizmi?",
+   "show": [
+    "magnet",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Shuning uchun kompas strelkasi doim shimol tomonni ko'rsatadi.",
+   "show": [
+    "compass"
+   ]
+  },
+  {
+   "say": "Ba'zi qushlar Yerning magnit maydonini sezib, minglab kilometr yo'lni adashmay topadi.",
+   "show": [
+    "bird",
+    "compass"
+   ]
+  },
+  {
+   "say": "Qutb yog'dusi ham shu magnit maydon tufayli paydo bo'ladi. Quyoshdan kelgan zarralar osmonni yashil rangda yoritadi.",
+   "show": [
+    "milky way",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Bu magnit maydon bizni Quyoshning zararli zarralaridan himoya qiladi!",
+   "show": [
+    "shield",
+    "sun"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

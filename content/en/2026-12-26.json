@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-26",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Does a Fridge Keep Food Cold? 🧊 | Wonder Buddies #shorts",
+ "description": "How does a fridge keep food cold? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how does a fridge work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How does a fridge keep food cold?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How does a fridge keep food cold?",
+   "show": [
+    "ice"
+   ]
+  },
+  {
+   "say": "A fridge doesn't make cold. It moves heat out!",
+   "show": [
+    "fire",
+    "dashing away"
+   ],
+   "big": "HEAT OUT!"
+  },
+  {
+   "say": "A special liquid flows through pipes inside the fridge and soaks up the heat.",
+   "show": [
+    "droplet",
+    "gear"
+   ]
+  },
+  {
+   "say": "Then it carries the heat out the back of the fridge.",
+   "show": [
+    "fire",
+    "left arrow"
+   ]
+  },
+  {
+   "say": "That keeps your food cool and fresh!",
+   "show": [
+    "green apple",
+    "cheese wedge"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

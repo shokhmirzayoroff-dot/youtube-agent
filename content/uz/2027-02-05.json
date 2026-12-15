@@ -1,0 +1,62 @@
+{
+ "date": "2027-02-05",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ko'k kit: Yer yuzidagi eng katta hayvon 🐋 #shorts",
+ "description": "Ko'k kit: Yer yuzidagi eng katta hayvon 🐋\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "kit",
+  "hayvonlar",
+  "okean",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Ko'k kit haqida hayratlanarli faktlar!",
+   "show": [
+    "spouting whale"
+   ]
+  },
+  {
+   "say": "Ko'k kit Yerda yashagan eng katta hayvon. U hatto eng katta dinozavrlardan ham katta.",
+   "show": [
+    "spouting whale",
+    "sauropod"
+   ],
+   "big": "ENG KATTA"
+  },
+  {
+   "say": "Uning yuragi yuz sakson kilogrammga yaqin keladi.",
+   "show": [
+    "anatomical heart",
+    "balance scale"
+   ],
+   "big": "~180 KG"
+  },
+  {
+   "say": "Shunday ulkan hayvon krill deb ataladigan mayda qisqichbaqasimonlar bilan oziqlanadi.",
+   "show": [
+    "shrimp",
+    "spouting whale"
+   ]
+  },
+  {
+   "say": "Kitlarning ovozi suv ostida yuzlab kilometr uzoqqa yetib boradi.",
+   "show": [
+    "spouting whale",
+    "speaker high volume"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

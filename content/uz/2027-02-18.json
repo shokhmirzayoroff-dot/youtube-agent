@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-18",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Kattaga hurmat, kichikka izzat: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Kattaga hurmat, kichikka izzat\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Kattaga hurmat, kichikka izzat!",
+   "show": [
+    "old man",
+    "child"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Bizdan kattalarni hurmat qilish, kichiklarga esa mehr ko'rsatish kerak.",
+   "show": [
+    "child",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Jamoat transportida keksalarga joy bersangiz, bu maqolga amal qilgan bo'lasiz.",
+   "show": [
+    "bus",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Esda tuting: Kattaga hurmat, kichikka izzat!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

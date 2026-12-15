@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-15",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yuragingiz kuniga 100 000 marta uradi! ❤️ #shorts",
+ "description": "Yuragingiz kuniga 100 000 marta uradi! ❤️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "yurak",
+  "inson tanasi",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Yuragimiz haqida hayratlanarli faktlar!",
+   "show": [
+    "anatomical heart"
+   ]
+  },
+  {
+   "say": "Yurak kattaligi taxminan sizning mushtingizdek.",
+   "show": [
+    "anatomical heart",
+    "raised fist"
+   ]
+  },
+  {
+   "say": "U kuniga yuz ming martaga yaqin uradi va hech qachon dam olmaydi.",
+   "show": [
+    "anatomical heart",
+    "stopwatch"
+   ],
+   "big": "100 000"
+  },
+  {
+   "say": "Tanamizdagi barcha qon tomirlarini bir qatorga tizsak, Yer atrofini ikki martadan ko'proq aylanadi!",
+   "show": [
+    "globe showing europe-africa",
+    "drop of blood"
+   ],
+   "big": "2+ MARTA"
+  },
+  {
+   "say": "Yuragingizni sport va to'g'ri ovqatlanish bilan asrang!",
+   "show": [
+    "person running",
+    "green apple"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

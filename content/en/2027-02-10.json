@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-10",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Are All Deserts Hot? 🏜️ | Wonder Buddies #shorts",
+ "description": "Are all deserts hot? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "deserts for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Are all deserts hot?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Are all deserts hot?",
+   "show": [
+    "desert"
+   ]
+  },
+  {
+   "say": "A desert is a place that gets very, very little rain.",
+   "show": [
+    "desert",
+    "cloud"
+   ]
+  },
+  {
+   "say": "Many deserts are hot and sandy in the day, but they can get cold at night!",
+   "show": [
+    "sun",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "Some deserts are icy cold. Antarctica is the biggest desert of all!",
+   "show": [
+    "snowflake",
+    "penguin"
+   ],
+   "big": "ICY DESERT!"
+  },
+  {
+   "say": "Cactus plants store water to live in dry deserts.",
+   "show": [
+    "cactus",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

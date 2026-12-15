@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-27",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Xitoy devori kosmosdan ko'rinadimi? 🧱 #shorts",
+ "description": "Xitoy devori kosmosdan ko'rinadimi? 🧱\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "xitoy devori",
+  "tarix",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Buyuk Xitoy devori haqida qiziqarli faktlar!",
+   "show": [
+    "brick",
+    "mountain"
+   ]
+  },
+  {
+   "say": "Barcha qismlari bilan birga devorning uzunligi yigirma ming kilometrdan oshadi.",
+   "show": [
+    "straight ruler",
+    "brick"
+   ],
+   "big": "21 000 KM"
+  },
+  {
+   "say": "U bir necha sulola davrida, ming yillar davomida qurilgan.",
+   "show": [
+    "hourglass done",
+    "brick"
+   ]
+  },
+  {
+   "say": "Ko'pchilik devor kosmosdan oddiy ko'z bilan ko'rinadi deb o'ylaydi. Lekin bu afsona!",
+   "show": [
+    "rocket",
+    "cross mark"
+   ],
+   "big": "AFSONA!"
+  },
+  {
+   "say": "Devor juda uzun, lekin ensiz. Shuning uchun orbitadan uni ko'z bilan ilg'ab bo'lmaydi.",
+   "show": [
+    "eye",
+    "globe showing asia-australia"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "date": "2027-02-17",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Gutenberg dunyoni qanday o'zgartirdi? 📚 #shorts",
+ "description": "Gutenberg dunyoni qanday o'zgartirdi? 📚\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "gutenberg",
+  "tarix",
+  "kitob",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Bitta ixtiro butun dunyoni o'zgartirib yuborgan. Bu kitob bosish dastgohi!",
+   "show": [
+    "printer",
+    "books"
+   ]
+  },
+  {
+   "say": "Undan oldin kitoblar qo'lda ko'chirilgan va bitta kitob oylab yozilgan.",
+   "show": [
+    "feather",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Taxminan bir ming to'rt yuz qirqinchi yillarda Iogann Gutenberg harflarni terib bosadigan dastgoh yaratgan.",
+   "show": [
+    "printer",
+    "gear"
+   ],
+   "big": "~1440"
+  },
+  {
+   "say": "Shundan so'ng kitoblar tez va arzon chiqarila boshlagan.",
+   "show": [
+    "books",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Ko'proq odam o'qishni o'rgandi va bilim tezroq tarqaldi.",
+   "show": [
+    "school",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

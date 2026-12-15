@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-04",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "The Fastest Animal on Land! 🐆 | Wonder Buddies #shorts",
+ "description": "Who is the fastest runner on land? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "cheetah for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Who is the fastest runner on land?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Who is the fastest runner on land?",
+   "show": [
+    "leopard"
+   ]
+  },
+  {
+   "say": "It's the cheetah! A cheetah can run as fast as a car on the highway.",
+   "show": [
+    "leopard",
+    "racing car"
+   ],
+   "big": "SUPER FAST!"
+  },
+  {
+   "say": "Its long tail helps it balance and turn quickly while running.",
+   "show": [
+    "leopard",
+    "balance scale"
+   ]
+  },
+  {
+   "say": "But cheetahs get tired fast. They can only sprint for a short time.",
+   "show": [
+    "leopard",
+    "tired face"
+   ]
+  },
+  {
+   "say": "The black lines under their eyes help block the bright sun.",
+   "show": [
+    "leopard",
+    "sun"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

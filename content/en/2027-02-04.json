@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-04",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Your Amazing Brain! 🧠 | Wonder Buddies #shorts",
+ "description": "What does your brain do? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "brain for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What does your brain do?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What does your brain do?",
+   "show": [
+    "brain"
+   ]
+  },
+  {
+   "say": "Your brain is like the boss of your body.",
+   "show": [
+    "brain",
+    "crown"
+   ]
+  },
+  {
+   "say": "It helps you think, remember, and dream.",
+   "show": [
+    "brain",
+    "thought balloon"
+   ]
+  },
+  {
+   "say": "It tells your muscles how to move, even when you don't think about it.",
+   "show": [
+    "brain",
+    "person running"
+   ]
+  },
+  {
+   "say": "Your brain sends messages super fast, in a tiny part of a second!",
+   "show": [
+    "brain",
+    "high voltage"
+   ],
+   "big": "SUPER FAST!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

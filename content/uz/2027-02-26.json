@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-26",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Kapalak oyoqlari bilan ta'm sezadi! 🦋 #shorts",
+ "description": "Kapalak oyoqlari bilan ta'm sezadi! 🦋\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "kapalak",
+  "hasharotlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Kapalaklar haqida qiziqarli faktlar!",
+   "show": [
+    "butterfly"
+   ]
+  },
+  {
+   "say": "Kapalak ta'mni oyoqlari bilan sezadi.",
+   "show": [
+    "butterfly",
+    "tongue"
+   ],
+   "big": "OYOQ BILAN TA'M"
+  },
+  {
+   "say": "Uning rang-barang qanotlari minglab mayda tangachalardan iborat.",
+   "show": [
+    "butterfly",
+    "artist palette"
+   ]
+  },
+  {
+   "say": "Kapalak avval tuxum, keyin qurt, keyin g'umbak bo'lib, oxirida kapalakka aylanadi.",
+   "show": [
+    "egg",
+    "bug"
+   ]
+  },
+  {
+   "say": "Monarx kapalaklari har yili minglab kilometr uzoqlikka uchib ko'chadi.",
+   "show": [
+    "butterfly",
+    "world map"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

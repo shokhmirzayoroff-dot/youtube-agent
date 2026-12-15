@@ -1,0 +1,70 @@
+{
+ "date": "2027-02-13",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Time flies — inglizcha ibora ⏳ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Time flies\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "time flies",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Time flies.",
+   "show": [
+    "hourglass done"
+   ],
+   "big": "TIME FLIES",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: vaqt uchadi. Ma'nosi esa: vaqt juda tez o'tadi!",
+   "show": [
+    "hourglass done",
+    "wing"
+   ]
+  },
+  {
+   "say": "Qiziqarli kun tez o'tib ketsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "hourglass done"
+   ]
+  },
+  {
+   "say": "Time flies when you're having fun!",
+   "show": [
+    "wing",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Qiziq bo'lsa, vaqt juda tez o'tadi!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

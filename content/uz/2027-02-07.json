@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-07",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Bir qoshiq neytron yulduz milliard tonna! ⭐ #shorts",
+ "description": "Bir qoshiq neytron yulduz milliard tonna! ⭐\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "neytron yulduz",
+  "kosmos",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: olamdagi eng zich narsalardan biri!",
+   "show": [
+    "star",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Katta yulduz o'lganda ba'zan juda kichik va zich neytron yulduzga aylanadi.",
+   "show": [
+    "star",
+    "collision"
+   ]
+  },
+  {
+   "say": "Neytron yulduz katta shaharcha keladi, lekin Quyoshdan ham og'ir bo'lishi mumkin.",
+   "show": [
+    "cityscape",
+    "sun"
+   ]
+  },
+  {
+   "say": "Undan bir choy qoshig'i olsak, uning og'irligi milliard tonnadan oshadi!",
+   "show": [
+    "spoon",
+    "balance scale"
+   ],
+   "big": "1 MLRD TONNA"
+  },
+  {
+   "say": "Bu butun bir tog'ning og'irligiga teng!",
+   "show": [
+    "mountain",
+    "exploding head"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

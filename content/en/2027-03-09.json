@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-09",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Get Goosebumps? 🥶 | Wonder Buddies #shorts",
+ "description": "Why do we get goosebumps? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "goosebumps for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we get goosebumps?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we get goosebumps?",
+   "show": [
+    "cold face"
+   ]
+  },
+  {
+   "say": "Each little hair on your skin has a tiny muscle.",
+   "show": [
+    "magnifying glass tilted left",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "When you're cold, those muscles pull the hairs up.",
+   "show": [
+    "cold face",
+    "up arrow"
+   ]
+  },
+  {
+   "say": "That makes little bumps on your skin. Goosebumps!",
+   "show": [
+    "cold face",
+    "sparkles"
+   ],
+   "big": "GOOSEBUMPS!"
+  },
+  {
+   "say": "You can also get them when you hear exciting music!",
+   "show": [
+    "musical note",
+    "star-struck"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

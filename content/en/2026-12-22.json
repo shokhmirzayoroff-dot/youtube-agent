@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Is the Ocean Salty? 🌊 | Wonder Buddies #shorts",
+ "description": "Why is the ocean salty? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why is the ocean salty",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why is the ocean salty?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why is the ocean salty?",
+   "show": [
+    "water wave"
+   ]
+  },
+  {
+   "say": "Rain falls on rocks and slowly washes out tiny bits of salt.",
+   "show": [
+    "cloud with rain",
+    "rock"
+   ]
+  },
+  {
+   "say": "Rivers carry that salt all the way to the ocean.",
+   "show": [
+    "water wave",
+    "salt"
+   ]
+  },
+  {
+   "say": "The sun warms the ocean, and water floats up into the sky, but the salt stays behind.",
+   "show": [
+    "sun",
+    "salt"
+   ]
+  },
+  {
+   "say": "After millions of years, the ocean became very salty!",
+   "show": [
+    "water wave",
+    "hourglass done"
+   ],
+   "big": "SALTY!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

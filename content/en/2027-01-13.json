@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-13",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Where Does Wind Come From? 🌬️ | Wonder Buddies #shorts",
+ "description": "Where does wind come from? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "wind for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Where does wind come from?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Where does wind come from?",
+   "show": [
+    "wind face"
+   ]
+  },
+  {
+   "say": "The sun warms the ground, and the ground warms the air.",
+   "show": [
+    "sun",
+    "fire"
+   ]
+  },
+  {
+   "say": "Warm air is light, so it rises up.",
+   "show": [
+    "up arrow",
+    "balloon"
+   ]
+  },
+  {
+   "say": "Cooler air rushes in to take its place.",
+   "show": [
+    "wind face",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "That moving air is the wind!",
+   "show": [
+    "wind face",
+    "kite"
+   ],
+   "big": "WHOOSH!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

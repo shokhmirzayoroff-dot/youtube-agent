@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-16",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does Popcorn Pop? 🍿 | Wonder Buddies #shorts",
+ "description": "Why does popcorn pop? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why does popcorn pop",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why does popcorn pop?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why does popcorn pop?",
+   "show": [
+    "popcorn"
+   ]
+  },
+  {
+   "say": "Each popcorn kernel has a tiny drop of water inside.",
+   "show": [
+    "popcorn",
+    "droplet"
+   ]
+  },
+  {
+   "say": "When it gets hot, the water turns into steam.",
+   "show": [
+    "fire",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "The steam pushes and pushes until the shell bursts open. Pop!",
+   "show": [
+    "popcorn",
+    "collision"
+   ],
+   "big": "POP!"
+  },
+  {
+   "say": "The soft inside puffs out into fluffy popcorn!",
+   "show": [
+    "popcorn",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

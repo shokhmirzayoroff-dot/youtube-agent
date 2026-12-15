@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-12",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Gepard: eng tez yuguradigan hayvon 🐆 #shorts",
+ "description": "Gepard: eng tez yuguradigan hayvon 🐆\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "gepard",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Eng tez yuguradigan hayvon gepard haqida faktlar!",
+   "show": [
+    "leopard"
+   ]
+  },
+  {
+   "say": "Gepard soatiga yuz o'n kilometrcha tezlikda yugura oladi.",
+   "show": [
+    "leopard",
+    "dashing away"
+   ],
+   "big": "~110 KM/SOAT"
+  },
+  {
+   "say": "U bir necha soniyada to'xtagan joyidan avtomobilday tezlikka chiqadi.",
+   "show": [
+    "racing car",
+    "stopwatch"
+   ]
+  },
+  {
+   "say": "Lekin gepard uzoq yugura olmaydi. Bir necha yuz metrdan keyin charchab qoladi.",
+   "show": [
+    "leopard",
+    "tired face"
+   ]
+  },
+  {
+   "say": "Uning uzun dumi tez burilishda muvozanat saqlashga yordam beradi.",
+   "show": [
+    "leopard",
+    "balance scale"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

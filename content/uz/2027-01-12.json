@@ -1,0 +1,69 @@
+{
+ "date": "2027-01-12",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "It's raining cats and dogs — inglizcha ibora 🌧️ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"It's raining cats and dogs\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "it's raining cats and dogs",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "It's raining cats and dogs.",
+   "show": [
+    "cloud with rain"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: mushuk va itlar yog'yapti. Ma'nosi esa: shig'illab, juda kuchli yomg'ir yog'yapti!",
+   "show": [
+    "cloud with rain",
+    "umbrella with rain drops"
+   ]
+  },
+  {
+   "say": "Tashqarida jala quyayotgan bo'lsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "cloud with rain"
+   ]
+  },
+  {
+   "say": "Take an umbrella, it's raining cats and dogs!",
+   "show": [
+    "umbrella with rain drops",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Soyabon ol, tashqarida jala quyyapti!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

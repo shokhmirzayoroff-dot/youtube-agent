@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-11",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Birlashgan o'zar, birlashmagan to'zar: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Birlashgan o'zar, birlashmagan to'zar\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Birlashgan o'zar, birlashmagan to'zar!",
+   "show": [
+    "people hugging",
+    "trophy"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Birgalikda harakat qilgan odamlar oldinga ketadi, ahil bo'lmaganlar esa yutqazadi.",
+   "show": [
+    "trophy",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Futbolda ham eng kuchli o'yinchilar emas, eng ahil jamoa g'alaba qozonadi.",
+   "show": [
+    "soccer ball",
+    "1st place medal"
+   ]
+  },
+  {
+   "say": "Esda tuting: Birlashgan o'zar, birlashmagan to'zar!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

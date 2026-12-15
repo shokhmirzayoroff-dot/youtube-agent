@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-29",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Strong Are Ants? 🐜 | Wonder Buddies #shorts",
+ "description": "How strong is a tiny ant? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "ants for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How strong is a tiny ant?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How strong is a tiny ant?",
+   "show": [
+    "ant"
+   ]
+  },
+  {
+   "say": "An ant can carry things many times heavier than its own body!",
+   "show": [
+    "ant",
+    "flexed biceps"
+   ],
+   "big": "SUPER STRONG"
+  },
+  {
+   "say": "Ants talk to each other using smells.",
+   "show": [
+    "ant",
+    "nose"
+   ]
+  },
+  {
+   "say": "They work as a team. Some find food, some build, and some look after the babies.",
+   "show": [
+    "ant",
+    "house"
+   ]
+  },
+  {
+   "say": "Together, ants can build huge homes under the ground!",
+   "show": [
+    "ant",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-18",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What's Inside a Camel's Hump? 🐫 | Wonder Buddies #shorts",
+ "description": "What is inside a camel's hump? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "camels for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is inside a camel's hump?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is inside a camel's hump?",
+   "show": [
+    "camel"
+   ]
+  },
+  {
+   "say": "Many people think it's water. But it's actually fat!",
+   "show": [
+    "camel",
+    "cross mark"
+   ],
+   "big": "FAT, NOT WATER"
+  },
+  {
+   "say": "Camels use that fat for energy when food is hard to find.",
+   "show": [
+    "camel",
+    "battery"
+   ]
+  },
+  {
+   "say": "A thirsty camel can drink a huge amount of water very quickly.",
+   "show": [
+    "camel",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Long eyelashes help keep sand out of their eyes in the desert.",
+   "show": [
+    "camel",
+    "eye"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

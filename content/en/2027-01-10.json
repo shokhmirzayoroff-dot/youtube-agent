@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-10",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Jupiter Has a Storm Bigger Than Earth! 🌀 | Wonder Buddies #shorts",
+ "description": "What's the biggest planet? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "jupiter for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What's the biggest planet?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What's the biggest planet?",
+   "show": [
+    "ringed planet"
+   ]
+  },
+  {
+   "say": "It's Jupiter! All the other planets could fit inside it.",
+   "show": [
+    "ringed planet",
+    "1st place medal"
+   ],
+   "big": "BIGGEST!"
+  },
+  {
+   "say": "Jupiter has a giant red storm called the Great Red Spot.",
+   "show": [
+    "cyclone",
+    "red circle"
+   ]
+  },
+  {
+   "say": "That storm is bigger than our whole Earth!",
+   "show": [
+    "cyclone",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Jupiter has lots and lots of moons!",
+   "show": [
+    "crescent moon",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

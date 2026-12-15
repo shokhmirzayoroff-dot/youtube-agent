@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-04",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Need Water? 💧 | Wonder Buddies #shorts",
+ "description": "Why do we need to drink water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "water for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we need to drink water?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we need to drink water?",
+   "show": [
+    "droplet"
+   ]
+  },
+  {
+   "say": "More than half of your body is water!",
+   "show": [
+    "droplet",
+    "person standing"
+   ],
+   "big": "MORE THAN HALF"
+  },
+  {
+   "say": "Water helps your body stay cool and carry food to every part.",
+   "show": [
+    "droplet",
+    "anatomical heart"
+   ]
+  },
+  {
+   "say": "You lose water when you sweat and breathe.",
+   "show": [
+    "sweat droplets",
+    "wind face"
+   ]
+  },
+  {
+   "say": "So drink water every day to stay healthy!",
+   "show": [
+    "cup with straw",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

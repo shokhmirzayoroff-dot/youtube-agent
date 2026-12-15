@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-28",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Sweat? 💦 | Wonder Buddies #shorts",
+ "description": "Why do we sweat? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do we sweat",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we sweat?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we sweat?",
+   "show": [
+    "sweat droplets"
+   ]
+  },
+  {
+   "say": "When you run and play, your body gets hot.",
+   "show": [
+    "person running",
+    "fire"
+   ]
+  },
+  {
+   "say": "Your skin makes tiny drops of water called sweat.",
+   "show": [
+    "sweat droplets",
+    "droplet"
+   ]
+  },
+  {
+   "say": "When the sweat dries, it takes heat away and cools you down!",
+   "show": [
+    "wind face",
+    "snowflake"
+   ],
+   "big": "COOL DOWN!"
+  },
+  {
+   "say": "So drink water after playing to fill back up.",
+   "show": [
+    "droplet",
+    "cup with straw"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

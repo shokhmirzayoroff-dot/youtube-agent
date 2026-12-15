@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-19",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Zarafa bo'ynida bor-yo'g'i 7 ta suyak! 🦒 #shorts",
+ "description": "Zarafa bo'ynida bor-yo'g'i 7 ta suyak! 🦒\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "zarafa",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Eng baland hayvon zarafa haqida faktlar!",
+   "show": [
+    "giraffe"
+   ]
+  },
+  {
+   "say": "Zarafaning bo'yni juda uzun, lekin unda xuddi odamnikidek yettita umurtqa bor.",
+   "show": [
+    "giraffe",
+    "bone"
+   ],
+   "big": "7 TA"
+  },
+  {
+   "say": "Faqat har bir umurtqasi ancha katta va uzun.",
+   "show": [
+    "giraffe",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "Zarafaning tili qoramtir rangda va juda uzun. U bilan tikanli daraxt barglarini ham uzib yeydi.",
+   "show": [
+    "giraffe",
+    "deciduous tree"
+   ]
+  },
+  {
+   "say": "Zarafa bir kunda juda kam uxlaydi.",
+   "show": [
+    "giraffe",
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

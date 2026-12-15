@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-04",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yaxshi gap bilan ilon inidan chiqar: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Yaxshi gap bilan ilon inidan chiqar\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Yaxshi gap bilan ilon inidan chiqar!",
+   "show": [
+    "snake",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Shirin va muloyim so'z eng qiyin vaziyatni ham yumshatadi.",
+   "show": [
+    "speech balloon",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Janjalda baqirish o'rniga xotirjam gapirsangiz, muammo tezroq hal bo'ladi.",
+   "show": [
+    "handshake",
+    "dove"
+   ]
+  },
+  {
+   "say": "Esda tuting: Yaxshi gap bilan ilon inidan chiqar!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

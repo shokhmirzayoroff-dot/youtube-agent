@@ -1,0 +1,63 @@
+{
+ "date": "2027-01-20",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Misr ehromlari qancha qadimiy? 🏜️ #shorts",
+ "description": "Misr ehromlari qancha qadimiy? 🏜️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "misr",
+  "ehromlar",
+  "tarix",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Misrdagi Buyuk ehrom haqida hayratlanarli faktlar!",
+   "show": [
+    "desert",
+    "camel"
+   ]
+  },
+  {
+   "say": "Giza ehromi taxminan to'rt ming besh yuz yil oldin qurilgan.",
+   "show": [
+    "hourglass done",
+    "desert"
+   ],
+   "big": "4500 YIL"
+  },
+  {
+   "say": "U ikki milliondan ortiq ulkan tosh bloklardan yig'ilgan.",
+   "show": [
+    "rock",
+    "brick"
+   ],
+   "big": "2 MLN+ TOSH"
+  },
+  {
+   "say": "Deyarli to'rt ming yil davomida bu ehrom dunyodagi eng baland inshoot bo'lib turgan!",
+   "show": [
+    "1st place medal",
+    "desert"
+   ]
+  },
+  {
+   "say": "Uni qanday qurishgani haqida olimlar hozir ham bahslashadi.",
+   "show": [
+    "thinking face",
+    "scientist"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

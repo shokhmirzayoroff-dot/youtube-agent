@@ -1,0 +1,59 @@
+{
+ "date": "2027-02-14",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Kleopatra ehromlardan ko'ra bizga yaqinroq yashagan! 🏺 #shorts",
+ "description": "Kleopatra ehromlardan ko'ra bizga yaqinroq yashagan! 🏺\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "kleopatra",
+  "tarix",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: tarixdagi vaqt o'yini!",
+   "show": [
+    "hourglass done"
+   ]
+  },
+  {
+   "say": "Giza ehromi miloddan avvalgi ikki ming besh yuz oltmishinchi yillarda qurilgan.",
+   "show": [
+    "desert",
+    "calendar"
+   ]
+  },
+  {
+   "say": "Malika Kleopatra esa miloddan avvalgi birinchi asrda yashagan.",
+   "show": [
+    "crown",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Demak, Kleopatra va ehrom qurilishi o'rtasidagi vaqt, Kleopatra va bizning davrimiz orasidagi vaqtdan uzunroq!",
+   "show": [
+    "hourglass done",
+    "exploding head"
+   ]
+  },
+  {
+   "say": "Ehromlar o'sha davrdayoq juda qadimiy bo'lgan!",
+   "show": [
+    "desert",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

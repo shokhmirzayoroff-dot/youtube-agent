@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-07",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Many Bones Do You Have? 🦴 | Wonder Buddies #shorts",
+ "description": "How many bones are in your body? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "bones for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How many bones are in your body?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How many bones are in your body?",
+   "show": [
+    "bone"
+   ]
+  },
+  {
+   "say": "Grown-ups have two hundred and six bones!",
+   "show": [
+    "bone",
+    "person standing"
+   ],
+   "big": "206 BONES"
+  },
+  {
+   "say": "Babies are born with even more, but some bones join together as they grow.",
+   "show": [
+    "baby",
+    "bone"
+   ]
+  },
+  {
+   "say": "The smallest bone is in your ear!",
+   "show": [
+    "ear",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Milk, cheese, and yogurt help keep your bones strong.",
+   "show": [
+    "glass of milk",
+    "cheese wedge"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

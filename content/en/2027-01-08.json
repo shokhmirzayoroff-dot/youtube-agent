@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-08",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Owls Turn Their Heads? 🦉 | Wonder Buddies #shorts",
+ "description": "How can owls turn their heads so far? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "owls for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How can owls turn their heads so far?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How can owls turn their heads so far?",
+   "show": [
+    "owl"
+   ]
+  },
+  {
+   "say": "An owl's eyes can't move around like ours. So it turns its whole head to look!",
+   "show": [
+    "owl",
+    "eye"
+   ]
+  },
+  {
+   "say": "Owls can turn their heads about three quarters of the way around.",
+   "show": [
+    "owl",
+    "repeat button"
+   ],
+   "big": "WAY AROUND!"
+  },
+  {
+   "say": "Special soft feathers help owls fly almost without a sound.",
+   "show": [
+    "owl",
+    "muted speaker"
+   ]
+  },
+  {
+   "say": "Owls have super hearing to find food in the dark!",
+   "show": [
+    "owl",
+    "ear"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

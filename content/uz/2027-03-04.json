@@ -1,0 +1,60 @@
+{
+ "date": "2027-03-04",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Oz-oz o'rganib dono bo'lur, qatra-qatra yig'ilib daryo bo'lur: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Oz-oz o'rganib dono bo'lur, qatra-qatra yig'ilib daryo bo'lur\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Oz-oz o'rganib dono bo'lur, qatra-qatra yig'ilib daryo bo'lur!",
+   "show": [
+    "droplet",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Har kuni ozgina o'rgansangiz, vaqt o'tib juda bilimli insonga aylanasiz.",
+   "show": [
+    "water wave",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Kuniga o'n daqiqa kitob o'qisangiz, bir yilda o'nlab kitobni tugatasiz.",
+   "show": [
+    "books",
+    "stopwatch"
+   ]
+  },
+  {
+   "say": "Esda tuting: Oz-oz o'rganib dono bo'lur, qatra-qatra yig'ilib daryo bo'lur!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

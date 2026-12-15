@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-01",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Giraffes Have Long Necks? 🦒 | Wonder Buddies #shorts",
+ "description": "Why do giraffes have such long necks? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "giraffes for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do giraffes have such long necks?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do giraffes have such long necks?",
+   "show": [
+    "giraffe"
+   ]
+  },
+  {
+   "say": "A long neck helps giraffes reach yummy leaves high up in the trees.",
+   "show": [
+    "giraffe",
+    "deciduous tree"
+   ]
+  },
+  {
+   "say": "Their necks have seven bones, the same number as your neck. Each one is just much bigger!",
+   "show": [
+    "giraffe",
+    "bone"
+   ],
+   "big": "7 BONES"
+  },
+  {
+   "say": "Giraffes have long dark tongues to grab leaves between the thorns.",
+   "show": [
+    "giraffe",
+    "tongue"
+   ]
+  },
+  {
+   "say": "Giraffes are the tallest animals in the whole world!",
+   "show": [
+    "giraffe",
+    "1st place medal"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

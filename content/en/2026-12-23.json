@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-23",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We See Rainbows? 🌈 | Wonder Buddies #shorts",
+ "description": "Why do we see rainbows? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "rainbows for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we see rainbows?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we see rainbows?",
+   "show": [
+    "rainbow"
+   ]
+  },
+  {
+   "say": "Sunlight looks white, but it's made of many colors.",
+   "show": [
+    "sun",
+    "rainbow"
+   ]
+  },
+  {
+   "say": "When sunlight shines through raindrops, the drops bend the light and split up the colors.",
+   "show": [
+    "droplet",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Red, orange, yellow, green, blue, indigo, and violet!",
+   "show": [
+    "rainbow"
+   ],
+   "big": "7 COLORS"
+  },
+  {
+   "say": "To find a rainbow, stand with the sun behind you after the rain!",
+   "show": [
+    "sun",
+    "rainbow"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

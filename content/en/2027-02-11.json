@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-11",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Blink? 👀 | Wonder Buddies #shorts",
+ "description": "Why do we blink? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do we blink",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we blink?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we blink?",
+   "show": [
+    "eye"
+   ]
+  },
+  {
+   "say": "Blinking spreads tears over your eyes to keep them wet and clean.",
+   "show": [
+    "eye",
+    "droplet"
+   ]
+  },
+  {
+   "say": "It also helps keep dust out.",
+   "show": [
+    "eye",
+    "shield"
+   ]
+  },
+  {
+   "say": "You blink many times every minute without even noticing!",
+   "show": [
+    "eye",
+    "stopwatch"
+   ],
+   "big": "BLINK BLINK!"
+  },
+  {
+   "say": "Your eyes are amazing cameras that help you see the world.",
+   "show": [
+    "eye",
+    "camera"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

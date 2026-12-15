@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-25",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Olmos va qalam bir xil moddadan! 💎✏️ #shorts",
+ "description": "Olmos va qalam bir xil moddadan! 💎✏️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "olmos",
+  "kimyo",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Olmos va oddiy qalam bir xil moddadan yasalganini bilasizmi?",
+   "show": [
+    "gem stone",
+    "pencil"
+   ]
+  },
+  {
+   "say": "Ikkalasi ham ugleroddan iborat. Farqi faqat atomlar qanday joylashganida.",
+   "show": [
+    "gem stone",
+    "pencil"
+   ],
+   "big": "UGLEROD"
+  },
+  {
+   "say": "Olmos tabiatdagi eng qattiq modda. U shishani ham kesa oladi.",
+   "show": [
+    "gem stone",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Qalam ichidagi qora sterjen esa grafit. U juda yumshoq, shuning uchun qog'ozda iz qoldiradi.",
+   "show": [
+    "pencil",
+    "page facing up"
+   ]
+  },
+  {
+   "say": "Olmos Yer qa'rida juda katta bosim va issiqlikda hosil bo'ladi.",
+   "show": [
+    "fire",
+    "gem stone"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

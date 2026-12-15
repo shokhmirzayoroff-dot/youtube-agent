@@ -1,0 +1,70 @@
+{
+ "date": "2027-03-09",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "In the same boat — inglizcha ibora ⛵ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"In the same boat\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "in the same boat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "In the same boat.",
+   "show": [
+    "sailboat"
+   ],
+   "big": "IN THE SAME BOAT",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: bir qayiqda. Ma'nosi esa: bir xil holatda bo'lmoq!",
+   "show": [
+    "sailboat",
+    "people hugging"
+   ]
+  },
+  {
+   "say": "Hamma bir xil qiyinchilikka duch kelsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "sailboat"
+   ]
+  },
+  {
+   "say": "Don't worry, we're all in the same boat.",
+   "show": [
+    "people hugging",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Xavotir olma, hammamiz bir xil holatdamiz.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

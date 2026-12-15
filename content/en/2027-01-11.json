@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-11",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Dolphins Sleep? 🐬 | Wonder Buddies #shorts",
+ "description": "How do dolphins sleep in the ocean? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "dolphins for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do dolphins sleep in the ocean?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do dolphins sleep in the ocean?",
+   "show": [
+    "dolphin"
+   ]
+  },
+  {
+   "say": "Dolphins sleep with only half of their brain at a time!",
+   "show": [
+    "dolphin",
+    "brain"
+   ],
+   "big": "HALF ASLEEP"
+  },
+  {
+   "say": "The other half stays awake, so they can swim up and breathe air.",
+   "show": [
+    "dolphin",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Each dolphin has its own special whistle, a bit like a name.",
+   "show": [
+    "dolphin",
+    "musical note"
+   ]
+  },
+  {
+   "say": "Dolphins use echoes to find fish, even in dark water!",
+   "show": [
+    "dolphin",
+    "fish"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

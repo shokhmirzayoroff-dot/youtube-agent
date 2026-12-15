@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-24",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Are Stars? ⭐ | Wonder Buddies #shorts",
+ "description": "What are stars? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "stars for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What are stars?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What are stars?",
+   "show": [
+    "star"
+   ]
+  },
+  {
+   "say": "Stars are giant, glowing balls of super hot gas, just like our sun!",
+   "show": [
+    "star",
+    "sun"
+   ]
+  },
+  {
+   "say": "They look tiny because they're very, very far away.",
+   "show": [
+    "star",
+    "telescope"
+   ]
+  },
+  {
+   "say": "Our sun is the closest star to Earth.",
+   "show": [
+    "sun",
+    "globe showing europe-africa"
+   ],
+   "big": "CLOSEST STAR"
+  },
+  {
+   "say": "There are more stars in space than anyone can count!",
+   "show": [
+    "milky way",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

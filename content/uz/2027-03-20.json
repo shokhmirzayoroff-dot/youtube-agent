@@ -1,0 +1,70 @@
+{
+ "date": "2027-03-20",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Fingers crossed — inglizcha ibora 🤞 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Fingers crossed\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "fingers crossed",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Fingers crossed.",
+   "show": [
+    "crossed fingers"
+   ],
+   "big": "FINGERS CROSSED",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: barmoqlar chalishtirilgan. Ma'nosi esa: yaxshi natijaga umid qilmoq, omad tilamoq!",
+   "show": [
+    "crossed fingers",
+    "four leaf clover"
+   ]
+  },
+  {
+   "say": "Imtihon natijasini kutayotgan bo'lsangiz, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "crossed fingers"
+   ]
+  },
+  {
+   "say": "My exam results come out today. Fingers crossed!",
+   "show": [
+    "four leaf clover",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Bugun imtihon natijalari chiqadi. Omad kulib boqsin!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

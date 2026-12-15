@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-09",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Have Shadows? 👤 | Wonder Buddies #shorts",
+ "description": "Why do we have shadows? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "shadows for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we have shadows?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we have shadows?",
+   "show": [
+    "sun"
+   ]
+  },
+  {
+   "say": "Light travels in straight lines.",
+   "show": [
+    "sun",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "When your body blocks the light, a dark shape appears behind you. That's your shadow!",
+   "show": [
+    "person standing",
+    "black circle"
+   ],
+   "big": "SHADOW!"
+  },
+  {
+   "say": "In the morning and evening, when the sun is low, shadows get really long.",
+   "show": [
+    "sunrise",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "At noon, when the sun is high, shadows are short.",
+   "show": [
+    "sun",
+    "down arrow"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

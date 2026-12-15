@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-24",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Deep Is the Ocean? 🌊 | Wonder Buddies #shorts",
+ "description": "How deep is the ocean? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "ocean for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How deep is the ocean?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How deep is the ocean?",
+   "show": [
+    "water wave"
+   ]
+  },
+  {
+   "say": "Oceans cover most of our planet.",
+   "show": [
+    "globe showing americas",
+    "water wave"
+   ]
+  },
+  {
+   "say": "The deepest place is so deep that the tallest mountain could fit inside it!",
+   "show": [
+    "mountain",
+    "down arrow"
+   ],
+   "big": "SO DEEP!"
+  },
+  {
+   "say": "Deep down, it's very dark and cold.",
+   "show": [
+    "new moon",
+    "cold face"
+   ]
+  },
+  {
+   "say": "Some deep sea fish make their own light to see!",
+   "show": [
+    "fish",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

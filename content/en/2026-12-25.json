@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-25",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Penguins Stay Warm? 🐧 | Wonder Buddies #shorts",
+ "description": "How do penguins stay warm in the snow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "penguins for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do penguins stay warm in the snow?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do penguins stay warm in the snow?",
+   "show": [
+    "penguin"
+   ]
+  },
+  {
+   "say": "Penguins have lots of tightly packed feathers, like a cozy winter coat.",
+   "show": [
+    "penguin",
+    "coat"
+   ]
+  },
+  {
+   "say": "Under their skin is a thick layer of fat that keeps the heat in.",
+   "show": [
+    "penguin",
+    "fire"
+   ]
+  },
+  {
+   "say": "When it's super cold, penguins huddle close together and take turns in the warm middle.",
+   "show": [
+    "penguin",
+    "people hugging"
+   ],
+   "big": "HUDDLE!"
+  },
+  {
+   "say": "Penguins can't fly, but they are amazing swimmers!",
+   "show": [
+    "penguin",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

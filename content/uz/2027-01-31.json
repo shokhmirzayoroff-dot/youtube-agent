@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-31",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Tarixdagi eng qisqa urush 38 daqiqa davom etgan! ⏱️ #shorts",
+ "description": "Tarixdagi eng qisqa urush 38 daqiqa davom etgan! ⏱️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "tarix",
+  "qiziqarli faktlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: tarixdagi eng qisqa urush!",
+   "show": [
+    "stopwatch"
+   ]
+  },
+  {
+   "say": "Bir ming sakkiz yuz to'qson oltinchi yilda Britaniya va Zanzibar o'rtasida urush bo'lgan.",
+   "show": [
+    "calendar",
+    "world map"
+   ],
+   "big": "1896"
+  },
+  {
+   "say": "Bu urush qirq daqiqaga ham yetmay tugagan!",
+   "show": [
+    "stopwatch",
+    "exploding head"
+   ],
+   "big": "~38 DAQIQA"
+  },
+  {
+   "say": "Shuning uchun u tarixdagi eng qisqa urush deb hisoblanadi.",
+   "show": [
+    "1st place medal",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Tinchlik har qanday g'alabadan qimmatroq!",
+   "show": [
+    "dove",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-18",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Kosmosda tovush yo'q! 🔇 Tovush haqida faktlar #shorts",
+ "description": "Kosmosda tovush yo'q! 🔇 Tovush haqida faktlar\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "tovush",
+  "fizika",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Tovush haqida qiziqarli faktlar!",
+   "show": [
+    "speaker high volume"
+   ]
+  },
+  {
+   "say": "Kosmosda tovush eshitilmaydi, chunki u yerda havo yo'q. Tovush esa havo orqali tarqaladi.",
+   "show": [
+    "rocket",
+    "muted speaker"
+   ],
+   "big": "KOSMOS = SUKUT"
+  },
+  {
+   "say": "Suvda tovush havodagidan taxminan to'rt barobar tez tarqaladi.",
+   "show": [
+    "water wave",
+    "dashing away"
+   ],
+   "big": "4 BAROBAR"
+  },
+  {
+   "say": "Ko'rshapalaklar tovush chiqarib, uning aks-sadosi orqali qorong'ida yo'l topadi.",
+   "show": [
+    "bat",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "Delfinlar ham xuddi shunday aks-sado bilan ov qiladi!",
+   "show": [
+    "dolphin",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

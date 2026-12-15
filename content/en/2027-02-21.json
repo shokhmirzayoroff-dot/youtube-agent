@@ -1,0 +1,62 @@
+{
+ "date": "2027-02-21",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Have Day and Night? 🌞🌙 | Wonder Buddies #shorts",
+ "description": "Why do we have day and night? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "day and night for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we have day and night?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we have day and night?",
+   "show": [
+    "sun"
+   ]
+  },
+  {
+   "say": "Our Earth spins around like a top.",
+   "show": [
+    "globe showing americas",
+    "repeat button"
+   ]
+  },
+  {
+   "say": "When your side faces the sun, it's daytime!",
+   "show": [
+    "sun",
+    "sunrise"
+   ],
+   "big": "DAY!"
+  },
+  {
+   "say": "When your side turns away from the sun, it's night.",
+   "show": [
+    "crescent moon",
+    "star"
+   ],
+   "big": "NIGHT!"
+  },
+  {
+   "say": "One full spin takes about twenty-four hours, one whole day!",
+   "show": [
+    "stopwatch",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

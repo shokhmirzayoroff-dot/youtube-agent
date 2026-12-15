@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-22",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Break a leg — inglizcha ibora 🍀 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Break a leg\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "break a leg",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Break a leg.",
+   "show": [
+    "four leaf clover"
+   ],
+   "big": "BREAK A LEG",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: oyog'ingni sindir. Ma'nosi esa: sahnaga chiqayotgan odamga omad tilash!",
+   "show": [
+    "four leaf clover",
+    "microphone"
+   ]
+  },
+  {
+   "say": "Do'stingiz konsertda chiqish qilmoqchi bo'lsa, unga shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "four leaf clover"
+   ]
+  },
+  {
+   "say": "Break a leg at your concert tonight!",
+   "show": [
+    "microphone",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Bugun konsertingda omad yor bo'lsin!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-29",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Boyo'g'li boshini orqaga bura oladi! 🦉 #shorts",
+ "description": "Boyo'g'li boshini orqaga bura oladi! 🦉\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "boyo'g'li",
+  "qushlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Tungi ovchi boyo'g'li haqida qiziqarli faktlar!",
+   "show": [
+    "owl"
+   ]
+  },
+  {
+   "say": "Boyo'g'li boshini ikki yuz yetmish darajagacha bura oladi.",
+   "show": [
+    "owl",
+    "repeat button"
+   ],
+   "big": "270°"
+  },
+  {
+   "say": "Chunki uning ko'zlari qimirlamaydi. Atrofga qarash uchun butun boshini buradi.",
+   "show": [
+    "owl",
+    "eye"
+   ]
+  },
+  {
+   "say": "Patlarining maxsus tuzilishi tufayli boyo'g'li deyarli ovozsiz uchadi.",
+   "show": [
+    "owl",
+    "muted speaker"
+   ]
+  },
+  {
+   "say": "Uning eshitish qobiliyati shunchalik o'tkirki, qorong'ida ham sichqonni topa oladi.",
+   "show": [
+    "owl",
+    "mouse"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

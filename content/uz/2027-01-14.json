@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-14",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Til — dil kaliti: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Til — dil kaliti\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Til — dil kaliti!",
+   "show": [
+    "key",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Shirin so'z odamlarning qalbiga yo'l ochadi. Chiroyli gapiradigan odamni hamma hurmat qiladi.",
+   "show": [
+    "red heart",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Yangi tanishga jilmayib, iliq salom bersangiz, u bilan tezda do'stlashib ketasiz.",
+   "show": [
+    "speech balloon",
+    "handshake"
+   ]
+  },
+  {
+   "say": "Esda tuting: Til — dil kaliti!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

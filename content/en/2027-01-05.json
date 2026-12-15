@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-05",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does Ice Float? 🧊 | Wonder Buddies #shorts",
+ "description": "Why does ice float in water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why does ice float",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why does ice float in water?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why does ice float in water?",
+   "show": [
+    "ice"
+   ]
+  },
+  {
+   "say": "When water freezes, it spreads out and takes up more space.",
+   "show": [
+    "droplet",
+    "ice"
+   ]
+  },
+  {
+   "say": "That makes ice lighter than the same amount of water.",
+   "show": [
+    "ice",
+    "balance scale"
+   ],
+   "big": "LIGHTER!"
+  },
+  {
+   "say": "So ice floats on top, like a little boat!",
+   "show": [
+    "ice",
+    "sailboat"
+   ]
+  },
+  {
+   "say": "That's why lakes freeze on top, and fish can swim safely below.",
+   "show": [
+    "fish",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

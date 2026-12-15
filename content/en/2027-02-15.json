@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-15",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Hummingbirds Can Fly Backwards! 🐦 | Wonder Buddies #shorts",
+ "description": "Which bird can fly backwards? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "hummingbird for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Which bird can fly backwards?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Which bird can fly backwards?",
+   "show": [
+    "bird"
+   ]
+  },
+  {
+   "say": "Hummingbirds can! They can fly forwards, backwards, and even hover in one spot.",
+   "show": [
+    "bird",
+    "left arrow"
+   ],
+   "big": "BACKWARDS!"
+  },
+  {
+   "say": "Their wings flap so fast that they make a humming sound.",
+   "show": [
+    "bird",
+    "musical note"
+   ]
+  },
+  {
+   "say": "They drink sweet nectar from flowers with their long beaks.",
+   "show": [
+    "bird",
+    "hibiscus"
+   ]
+  },
+  {
+   "say": "Some hummingbirds are tiny, about as light as a coin!",
+   "show": [
+    "bird",
+    "coin"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

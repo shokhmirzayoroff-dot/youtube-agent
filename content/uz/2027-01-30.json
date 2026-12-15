@@ -1,0 +1,69 @@
+{
+ "date": "2027-01-30",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "A blessing in disguise — inglizcha ibora 🎁 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"A blessing in disguise\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "a blessing in disguise",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "A blessing in disguise.",
+   "show": [
+    "bus"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: niqob ostidagi ne'mat. Ma'nosi esa: avval yomon ko'ringan, lekin aslida foydali bo'lib chiqqan narsa!",
+   "show": [
+    "bus",
+    "wrapped gift"
+   ]
+  },
+  {
+   "say": "Avtobusga kechikib, keyin yaxshi voqea bo'lsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "bus"
+   ]
+  },
+  {
+   "say": "Missing the bus was a blessing in disguise.",
+   "show": [
+    "wrapped gift",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Avtobusga kechikkanim aslida yaxshi bo'lib chiqdi.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

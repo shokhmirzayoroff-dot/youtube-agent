@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-30",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Rockets Fly to Space? 🚀 | Wonder Buddies #shorts",
+ "description": "How do rockets fly to space? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do rockets work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do rockets fly to space?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do rockets fly to space?",
+   "show": [
+    "rocket"
+   ]
+  },
+  {
+   "say": "Rockets burn fuel to make lots of hot gas.",
+   "show": [
+    "rocket",
+    "fire"
+   ]
+  },
+  {
+   "say": "The gas blasts down out of the bottom super fast.",
+   "show": [
+    "fire",
+    "down arrow"
+   ]
+  },
+  {
+   "say": "Pushing gas down makes the rocket go up!",
+   "show": [
+    "rocket",
+    "up arrow"
+   ],
+   "big": "LIFTOFF!"
+  },
+  {
+   "say": "It's like letting go of a balloon. Air rushes out, and the balloon zooms away!",
+   "show": [
+    "balloon",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "date": "2027-02-19",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Can a Turtle Leave Its Shell? 🐢 | Wonder Buddies #shorts",
+ "description": "Can a turtle take off its shell? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "turtles for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Can a turtle take off its shell?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Can a turtle take off its shell?",
+   "show": [
+    "turtle"
+   ]
+  },
+  {
+   "say": "No! A turtle's shell is part of its body, connected to its bones.",
+   "show": [
+    "turtle",
+    "bone"
+   ],
+   "big": "NO WAY!"
+  },
+  {
+   "say": "The shell is like a strong house the turtle always carries.",
+   "show": [
+    "turtle",
+    "house"
+   ]
+  },
+  {
+   "say": "Sea turtles swim back to the same beach where they hatched to lay eggs.",
+   "show": [
+    "turtle",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Some tortoises can live for more than one hundred years!",
+   "show": [
+    "turtle",
+    "birthday cake"
+   ],
+   "big": "100+ YEARS"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

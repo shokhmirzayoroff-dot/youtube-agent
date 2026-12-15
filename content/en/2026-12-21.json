@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-21",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Elephants Have Trunks? 🐘 | Wonder Buddies #shorts",
+ "description": "Why do elephants have such long trunks? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "elephants for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do elephants have such long trunks?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do elephants have such long trunks?",
+   "show": [
+    "elephant"
+   ]
+  },
+  {
+   "say": "An elephant's trunk is its nose and upper lip joined together!",
+   "show": [
+    "elephant",
+    "nose"
+   ]
+  },
+  {
+   "say": "It has about forty thousand muscles, so it can lift a heavy log or pick up a tiny peanut.",
+   "show": [
+    "elephant",
+    "flexed biceps"
+   ],
+   "big": "40,000 MUSCLES"
+  },
+  {
+   "say": "Elephants suck water into their trunks and squirt it into their mouths to drink.",
+   "show": [
+    "elephant",
+    "droplet"
+   ]
+  },
+  {
+   "say": "They even use their trunks to give each other friendly hugs!",
+   "show": [
+    "elephant",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

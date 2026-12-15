@@ -1,0 +1,60 @@
+{
+ "date": "2027-03-12",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Cats Have Whiskers? 🐱 | Wonder Buddies #shorts",
+ "description": "Why do cats have whiskers? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "cats for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do cats have whiskers?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do cats have whiskers?",
+   "show": [
+    "cat face"
+   ]
+  },
+  {
+   "say": "Whiskers help cats feel what's around them, even in the dark.",
+   "show": [
+    "cat face",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "They help a cat know if it can fit through a small space.",
+   "show": [
+    "cat face",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "Cats sleep for a big part of the day.",
+   "show": [
+    "cat face",
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "And cats are very good at landing on their feet!",
+   "show": [
+    "cat face",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-10",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Is Fog? 🌫️ | Wonder Buddies #shorts",
+ "description": "What is fog? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "fog for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is fog?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is fog?",
+   "show": [
+    "fog"
+   ]
+  },
+  {
+   "say": "Fog is a cloud that's down low, right near the ground!",
+   "show": [
+    "fog",
+    "cloud"
+   ],
+   "big": "GROUND CLOUD"
+  },
+  {
+   "say": "It happens when the air near the ground gets cool and wet.",
+   "show": [
+    "droplet",
+    "cold face"
+   ]
+  },
+  {
+   "say": "The water in the air turns into tiny drops that float around.",
+   "show": [
+    "droplet",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "When the sun warms things up, the fog goes away.",
+   "show": [
+    "sun",
+    "fog"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

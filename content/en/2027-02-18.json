@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-18",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Your Lungs Work? 🫁 | Wonder Buddies #shorts",
+ "description": "How do you breathe? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "lungs for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do you breathe?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do you breathe?",
+   "show": [
+    "lungs"
+   ]
+  },
+  {
+   "say": "When you breathe in, your lungs fill up with air, like two balloons.",
+   "show": [
+    "lungs",
+    "balloon"
+   ]
+  },
+  {
+   "say": "Your body takes oxygen from the air. It needs oxygen to work.",
+   "show": [
+    "lungs",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "When you breathe out, you push out air your body doesn't need.",
+   "show": [
+    "wind face",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Take a big breath in, and out. Great job!",
+   "show": [
+    "lungs",
+    "thumbs up"
+   ],
+   "big": "BREATHE!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

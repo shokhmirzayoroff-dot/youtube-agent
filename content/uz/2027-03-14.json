@@ -1,0 +1,62 @@
+{
+ "date": "2027-03-14",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Shokolad itlar uchun zararli! 🐶🍫 #shorts",
+ "description": "Shokolad itlar uchun zararli! 🐶🍫\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "it",
+  "shokolad",
+  "uy hayvonlari",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng foydali fakti: itingizga shokolad bermang!",
+   "show": [
+    "dog",
+    "chocolate bar"
+   ]
+  },
+  {
+   "say": "Shokoladda teobromin degan modda bor.",
+   "show": [
+    "chocolate bar",
+    "test tube"
+   ]
+  },
+  {
+   "say": "Odam uni oson hazm qiladi, lekin itlarning organizmi bu moddani juda sekin parchalaydi.",
+   "show": [
+    "dog",
+    "hourglass not done"
+   ]
+  },
+  {
+   "say": "Shuning uchun shokolad itlar uchun xavfli bo'lishi mumkin.",
+   "show": [
+    "dog",
+    "warning"
+   ],
+   "big": "XAVFLI!"
+  },
+  {
+   "say": "Uy hayvonlaringizni asrang va bu faktni do'stlaringizga ham ulashing!",
+   "show": [
+    "dog",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

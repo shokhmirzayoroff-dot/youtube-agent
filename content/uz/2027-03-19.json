@@ -1,0 +1,60 @@
+{
+ "date": "2027-03-19",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Oq ayiqning terisi aslida qora! 🐻‍❄️ #shorts",
+ "description": "Oq ayiqning terisi aslida qora! 🐻‍❄️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "oq ayiq",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Oq ayiq haqida hayratlanarli faktlar!",
+   "show": [
+    "polar bear"
+   ]
+  },
+  {
+   "say": "Oq ayiqning terisi qora rangda!",
+   "show": [
+    "polar bear",
+    "black circle"
+   ],
+   "big": "QORA TERI"
+  },
+  {
+   "say": "Uning yunglari aslida shaffof. Ular yorug'likni qaytargani uchun oq ko'rinadi.",
+   "show": [
+    "polar bear",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Oq ayiq juda yaxshi suzuvchi. U muz parchalari orasida uzoq masofani suzib o'tadi.",
+   "show": [
+    "polar bear",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Uning katta panjalari qorda botib ketmaslikka yordam beradi.",
+   "show": [
+    "polar bear",
+    "snowflake"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

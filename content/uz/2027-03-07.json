@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-07",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yer soatiga 1600 km tezlikda aylanmoqda! 🌍 #shorts",
+ "description": "Yer soatiga 1600 km tezlikda aylanmoqda! 🌍\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "yer",
+  "kosmos",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: biz hozir juda katta tezlikda harakatlanyapmiz!",
+   "show": [
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Yer o'z o'qi atrofida aylanadi. Ekvatorda bu tezlik soatiga ming olti yuz kilometrdan oshadi.",
+   "show": [
+    "globe showing americas",
+    "dashing away"
+   ],
+   "big": "1600+ KM/SOAT"
+  },
+  {
+   "say": "Bu samolyotdan ham bir necha barobar tez!",
+   "show": [
+    "airplane",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Lekin biz buni sezmaymiz, chunki havo, uylar va biz ham Yer bilan birga harakatlanamiz.",
+   "show": [
+    "house",
+    "person standing"
+   ]
+  },
+  {
+   "say": "Bir to'liq aylanish yigirma to'rt soat davom etadi. Shundan kun va tun almashadi.",
+   "show": [
+    "sun",
+    "crescent moon"
+   ],
+   "big": "24 SOAT"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

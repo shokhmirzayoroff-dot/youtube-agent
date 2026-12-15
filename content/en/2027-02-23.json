@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-23",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Stars Twinkle? ✨ | Wonder Buddies #shorts",
+ "description": "Why do stars twinkle? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do stars twinkle",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do stars twinkle?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do stars twinkle?",
+   "show": [
+    "star"
+   ]
+  },
+  {
+   "say": "Stars are very, very far away.",
+   "show": [
+    "star",
+    "telescope"
+   ]
+  },
+  {
+   "say": "Their light has to pass through our wobbly, moving air.",
+   "show": [
+    "wind face",
+    "star"
+   ]
+  },
+  {
+   "say": "The moving air bends the light a tiny bit, again and again.",
+   "show": [
+    "sparkles",
+    "wind face"
+   ]
+  },
+  {
+   "say": "That makes stars look like they twinkle!",
+   "show": [
+    "glowing star"
+   ],
+   "big": "TWINKLE!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

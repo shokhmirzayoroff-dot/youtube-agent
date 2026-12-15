@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-31",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Astronauts Float? 👩‍🚀 | Wonder Buddies #shorts",
+ "description": "Why do astronauts float in space? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "astronauts for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do astronauts float in space?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do astronauts float in space?",
+   "show": [
+    "astronaut"
+   ]
+  },
+  {
+   "say": "The space station is zooming around Earth super fast.",
+   "show": [
+    "rocket",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "It's falling around Earth all the time, and the astronauts fall with it!",
+   "show": [
+    "astronaut",
+    "repeat button"
+   ]
+  },
+  {
+   "say": "Because everything falls together, they float!",
+   "show": [
+    "astronaut",
+    "sparkles"
+   ],
+   "big": "FLOAT!"
+  },
+  {
+   "say": "Astronauts even sleep in sleeping bags tied to the wall!",
+   "show": [
+    "sleeping face",
+    "astronaut"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

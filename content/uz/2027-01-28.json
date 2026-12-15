@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-28",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ko'z qo'rqoq, qo'l botir: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Ko'z qo'rqoq, qo'l botir\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Ko'z qo'rqoq, qo'l botir!",
+   "show": [
+    "eye",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Katta ish avvaliga qo'rqinchli ko'rinadi, lekin boshlasangiz, qo'llaringiz uni uddalaydi.",
+   "show": [
+    "flexed biceps",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Ko'p sahifali kitob ham bir sahifadan boshlab o'qiladi.",
+   "show": [
+    "open book",
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Esda tuting: Ko'z qo'rqoq, qo'l botir!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

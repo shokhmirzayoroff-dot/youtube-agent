@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-17",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Telefon orqali aytilgan birinchi so'zlar ☎️ #shorts",
+ "description": "Telefon orqali aytilgan birinchi so'zlar ☎️\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "telefon",
+  "tarix",
+  "ixtiro",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Birinchi telefon qo'ng'irog'ida qanday so'z aytilgan?",
+   "show": [
+    "telephone"
+   ]
+  },
+  {
+   "say": "Aleksandr Grem Bell telefonga bir ming sakkiz yuz yetmish oltinchi yilda patent olgan.",
+   "show": [
+    "telephone",
+    "calendar"
+   ],
+   "big": "1876"
+  },
+  {
+   "say": "Birinchi qo'ng'iroqda u yordamchisiga: Uotson, bu yoqqa keling, men sizni ko'rmoqchiman, degan.",
+   "show": [
+    "telephone receiver",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Avvaliga ko'pchilik telefonni shunchaki o'yinchoq deb o'ylagan.",
+   "show": [
+    "teddy bear",
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Bugun esa cho'ntagimizdagi telefon butun dunyo bilan bog'laydi!",
+   "show": [
+    "mobile phone",
+    "globe with meridians"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

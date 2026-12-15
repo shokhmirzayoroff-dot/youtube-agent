@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-01",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Frogs Drink Water? 🐸 | Wonder Buddies #shorts",
+ "description": "How do frogs drink water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "frogs for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do frogs drink water?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do frogs drink water?",
+   "show": [
+    "frog"
+   ]
+  },
+  {
+   "say": "Frogs don't drink with their mouths. They soak up water through their skin!",
+   "show": [
+    "frog",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Baby frogs are called tadpoles, and they live in water with a tail.",
+   "show": [
+    "frog",
+    "water wave"
+   ]
+  },
+  {
+   "say": "As they grow, they get legs, and their tail disappears.",
+   "show": [
+    "frog",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Some frogs can jump more than twenty times their own body length!",
+   "show": [
+    "frog",
+    "up arrow"
+   ],
+   "big": "BIG JUMP!"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

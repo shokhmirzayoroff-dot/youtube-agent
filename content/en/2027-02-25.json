@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-25",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Does Your Tongue Taste? 👅 | Wonder Buddies #shorts",
+ "description": "How does your tongue taste food? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "taste for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How does your tongue taste food?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How does your tongue taste food?",
+   "show": [
+    "tongue"
+   ]
+  },
+  {
+   "say": "Your tongue is covered with thousands of tiny taste buds.",
+   "show": [
+    "tongue",
+    "magnifying glass tilted left"
+   ],
+   "big": "TASTE BUDS"
+  },
+  {
+   "say": "They can taste sweet, salty, sour, and bitter.",
+   "show": [
+    "candy",
+    "lemon"
+   ]
+  },
+  {
+   "say": "Your nose helps too! That's why food tastes funny when you have a cold.",
+   "show": [
+    "nose",
+    "face with thermometer"
+   ]
+  },
+  {
+   "say": "What's your favorite taste?",
+   "show": [
+    "tongue",
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

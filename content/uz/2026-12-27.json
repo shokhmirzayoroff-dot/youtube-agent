@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-27",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Banan rezavor meva, qulupnay esa yo'q! 🍌 #shorts",
+ "description": "Banan rezavor meva, qulupnay esa yo'q! 🍌\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "banan",
+  "qiziqarli faktlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: banan aslida rezavor meva!",
+   "show": [
+    "banana"
+   ]
+  },
+  {
+   "say": "Botaniklar nuqtai nazaridan banan rezavor mevalar guruhiga kiradi.",
+   "show": [
+    "banana",
+    "microscope"
+   ]
+  },
+  {
+   "say": "Qulupnay esa, nomiga qaramay, haqiqiy rezavor emas!",
+   "show": [
+    "strawberry",
+    "cross mark"
+   ]
+  },
+  {
+   "say": "Bundan tashqari, bananda kaliy juda ko'p. Shuning uchun u mushaklar uchun foydali.",
+   "show": [
+    "banana",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Mevalar dunyosi biz o'ylagandan ancha qiziqroq!",
+   "show": [
+    "banana",
+    "strawberry"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

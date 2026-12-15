@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-28",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Octopuses Have Three Hearts! 🐙 | Wonder Buddies #shorts",
+ "description": "Did you know an octopus has three hearts? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "octopus for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Did you know an octopus has three hearts?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Did you know an octopus has three hearts?",
+   "show": [
+    "octopus"
+   ]
+  },
+  {
+   "say": "Two hearts pump blood to the gills, and one pumps blood to the rest of the body.",
+   "show": [
+    "anatomical heart",
+    "octopus"
+   ],
+   "big": "3 HEARTS"
+  },
+  {
+   "say": "And guess what? Octopus blood is blue, not red!",
+   "show": [
+    "blue heart",
+    "drop of blood"
+   ],
+   "big": "BLUE BLOOD"
+  },
+  {
+   "say": "An octopus can change its color in a blink to hide from danger.",
+   "show": [
+    "octopus",
+    "artist palette"
+   ]
+  },
+  {
+   "say": "It has eight bendy arms that can touch and even taste!",
+   "show": [
+    "octopus",
+    "tongue"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

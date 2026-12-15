@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-27",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does It Rain? 🌧️ | Wonder Buddies #shorts",
+ "description": "Why does it rain? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why does it rain",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why does it rain?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why does it rain?",
+   "show": [
+    "cloud with rain"
+   ]
+  },
+  {
+   "say": "Clouds are full of tiny drops of water.",
+   "show": [
+    "cloud",
+    "droplet"
+   ]
+  },
+  {
+   "say": "The tiny drops bump into each other and join to make bigger drops.",
+   "show": [
+    "droplet",
+    "people hugging"
+   ]
+  },
+  {
+   "say": "When the drops get too heavy, they fall down as rain!",
+   "show": [
+    "cloud with rain",
+    "down arrow"
+   ],
+   "big": "PLIP PLOP!"
+  },
+  {
+   "say": "The rain flows to rivers and oceans, and the water goes up again. It's the water cycle!",
+   "show": [
+    "water wave",
+    "repeat button"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

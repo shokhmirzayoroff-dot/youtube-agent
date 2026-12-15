@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-21",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Chaqmoq Quyoshdan ham issiq! ⚡ #shorts",
+ "description": "Chaqmoq Quyoshdan ham issiq! ⚡\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "chaqmoq",
+  "ilm-fan",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Chaqmoq haqida siz bilmagan hayratlanarli faktlar!",
+   "show": [
+    "high voltage"
+   ]
+  },
+  {
+   "say": "Chaqmoq urgan joyda havo Quyosh yuzasidan bir necha barobar qizib ketadi!",
+   "show": [
+    "high voltage",
+    "sun"
+   ],
+   "big": "QUYOSHDAN ISSIQ"
+  },
+  {
+   "say": "Momaqaldiroq bu qizib ketgan havoning keskin kengayishidan chiqqan ovoz.",
+   "show": [
+    "cloud with lightning",
+    "speaker high volume"
+   ]
+  },
+  {
+   "say": "Yorug'lik tovushdan ancha tez. Shuning uchun avval chaqmoqni ko'ramiz, keyin momaqaldiroqni eshitamiz.",
+   "show": [
+    "eye",
+    "ear"
+   ]
+  },
+  {
+   "say": "Chaqmoq va momaqaldiroq orasidagi soniyalarni uchga bo'lsangiz, chaqmoq necha kilometr uzoqda ekanini bilasiz!",
+   "show": [
+    "stopwatch",
+    "straight ruler"
+   ],
+   "big": "SONIYA ÷ 3"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

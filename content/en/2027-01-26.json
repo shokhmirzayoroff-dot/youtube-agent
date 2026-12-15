@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-26",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does Bread Get Fluffy? 🍞 | Wonder Buddies #shorts",
+ "description": "Why does bread get so soft and fluffy? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why does bread rise",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why does bread get so soft and fluffy?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why does bread get so soft and fluffy?",
+   "show": [
+    "bread"
+   ]
+  },
+  {
+   "say": "Bakers add tiny living helpers called yeast to the dough.",
+   "show": [
+    "bread",
+    "microscope"
+   ]
+  },
+  {
+   "say": "Yeast eats a little sugar and makes tiny gas bubbles.",
+   "show": [
+    "bubbles",
+    "candy"
+   ]
+  },
+  {
+   "say": "The bubbles puff up the dough, making it rise!",
+   "show": [
+    "bread",
+    "up arrow"
+   ],
+   "big": "RISE!"
+  },
+  {
+   "say": "When it bakes, the bubbles become the little holes in your bread.",
+   "show": [
+    "bread",
+    "fire"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

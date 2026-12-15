@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-28",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Suv haqida 4 ta ajoyib fakt 💧 #shorts",
+ "description": "Suv haqida 4 ta ajoyib fakt 💧\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "suv",
+  "ilm-fan",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Har kuni ichadigan suvimiz haqida to'rtta ajoyib fakt!",
+   "show": [
+    "droplet"
+   ]
+  },
+  {
+   "say": "Birinchi: suv muzlaganda kengayadi. Shuning uchun muz suvda cho'kmay, suzib yuradi.",
+   "show": [
+    "ice",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Ikkinchi: Yer yuzasining qariyb uchdan ikki qismi suv bilan qoplangan.",
+   "show": [
+    "globe showing europe-africa",
+    "water wave"
+   ],
+   "big": "71% SUV"
+  },
+  {
+   "say": "Uchinchi: Yerdagi suvning deyarli hammasi sho'r okean suvi. Ichimlik suvi juda oz!",
+   "show": [
+    "water wave",
+    "salt"
+   ],
+   "big": "97% SHO'R"
+  },
+  {
+   "say": "To'rtinchi: inson tanasining taxminan oltmish foizi suvdan iborat.",
+   "show": [
+    "person standing",
+    "droplet"
+   ],
+   "big": "60%"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

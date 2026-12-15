@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-24",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Registon maydoni: uchta madrasa siri 🕌 #shorts",
+ "description": "Registon maydoni: uchta madrasa siri 🕌\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "registon",
+  "samarqand",
+  "tarix",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Samarqanddagi Registon maydoni haqida qiziqarli faktlar!",
+   "show": [
+    "mosque"
+   ]
+  },
+  {
+   "say": "Registon so'zi qumli joy degan ma'noni bildiradi.",
+   "show": [
+    "desert",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Maydonda uchta madrasa bor: Ulug'bek, Sherdor va Tillakori madrasalari.",
+   "show": [
+    "mosque",
+    "school"
+   ],
+   "big": "3 MADRASA"
+  },
+  {
+   "say": "Eng qadimiysi Ulug'bek madrasasi o'n beshinchi asrda qurilgan.",
+   "show": [
+    "hourglass done",
+    "mosque"
+   ]
+  },
+  {
+   "say": "Sherdor madrasasi peshtoqida quyosh va sher tasvirlangan. Bu Samarqandning eng mashhur ramzlaridan biri!",
+   "show": [
+    "lion",
+    "sun"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

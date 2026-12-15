@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-02",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Balloons Float? 🎈 | Wonder Buddies #shorts",
+ "description": "Why do some balloons float up? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do balloons float",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do some balloons float up?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do some balloons float up?",
+   "show": [
+    "balloon"
+   ]
+  },
+  {
+   "say": "Floating balloons are filled with a gas called helium.",
+   "show": [
+    "balloon",
+    "bubbles"
+   ]
+  },
+  {
+   "say": "Helium is lighter than the air around us.",
+   "show": [
+    "balloon",
+    "balance scale"
+   ],
+   "big": "LIGHTER!"
+  },
+  {
+   "say": "So the heavier air pushes the balloon up, up, up!",
+   "show": [
+    "balloon",
+    "up arrow"
+   ]
+  },
+  {
+   "say": "Balloons you blow up with your mouth don't float, because your breath isn't lighter than air.",
+   "show": [
+    "balloon",
+    "face with open mouth"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

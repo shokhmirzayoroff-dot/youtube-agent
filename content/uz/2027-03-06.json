@@ -1,0 +1,69 @@
+{
+ "date": "2027-03-06",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Get the ball rolling — inglizcha ibora ⚽ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Get the ball rolling\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "get the ball rolling",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Get the ball rolling.",
+   "show": [
+    "soccer ball"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: to'pni dumalatmoq. Ma'nosi esa: ishni boshlab yubormoq!",
+   "show": [
+    "soccer ball",
+    "rocket"
+   ]
+  },
+  {
+   "say": "Uchrashuvni boshlamoqchi bo'lsangiz, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "soccer ball"
+   ]
+  },
+  {
+   "say": "Let's get the ball rolling!",
+   "show": [
+    "rocket",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Qani, ishni boshlaymiz!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

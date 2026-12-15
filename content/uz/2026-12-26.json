@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-26",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Hit the books — inglizcha ibora 📚 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Hit the books\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "hit the books",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Hit the books.",
+   "show": [
+    "books"
+   ],
+   "big": "HIT THE BOOKS",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: kitoblarni ur. Ma'nosi esa: astoydil o'qishga kirishmoq!",
+   "show": [
+    "books",
+    "open book"
+   ]
+  },
+  {
+   "say": "Ertaga imtihon bo'lsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "books"
+   ]
+  },
+  {
+   "say": "I have an exam tomorrow, so I need to hit the books.",
+   "show": [
+    "open book",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Ertaga imtihonim bor, astoydil o'qishim kerak.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

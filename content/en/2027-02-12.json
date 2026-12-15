@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-12",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "The Biggest Animal Ever! 🐋 | Wonder Buddies #shorts",
+ "description": "What is the biggest animal ever? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "whales for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is the biggest animal ever?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is the biggest animal ever?",
+   "show": [
+    "spouting whale"
+   ]
+  },
+  {
+   "say": "It's the blue whale! It's even bigger than the biggest dinosaurs.",
+   "show": [
+    "spouting whale",
+    "sauropod"
+   ],
+   "big": "BIGGEST EVER"
+  },
+  {
+   "say": "Its heart is about as heavy as a big motorbike.",
+   "show": [
+    "anatomical heart",
+    "motorcycle"
+   ]
+  },
+  {
+   "say": "But blue whales eat tiny little animals called krill.",
+   "show": [
+    "shrimp",
+    "spouting whale"
+   ]
+  },
+  {
+   "say": "Their songs can travel very far under the sea!",
+   "show": [
+    "spouting whale",
+    "musical note"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

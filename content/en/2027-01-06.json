@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-06",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does Every Snowflake Have Six Sides? ❄️ | Wonder Buddies #shorts",
+ "description": "Why do snowflakes have six sides? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "snowflakes for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do snowflakes have six sides?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do snowflakes have six sides?",
+   "show": [
+    "snowflake"
+   ]
+  },
+  {
+   "say": "Snowflakes are made of frozen water.",
+   "show": [
+    "snowflake",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Tiny bits of water always stick together in a six-sided shape when they freeze.",
+   "show": [
+    "snowflake",
+    "sparkles"
+   ],
+   "big": "6 SIDES"
+  },
+  {
+   "say": "As a snowflake falls, it grows new arms that are all a little different.",
+   "show": [
+    "snowflake",
+    "down arrow"
+   ]
+  },
+  {
+   "say": "Every snowflake takes its own path, so they all look a bit different!",
+   "show": [
+    "snowflake",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

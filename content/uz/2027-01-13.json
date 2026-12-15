@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-13",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Buyuk ipak yo'li: Samarqand dunyoning markazida 🐫 #shorts",
+ "description": "Buyuk ipak yo'li: Samarqand dunyoning markazida 🐫\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ipak yo'li",
+  "tarix",
+  "samarqand",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Buyuk ipak yo'li haqida qiziqarli faktlar!",
+   "show": [
+    "camel",
+    "world map"
+   ]
+  },
+  {
+   "say": "Bu yo'l Xitoydan O'rta yer dengizigacha cho'zilgan savdo yo'llari tarmog'i bo'lgan.",
+   "show": [
+    "world map",
+    "camel"
+   ]
+  },
+  {
+   "say": "Samarqand va Buxoro shu yo'lning eng muhim shaharlaridan bo'lgan.",
+   "show": [
+    "mosque",
+    "camel"
+   ]
+  },
+  {
+   "say": "Bu yo'l orqali ipak, ziravorlar va qimmatbaho toshlar tashilgan.",
+   "show": [
+    "gem stone",
+    "hot pepper"
+   ]
+  },
+  {
+   "say": "Lekin eng muhimi, yo'l orqali bilim, ixtirolar va g'oyalar ham tarqalgan.",
+   "show": [
+    "light bulb",
+    "books"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

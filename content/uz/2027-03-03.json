@@ -1,0 +1,62 @@
+{
+ "date": "2027-03-03",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Olimpiada o'yinlari qachon boshlangan? 🏅 #shorts",
+ "description": "Olimpiada o'yinlari qachon boshlangan? 🏅\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "olimpiada",
+  "tarix",
+  "sport",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Olimpiada o'yinlari haqida qiziqarli faktlar!",
+   "show": [
+    "1st place medal"
+   ]
+  },
+  {
+   "say": "Birinchi qayd etilgan Olimpiada miloddan avvalgi yetti yuz yetmish oltinchi yilda Yunonistonda o'tkazilgan.",
+   "show": [
+    "classical building",
+    "calendar"
+   ],
+   "big": "MIL. AVV. 776"
+  },
+  {
+   "say": "O'shanda faqat bitta musobaqa bo'lgan: qisqa masofaga yugurish.",
+   "show": [
+    "person running"
+   ]
+  },
+  {
+   "say": "O'yinlar har to'rt yilda bir marta o'tkazilgan. Bu an'ana hozir ham davom etadi.",
+   "show": [
+    "calendar",
+    "repeat button"
+   ],
+   "big": "4 YILDA 1"
+  },
+  {
+   "say": "Zamonaviy Olimpiada bir ming sakkiz yuz to'qson oltinchi yilda Afinada qayta boshlangan.",
+   "show": [
+    "1st place medal",
+    "sparkles"
+   ],
+   "big": "1896"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

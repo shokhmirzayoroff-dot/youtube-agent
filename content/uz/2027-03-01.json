@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-01",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Quyosh tizimidagi eng katta vulqon qayerda? 🌋 #shorts",
+ "description": "Quyosh tizimidagi eng katta vulqon qayerda? 🌋\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "vulqon",
+  "kosmos",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Vulqonlar haqida hayratlanarli faktlar!",
+   "show": [
+    "volcano"
+   ]
+  },
+  {
+   "say": "Vulqondan chiqadigan lava ming darajagacha qiziydi.",
+   "show": [
+    "volcano",
+    "fire"
+   ],
+   "big": "1000°C"
+  },
+  {
+   "say": "Yerda mingdan ortiq faol vulqon bor.",
+   "show": [
+    "volcano",
+    "globe showing europe-africa"
+   ],
+   "big": "1000+"
+  },
+  {
+   "say": "Quyosh tizimidagi eng katta vulqon Marsda joylashgan. U Everestdan ikki barobardan ham baland!",
+   "show": [
+    "mountain",
+    "rocket"
+   ]
+  },
+  {
+   "say": "Yupiterning Io degan yo'ldoshi esa eng ko'p vulqonli jism hisoblanadi.",
+   "show": [
+    "ringed planet",
+    "volcano"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

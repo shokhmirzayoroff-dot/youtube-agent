@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-15",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "A Dog's Nose Is Like a Fingerprint! 🐶 | Wonder Buddies #shorts",
+ "description": "Did you know every dog's nose is different? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "dogs for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Did you know every dog's nose is different?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Did you know every dog's nose is different?",
+   "show": [
+    "dog face"
+   ]
+  },
+  {
+   "say": "Every dog has its own nose pattern, just like your fingerprint!",
+   "show": [
+    "dog face",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Dogs can smell much, much better than people.",
+   "show": [
+    "dog face",
+    "nose"
+   ],
+   "big": "SUPER SNIFFER"
+  },
+  {
+   "say": "That's why dogs help find lost people and things.",
+   "show": [
+    "dog face",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Dogs cool down by panting with their tongues out!",
+   "show": [
+    "dog face",
+    "tongue"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

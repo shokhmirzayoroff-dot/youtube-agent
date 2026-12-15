@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-17",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Is a Rainforest? 🌳 | Wonder Buddies #shorts",
+ "description": "What is a rainforest? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "rainforest for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is a rainforest?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is a rainforest?",
+   "show": [
+    "deciduous tree"
+   ]
+  },
+  {
+   "say": "A rainforest is a forest where it rains a lot, almost every day.",
+   "show": [
+    "cloud with rain",
+    "deciduous tree"
+   ]
+  },
+  {
+   "say": "The trees grow super tall and make a green roof.",
+   "show": [
+    "deciduous tree",
+    "up arrow"
+   ]
+  },
+  {
+   "say": "More than half of all the kinds of plants and animals live in rainforests!",
+   "show": [
+    "parrot",
+    "frog"
+   ],
+   "big": "SO MANY!"
+  },
+  {
+   "say": "Rainforests help clean the air we breathe.",
+   "show": [
+    "wind face",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

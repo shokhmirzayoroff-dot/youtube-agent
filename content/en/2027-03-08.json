@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-08",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Chameleons Catch Bugs? 🦎 | Wonder Buddies #shorts",
+ "description": "How do chameleons catch bugs? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "chameleons for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do chameleons catch bugs?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do chameleons catch bugs?",
+   "show": [
+    "lizard"
+   ]
+  },
+  {
+   "say": "A chameleon shoots out its long, sticky tongue super fast!",
+   "show": [
+    "lizard",
+    "tongue"
+   ],
+   "big": "ZAP!"
+  },
+  {
+   "say": "Each of its eyes can look in a different direction at the same time.",
+   "show": [
+    "lizard",
+    "eye"
+   ]
+  },
+  {
+   "say": "Chameleons change color to show how they feel or when it's hot or cold.",
+   "show": [
+    "lizard",
+    "artist palette"
+   ]
+  },
+  {
+   "say": "Their feet grip branches like little hands.",
+   "show": [
+    "lizard",
+    "deciduous tree"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

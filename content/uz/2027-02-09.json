@@ -1,0 +1,70 @@
+{
+ "date": "2027-02-09",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "On cloud nine — inglizcha ibora ☁️ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"On cloud nine\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "on cloud nine",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "On cloud nine.",
+   "show": [
+    "cloud"
+   ],
+   "big": "ON CLOUD NINE",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: to'qqizinchi bulut ustida. Ma'nosi esa: juda-juda xursand bo'lmoq!",
+   "show": [
+    "cloud",
+    "star-struck"
+   ]
+  },
+  {
+   "say": "Kimdir juda xursand bo'lsa, u haqida shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "cloud"
+   ]
+  },
+  {
+   "say": "She was on cloud nine after the good news.",
+   "show": [
+    "star-struck",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: U yaxshi xabardan keyin juda xursand edi.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

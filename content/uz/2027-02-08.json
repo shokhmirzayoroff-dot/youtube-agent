@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-08",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Oltin nega zanglamaydi? 🪙 Oltin haqida faktlar #shorts",
+ "description": "Oltin nega zanglamaydi? 🪙 Oltin haqida faktlar\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "oltin",
+  "kimyo",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Oltin haqida qiziqarli faktlar!",
+   "show": [
+    "coin"
+   ]
+  },
+  {
+   "say": "Oltin zanglamaydi va yaltirashini yo'qotmaydi. Shuning uchun qadimgi oltin buyumlar hozir ham yaltiraydi.",
+   "show": [
+    "coin",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Oltin juda og'ir. U bir xil hajmdagi suvdan o'n to'qqiz barobar og'irroq.",
+   "show": [
+    "coin",
+    "droplet"
+   ],
+   "big": "19 BAROBAR"
+  },
+  {
+   "say": "Oltin shunchalik yumshoqki, uni bolg'a bilan qog'ozdan ham yupqa qilib yoyish mumkin.",
+   "show": [
+    "hammer",
+    "page facing up"
+   ]
+  },
+  {
+   "say": "Oltin hatto ba'zi elektron qurilmalar ichida ham ishlatiladi!",
+   "show": [
+    "mobile phone",
+    "coin"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

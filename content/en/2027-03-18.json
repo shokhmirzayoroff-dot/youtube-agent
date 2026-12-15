@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-18",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "You Have More Than 600 Muscles! 💪 | Wonder Buddies #shorts",
+ "description": "How many muscles do you have? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "muscles for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How many muscles do you have?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How many muscles do you have?",
+   "show": [
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "You have more than six hundred muscles in your body!",
+   "show": [
+    "flexed biceps",
+    "person standing"
+   ],
+   "big": "600+"
+  },
+  {
+   "say": "Muscles pull on your bones to help you move.",
+   "show": [
+    "bone",
+    "person running"
+   ]
+  },
+  {
+   "say": "Your heart is a muscle too, and it never stops working.",
+   "show": [
+    "anatomical heart",
+    "flexed biceps"
+   ]
+  },
+  {
+   "say": "Even smiling uses muscles in your face. Let's smile!",
+   "show": [
+    "smiling face with smiling eyes",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

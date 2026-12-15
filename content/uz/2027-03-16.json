@@ -1,0 +1,69 @@
+{
+ "date": "2027-03-16",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Every cloud has a silver lining — inglizcha ibora 🌤️ Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Every cloud has a silver lining\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "every cloud has a silver lining",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Every cloud has a silver lining.",
+   "show": [
+    "sun behind cloud"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: har bulutning kumush cheti bor. Ma'nosi esa: har qanday yomon holatning yaxshi tomoni ham bor!",
+   "show": [
+    "sun behind cloud",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Do'stingiz xafa bo'lsa, unga shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "sun behind cloud"
+   ]
+  },
+  {
+   "say": "Don't be sad. Every cloud has a silver lining.",
+   "show": [
+    "sparkles",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Xafa bo'lma. Har yomonlikning yaxshi tomoni ham bor.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

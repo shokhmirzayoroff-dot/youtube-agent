@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-15",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Pingvin otasi tuxumni oyog'ida saqlaydi! 🐧 #shorts",
+ "description": "Pingvin otasi tuxumni oyog'ida saqlaydi! 🐧\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "pingvin",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Pingvinlar haqida qiziqarli faktlar!",
+   "show": [
+    "penguin"
+   ]
+  },
+  {
+   "say": "Pingvinlar ucha olmaydi, lekin suvda juda tez va chaqqon suzadi.",
+   "show": [
+    "penguin",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Imperator pingvinlarda tuxumni ota pingvin oyog'i ustida, qorni ostida ikki oyga yaqin isitib turadi.",
+   "show": [
+    "penguin",
+    "egg"
+   ],
+   "big": "~2 OY"
+  },
+  {
+   "say": "Qattiq sovuqda pingvinlar bir-biriga zich yopishib, birga isinadi.",
+   "show": [
+    "penguin",
+    "snowflake"
+   ]
+  },
+  {
+   "say": "Yovvoyi pingvinlarning deyarli barchasi Yerning janubiy yarim sharida yashaydi.",
+   "show": [
+    "globe showing americas",
+    "penguin"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

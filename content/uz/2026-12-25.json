@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-25",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Tuya o'rkachida suv saqlamaydi! 🐫 #shorts",
+ "description": "Tuya o'rkachida suv saqlamaydi! 🐫\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "tuya",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Cho'l kemasi tuya haqida hayratlanarli faktlar!",
+   "show": [
+    "camel"
+   ]
+  },
+  {
+   "say": "Ko'pchilik tuya o'rkachida suv saqlaydi deb o'ylaydi. Aslida u yerda yog' to'planadi!",
+   "show": [
+    "camel",
+    "cross mark"
+   ],
+   "big": "YOG', SUV EMAS"
+  },
+  {
+   "say": "Ovqat topilmaganda tuya shu yog'dan kuch oladi.",
+   "show": [
+    "camel",
+    "battery"
+   ]
+  },
+  {
+   "say": "Tuya juda qisqa vaqtda yuz litrdan ortiq suv icha oladi.",
+   "show": [
+    "droplet",
+    "stopwatch"
+   ],
+   "big": "100+ LITR"
+  },
+  {
+   "say": "Uning uzun kipriklari va qo'shimcha ko'z qovog'i ko'zlarini qum bo'ronidan himoya qiladi.",
+   "show": [
+    "eye",
+    "desert"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

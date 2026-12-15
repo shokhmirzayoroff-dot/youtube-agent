@@ -14,6 +14,9 @@ on:
 
 concurrency: daily-shorts
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -64,3 +67,21 @@ jobs:
           name: ${{ matrix.channel }}-${{ steps.pick.outputs.date }}
           path: out/*.mp4
           retention-days: 7
+
+  # Keeps a record of every upload. The commit also keeps the repository "active",
+  # so GitHub never pauses this schedule (it pauses after 60 days without activity).
+  log:
+    needs: build
+    if: always() && github.event.inputs.mode != 'none'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Record uploads
+        run: |
+          D="${{ github.event.inputs.date }}"
+          [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
+          echo "$D ${{ needs.build.result }} run ${{ github.run_id }}" >> content/published.log
+          git config user.name "youtube-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/published.log
+          git commit -m "Log uploads for $D" && git push || echo "nothing to push"

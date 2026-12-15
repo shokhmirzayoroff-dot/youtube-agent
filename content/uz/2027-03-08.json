@@ -1,0 +1,62 @@
+{
+ "date": "2027-03-08",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Antarktida: Yerdagi eng sovuq joy 🥶 #shorts",
+ "description": "Antarktida: Yerdagi eng sovuq joy 🥶\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "antarktida",
+  "geografiya",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Antarktida haqida hayratlanarli faktlar!",
+   "show": [
+    "snowflake",
+    "penguin"
+   ]
+  },
+  {
+   "say": "U yerda o'lchangan eng past harorat minus sakson to'qqiz daraja!",
+   "show": [
+    "thermometer",
+    "cold face"
+   ],
+   "big": "-89°C"
+  },
+  {
+   "say": "Yerdagi chuchuk suvning katta qismi Antarktida muzlarida saqlanadi.",
+   "show": [
+    "ice",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Hayron qolasiz, Antarktida dunyodagi eng quruq cho'l hisoblanadi, chunki u yerda yog'in juda kam.",
+   "show": [
+    "desert",
+    "snowflake"
+   ],
+   "big": "SOVUQ CHO'L"
+  },
+  {
+   "say": "U yerda doimiy aholi yo'q, faqat olimlar vaqtincha yashab ishlaydi.",
+   "show": [
+    "scientist",
+    "penguin"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

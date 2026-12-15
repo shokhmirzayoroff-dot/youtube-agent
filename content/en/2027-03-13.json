@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-13",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Does an Elevator Go Up? 🛗 | Wonder Buddies #shorts",
+ "description": "How does an elevator go up and down? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do elevators work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How does an elevator go up and down?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How does an elevator go up and down?",
+   "show": [
+    "elevator"
+   ]
+  },
+  {
+   "say": "An elevator hangs from strong steel ropes.",
+   "show": [
+    "up arrow",
+    "link"
+   ]
+  },
+  {
+   "say": "A motor at the top pulls the ropes to lift the elevator.",
+   "show": [
+    "gear",
+    "up arrow"
+   ],
+   "big": "UP WE GO!"
+  },
+  {
+   "say": "A heavy weight on the other side helps balance it, so the motor works less.",
+   "show": [
+    "balance scale",
+    "down arrow"
+   ]
+  },
+  {
+   "say": "Elevators have safety brakes to keep everyone safe!",
+   "show": [
+    "shield",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

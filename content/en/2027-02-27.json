@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-27",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Does a Microwave Heat Food? 🍲 | Wonder Buddies #shorts",
+ "description": "How does a microwave heat food? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how does a microwave work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How does a microwave heat food?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How does a microwave heat food?",
+   "show": [
+    "pot of food"
+   ]
+  },
+  {
+   "say": "A microwave makes invisible waves inside the box.",
+   "show": [
+    "sparkles",
+    "pot of food"
+   ]
+  },
+  {
+   "say": "The waves make the tiny bits of water in food wiggle super fast.",
+   "show": [
+    "droplet",
+    "dashing away"
+   ],
+   "big": "WIGGLE!"
+  },
+  {
+   "say": "All that wiggling makes heat, and your food gets warm!",
+   "show": [
+    "fire",
+    "pot of food"
+   ]
+  },
+  {
+   "say": "Always ask a grown-up before using the microwave.",
+   "show": [
+    "thumbs up",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

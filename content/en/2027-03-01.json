@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-01",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Parrots Talk? 🦜 | Wonder Buddies #shorts",
+ "description": "How can parrots copy our words? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "parrots for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How can parrots copy our words?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How can parrots copy our words?",
+   "show": [
+    "parrot"
+   ]
+  },
+  {
+   "say": "Parrots are great at copying sounds they hear again and again.",
+   "show": [
+    "parrot",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "They use their tongue and throat to make words, not lips like us.",
+   "show": [
+    "parrot",
+    "tongue"
+   ]
+  },
+  {
+   "say": "Parrots use their feet like hands to hold their food.",
+   "show": [
+    "parrot",
+    "green apple"
+   ]
+  },
+  {
+   "say": "Some big parrots can live for more than fifty years!",
+   "show": [
+    "parrot",
+    "birthday cake"
+   ],
+   "big": "50+ YEARS"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

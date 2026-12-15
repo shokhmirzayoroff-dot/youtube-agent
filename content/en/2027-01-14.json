@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-14",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Need Sleep? 😴 | Wonder Buddies #shorts",
+ "description": "Why do we need to sleep? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "sleep for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we need to sleep?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we need to sleep?",
+   "show": [
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "When you sleep, your body rests and grows.",
+   "show": [
+    "sleeping face",
+    "up arrow"
+   ]
+  },
+  {
+   "say": "Your brain sorts out everything you learned that day.",
+   "show": [
+    "brain",
+    "books"
+   ]
+  },
+  {
+   "say": "That's why a good sleep helps you think and play better!",
+   "show": [
+    "light bulb",
+    "star-struck"
+   ]
+  },
+  {
+   "say": "Kids need lots of sleep, around ten hours or more every night.",
+   "show": [
+    "bed",
+    "crescent moon"
+   ],
+   "big": "LOTS OF SLEEP"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

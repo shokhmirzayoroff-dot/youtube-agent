@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-11",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "No Two Fingerprints Are the Same! 🖐️ | Wonder Buddies #shorts",
+ "description": "Did you know your fingerprints are one of a kind? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "fingerprints for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Did you know your fingerprints are one of a kind?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Did you know your fingerprints are one of a kind?",
+   "show": [
+    "hand with fingers splayed"
+   ]
+  },
+  {
+   "say": "Look at your fingertips. Those little swirly lines are your fingerprints!",
+   "show": [
+    "hand with fingers splayed",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Nobody else in the whole world has the same ones.",
+   "show": [
+    "globe showing europe-africa",
+    "sparkles"
+   ],
+   "big": "ONLY YOU!"
+  },
+  {
+   "say": "Not even twins!",
+   "show": [
+    "people hugging",
+    "cross mark"
+   ]
+  },
+  {
+   "say": "Fingerprints help your fingers grip things.",
+   "show": [
+    "hand with fingers splayed",
+    "green apple"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

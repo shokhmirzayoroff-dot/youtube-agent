@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-08",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Are Sloths So Slow? 🦥 | Wonder Buddies #shorts",
+ "description": "Why are sloths so slow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "sloths for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why are sloths so slow?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why are sloths so slow?",
+   "show": [
+    "sloth"
+   ]
+  },
+  {
+   "say": "Sloths eat leaves, which don't give them much energy. So they move slowly to save it.",
+   "show": [
+    "sloth",
+    "leaf fluttering in wind"
+   ]
+  },
+  {
+   "say": "Sloths sleep for many hours every day.",
+   "show": [
+    "sloth",
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "Tiny green plants called algae can grow in their fur. It helps them hide in the trees!",
+   "show": [
+    "sloth",
+    "seedling"
+   ]
+  },
+  {
+   "say": "And surprise! Sloths are good swimmers.",
+   "show": [
+    "sloth",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

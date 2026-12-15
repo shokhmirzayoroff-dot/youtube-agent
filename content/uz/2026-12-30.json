@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-30",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ibn Sino: 1000 yillik tibbiyot kitobi 📖 #shorts",
+ "description": "Ibn Sino: 1000 yillik tibbiyot kitobi 📖\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ibn sino",
+  "tarix",
+  "buxoro",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Buyuk olim Abu Ali ibn Sino haqida qiziqarli faktlar!",
+   "show": [
+    "scroll",
+    "stethoscope"
+   ]
+  },
+  {
+   "say": "Ibn Sino to'qqiz yuz sakseninchi yilda Buxoro yaqinidagi Afshona qishlog'ida tug'ilgan.",
+   "show": [
+    "calendar",
+    "house"
+   ],
+   "big": "980"
+  },
+  {
+   "say": "Rivoyatlarga ko'ra, u o'n yoshidayoq Qur'onni to'liq yod olgan.",
+   "show": [
+    "open book",
+    "brain"
+   ]
+  },
+  {
+   "say": "Uning Tib qonunlari kitobi Yevropa universitetlarida bir necha asr davomida darslik bo'lgan.",
+   "show": [
+    "books",
+    "school"
+   ],
+   "big": "TIB QONUNLARI"
+  },
+  {
+   "say": "G'arbda uni Avitsenna deb atashadi va tibbiyot otasi deb hurmat qilishadi.",
+   "show": [
+    "stethoscope",
+    "glowing star"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

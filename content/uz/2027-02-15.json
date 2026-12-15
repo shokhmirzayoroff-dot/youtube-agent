@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-15",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yer markazi Quyoshdek issiq! 🌍🔥 #shorts",
+ "description": "Yer markazi Quyoshdek issiq! 🌍🔥\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "yer",
+  "geologiya",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Oyog'imiz ostida, Yer qa'rida nima bor?",
+   "show": [
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Yer markazigacha olti ming to'rt yuz kilometrga yaqin masofa bor.",
+   "show": [
+    "straight ruler",
+    "globe showing europe-africa"
+   ],
+   "big": "6 400 KM"
+  },
+  {
+   "say": "Yer yadrosi taxminan Quyosh yuzasidek issiq!",
+   "show": [
+    "fire",
+    "sun"
+   ]
+  },
+  {
+   "say": "Odamlar qazigan eng chuqur quduq atigi o'n ikki kilometrcha. Bu Yer markazigacha bo'lgan yo'lning juda oz qismi.",
+   "show": [
+    "pick",
+    "straight ruler"
+   ],
+   "big": "12 KM"
+  },
+  {
+   "say": "Vulqonlardan chiqadigan lava ham Yer qa'ridagi eritilgan toshlardir.",
+   "show": [
+    "volcano",
+    "fire"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

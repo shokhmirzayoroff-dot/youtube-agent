@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-19",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Jellyfish Have No Brain! 🪼 | Wonder Buddies #shorts",
+ "description": "Does a jellyfish have a brain? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "jellyfish for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Does a jellyfish have a brain?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Does a jellyfish have a brain?",
+   "show": [
+    "jellyfish"
+   ]
+  },
+  {
+   "say": "Nope! Jellyfish have no brain, no heart, and no bones.",
+   "show": [
+    "brain",
+    "cross mark"
+   ],
+   "big": "NO BRAIN!"
+  },
+  {
+   "say": "Their bodies are almost all water.",
+   "show": [
+    "droplet",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Jellyfish have been around even longer than the dinosaurs!",
+   "show": [
+    "sauropod",
+    "hourglass done"
+   ]
+  },
+  {
+   "say": "They float along with the ocean currents.",
+   "show": [
+    "water wave",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "date": "2027-01-02",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Once in a blue moon — inglizcha ibora 🌕 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Once in a blue moon\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "once in a blue moon",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Once in a blue moon.",
+   "show": [
+    "full moon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: ko'k oyda bir marta. Ma'nosi esa: juda kamdan-kam!",
+   "show": [
+    "full moon",
+    "blue circle"
+   ]
+  },
+  {
+   "say": "Biror ishni juda kam qilsangiz, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "full moon"
+   ]
+  },
+  {
+   "say": "I eat fast food once in a blue moon.",
+   "show": [
+    "blue circle",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Fast-fudni juda kamdan-kam yeyman.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

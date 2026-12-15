@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-29",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do Leaves Change Color? 🍂 | Wonder Buddies #shorts",
+ "description": "Why do leaves change color in fall? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do leaves change color",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do leaves change color in fall?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do leaves change color in fall?",
+   "show": [
+    "fallen leaf"
+   ]
+  },
+  {
+   "say": "Leaves are green because of a green helper that makes food from sunlight.",
+   "show": [
+    "leaf fluttering in wind",
+    "sun"
+   ]
+  },
+  {
+   "say": "In fall, days get shorter and colder, so trees stop making that green.",
+   "show": [
+    "fallen leaf",
+    "cold face"
+   ]
+  },
+  {
+   "say": "When the green fades away, yellow and orange colors that were hiding show up!",
+   "show": [
+    "maple leaf",
+    "fallen leaf"
+   ],
+   "big": "SURPRISE!"
+  },
+  {
+   "say": "Then the leaves fall, and the tree rests for winter.",
+   "show": [
+    "deciduous tree",
+    "snowflake"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

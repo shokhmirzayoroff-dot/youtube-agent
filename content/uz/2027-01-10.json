@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-10",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Kosmonavtlar kosmosda bo'yi o'sadi! 🚀 #shorts",
+ "description": "Kosmonavtlar kosmosda bo'yi o'sadi! 🚀\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "kosmonavt",
+  "kosmos",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: kosmosda odamning bo'yi uzayadi!",
+   "show": [
+    "astronaut"
+   ]
+  },
+  {
+   "say": "Yerda tortishish kuchi umurtqalarimizni bir-biriga siqib turadi.",
+   "show": [
+    "globe showing europe-africa",
+    "down arrow"
+   ]
+  },
+  {
+   "say": "Kosmosda bu siqilish yo'q, shuning uchun umurtqa pog'onasi biroz cho'ziladi.",
+   "show": [
+    "astronaut",
+    "straight ruler"
+   ]
+  },
+  {
+   "say": "Kosmonavtlarning bo'yi bir necha santimetrgacha o'sishi mumkin!",
+   "show": [
+    "astronaut",
+    "up arrow"
+   ],
+   "big": "+5 SM GACHA"
+  },
+  {
+   "say": "Yerga qaytgach esa bo'ylari yana avvalgi holatiga qaytadi.",
+   "show": [
+    "rocket",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

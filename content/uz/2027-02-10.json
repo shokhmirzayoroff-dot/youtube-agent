@@ -1,0 +1,63 @@
+{
+ "date": "2027-02-10",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Alisher Navoiy va Xamsa 📜 #shorts",
+ "description": "Alisher Navoiy va Xamsa 📜\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "navoiy",
+  "tarix",
+  "adabiyot",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Buyuk shoir Alisher Navoiy haqida qiziqarli faktlar!",
+   "show": [
+    "scroll",
+    "feather"
+   ]
+  },
+  {
+   "say": "Navoiy bir ming to'rt yuz qirq birinchi yilda Hirot shahrida tug'ilgan.",
+   "show": [
+    "calendar",
+    "house"
+   ],
+   "big": "1441"
+  },
+  {
+   "say": "U besh dostondan iborat Xamsa asarini yaratgan.",
+   "show": [
+    "books",
+    "sparkles"
+   ],
+   "big": "5 DOSTON"
+  },
+  {
+   "say": "Navoiy turkiy tilda ham fors tilidagidek go'zal she'r yozish mumkinligini isbotlagan.",
+   "show": [
+    "speech balloon",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Shuning uchun uni o'zbek adabiyotining asoschisi deb hurmat qilamiz.",
+   "show": [
+    "glowing star",
+    "open book"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

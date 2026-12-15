@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-25",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Polar Bears Have Black Skin! 🐻‍❄️ | Wonder Buddies #shorts",
+ "description": "Did you know polar bears have black skin? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "polar bears for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Did you know polar bears have black skin?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Did you know polar bears have black skin?",
+   "show": [
+    "polar bear"
+   ]
+  },
+  {
+   "say": "Under all that fluffy fur, a polar bear's skin is black!",
+   "show": [
+    "polar bear",
+    "black circle"
+   ],
+   "big": "BLACK SKIN"
+  },
+  {
+   "say": "Their fur isn't really white. Each hair is see-through, and it looks white in the light.",
+   "show": [
+    "polar bear",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Polar bears are great swimmers and can swim for a long time.",
+   "show": [
+    "polar bear",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Their big paws work like snowshoes on the ice!",
+   "show": [
+    "polar bear",
+    "snowflake"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

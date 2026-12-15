@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-24",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ilm olish — igna bilan quduq qazish: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Ilm olish — igna bilan quduq qazish\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Ilm olish — igna bilan quduq qazish!",
+   "show": [
+    "books",
+    "pick"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Ilm olish oson emas. Xuddi igna bilan quduq qazigandek, sabr va ko'p mehnat talab qiladi.",
+   "show": [
+    "pick",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Har kuni bir nechta yangi so'z yodlasangiz, bir yilda minglab so'zni bilasiz.",
+   "show": [
+    "open book",
+    "graduation cap"
+   ]
+  },
+  {
+   "say": "Esda tuting: Ilm olish — igna bilan quduq qazish!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-01",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Fil xartumida 40 000 ta muskul bor! 🐘 #shorts",
+ "description": "Fil xartumida 40 000 ta muskul bor! 🐘\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "fil",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Fil haqida hayratlanarli faktlar!",
+   "show": [
+    "elephant"
+   ]
+  },
+  {
+   "say": "Fil quruqlikdagi eng katta hayvon.",
+   "show": [
+    "elephant",
+    "1st place medal"
+   ]
+  },
+  {
+   "say": "Uning xartumida qirq mingga yaqin muskul bor. U bilan ham og'ir yog'ochni ko'taradi, ham bitta yong'oqni oladi.",
+   "show": [
+    "elephant",
+    "flexed biceps"
+   ],
+   "big": "40 000"
+  },
+  {
+   "say": "Fil katta quloqlarini yelpig'ichdek silkitib, issiqda salqinlanadi.",
+   "show": [
+    "elephant",
+    "sun"
+   ]
+  },
+  {
+   "say": "Fil bolasi onasining qornida qariyb yigirma ikki oy yuradi. Bu hayvonlar orasida eng uzun muddatlardan biri.",
+   "show": [
+    "baby",
+    "calendar"
+   ],
+   "big": "22 OY"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

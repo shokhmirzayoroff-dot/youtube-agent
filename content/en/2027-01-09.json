@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-09",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Does a Light Bulb Glow? 💡 | Wonder Buddies #shorts",
+ "description": "How does a light bulb glow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how does a light bulb work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How does a light bulb glow?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How does a light bulb glow?",
+   "show": [
+    "light bulb"
+   ]
+  },
+  {
+   "say": "When you flip the switch, electricity flows into the bulb.",
+   "show": [
+    "high voltage",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Inside, the electricity makes a tiny part shine bright.",
+   "show": [
+    "light bulb",
+    "sparkles"
+   ],
+   "big": "GLOW!"
+  },
+  {
+   "say": "Long ago, people used candles and oil lamps for light.",
+   "show": [
+    "candle",
+    "hourglass done"
+   ]
+  },
+  {
+   "say": "Remember to turn off the light when you leave the room!",
+   "show": [
+    "light bulb",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

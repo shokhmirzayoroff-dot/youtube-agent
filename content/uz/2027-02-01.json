@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-01",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Chaqaloqda kattalardan ko'p suyak bor! 🦴 #shorts",
+ "description": "Chaqaloqda kattalardan ko'p suyak bor! 🦴\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "suyaklar",
+  "inson tanasi",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Suyaklarimiz haqida hayratlanarli faktlar!",
+   "show": [
+    "bone"
+   ]
+  },
+  {
+   "say": "Katta odamning tanasida ikki yuz oltita suyak bor.",
+   "show": [
+    "bone",
+    "person standing"
+   ],
+   "big": "206 TA"
+  },
+  {
+   "say": "Chaqaloq esa uch yuzga yaqin suyak bilan tug'iladi. Ular o'sgan sari bir-biriga qo'shilib ketadi.",
+   "show": [
+    "baby",
+    "bone"
+   ],
+   "big": "~300 TA"
+  },
+  {
+   "say": "Eng kichik suyak quloq ichida joylashgan. U guruch donidan ham kichik!",
+   "show": [
+    "ear",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Eng uzun suyak esa son suyagi. U tanamizni ko'tarib turadi.",
+   "show": [
+    "leg",
+    "bone"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

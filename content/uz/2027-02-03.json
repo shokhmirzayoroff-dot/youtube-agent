@@ -1,0 +1,63 @@
+{
+ "date": "2027-02-03",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Bobur: Andijondan Hindistonga 👑 #shorts",
+ "description": "Bobur: Andijondan Hindistonga 👑\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "bobur",
+  "tarix",
+  "boburiylar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Zahiriddin Muhammad Bobur haqida qiziqarli faktlar!",
+   "show": [
+    "crown",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Bobur bir ming to'rt yuz sakson uchinchi yilda Andijonda tug'ilgan.",
+   "show": [
+    "calendar",
+    "castle"
+   ],
+   "big": "1483"
+  },
+  {
+   "say": "U o'n ikki yoshida taxtga o'tirgan.",
+   "show": [
+    "crown",
+    "boy"
+   ],
+   "big": "12 YOSHDA"
+  },
+  {
+   "say": "Keyinchalik u Hindistonda Boburiylar saltanatiga asos solgan. Bu saltanat uch yuz yildan ortiq yashagan.",
+   "show": [
+    "world map",
+    "crown"
+   ]
+  },
+  {
+   "say": "Mashhur Toj Mahalni ham uning avlodi Shoh Jahon qurdirgan. Boburning Boburnoma asari esa hozirgacha o'qiladi.",
+   "show": [
+    "mosque",
+    "open book"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

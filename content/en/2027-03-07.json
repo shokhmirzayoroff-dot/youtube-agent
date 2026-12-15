@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-07",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "What Is the Milky Way? 🌌 | Wonder Buddies #shorts",
+ "description": "What is the Milky Way? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "milky way for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "What is the Milky Way?",
+ "scenes": [
+  {
+   "say": "Hi buddies! What is the Milky Way?",
+   "show": [
+    "milky way"
+   ]
+  },
+  {
+   "say": "The Milky Way is our galaxy, a giant family of stars.",
+   "show": [
+    "milky way",
+    "star"
+   ]
+  },
+  {
+   "say": "It has billions and billions of stars!",
+   "show": [
+    "sparkles",
+    "star"
+   ],
+   "big": "BILLIONS!"
+  },
+  {
+   "say": "Our sun and Earth are inside it.",
+   "show": [
+    "sun",
+    "globe showing europe-africa"
+   ]
+  },
+  {
+   "say": "On a dark night, far from city lights, you can see it as a cloudy band in the sky.",
+   "show": [
+    "milky way",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

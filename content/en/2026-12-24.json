@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-24",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Sneeze? 🤧 | Wonder Buddies #shorts",
+ "description": "Why do we sneeze? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do we sneeze",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we sneeze?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why do we sneeze?",
+   "show": [
+    "sneezing face"
+   ]
+  },
+  {
+   "say": "Sometimes dust or pollen gets inside your nose and tickles it.",
+   "show": [
+    "nose",
+    "blossom"
+   ]
+  },
+  {
+   "say": "Your body wants it out, fast!",
+   "show": [
+    "dashing away"
+   ]
+  },
+  {
+   "say": "So it takes a big breath and blows the air out with a big sneeze. Achoo!",
+   "show": [
+    "sneezing face",
+    "wind face"
+   ],
+   "big": "ACHOO!"
+  },
+  {
+   "say": "Always sneeze into a tissue or your elbow to keep germs away!",
+   "show": [
+    "roll of paper",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

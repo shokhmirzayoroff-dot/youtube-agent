@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-28",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Akulalar daraxtlardan qadimiyroq! 🦈 #shorts",
+ "description": "Akulalar daraxtlardan qadimiyroq! 🦈\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "akula",
+  "tarix",
+  "tabiat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "HAFTA FAKTI",
+ "scenes": [
+  {
+   "say": "Haftaning eng qiziq fakti: akulalar daraxtlardan ham oldin paydo bo'lgan!",
+   "show": [
+    "shark"
+   ]
+  },
+  {
+   "say": "Akulalar okeanlarda to'rt yuz million yildan ortiq vaqtdan beri yashaydi.",
+   "show": [
+    "shark",
+    "hourglass done"
+   ],
+   "big": "400 MLN+ YIL"
+  },
+  {
+   "say": "Birinchi daraxtlar esa ulardan keyin paydo bo'lgan.",
+   "show": [
+    "deciduous tree",
+    "seedling"
+   ]
+  },
+  {
+   "say": "Akulalar hatto dinozavrlardan ham qadimiyroq!",
+   "show": [
+    "shark",
+    "t-rex"
+   ]
+  },
+  {
+   "say": "Ular haqiqiy tirik qazilmalar!",
+   "show": [
+    "shark",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

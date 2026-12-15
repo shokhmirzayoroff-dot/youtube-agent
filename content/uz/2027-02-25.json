@@ -1,0 +1,60 @@
+{
+ "date": "2027-02-25",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "O'zingga ravo ko'rmaganni o'zgaga ravo ko'rma: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"O'zingga ravo ko'rmaganni o'zgaga ravo ko'rma\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: O'zingga ravo ko'rmaganni o'zgaga ravo ko'rma!",
+   "show": [
+    "balance scale",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "O'zingizga yoqmaydigan ishni boshqalarga ham qilmang.",
+   "show": [
+    "red heart",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Sizni masxara qilishsa xafa bo'lasiz. Demak, siz ham hech kimni masxara qilmang.",
+   "show": [
+    "handshake",
+    "smiling face with smiling eyes"
+   ]
+  },
+  {
+   "say": "Esda tuting: O'zingga ravo ko'rmaganni o'zgaga ravo ko'rma!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

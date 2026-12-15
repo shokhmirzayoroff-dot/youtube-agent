@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-31",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Bir yigitga yetmish hunar oz: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Bir yigitga yetmish hunar oz\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Bir yigitga yetmish hunar oz!",
+   "show": [
+    "hammer and wrench",
+    "laptop"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Inson qanchalik ko'p hunar bilsa, hayotda shunchalik qiynalmaydi.",
+   "show": [
+    "laptop",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Masalan: Bugun dasturlash, til yoki oddiy ta'mirlash ishini o'rgansangiz, ertaga albatta asqotadi.",
+   "show": [
+    "gear",
+    "light bulb"
+   ]
+  },
+  {
+   "say": "Esda tuting: Bir yigitga yetmish hunar oz!",
+   "show": [
+    "sparkles",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

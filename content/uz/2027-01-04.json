@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-04",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Yorug'lik qanchalik tez? ☀️ 8 daqiqalik sayohat #shorts",
+ "description": "Yorug'lik qanchalik tez? ☀️ 8 daqiqalik sayohat\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "yorug'lik",
+  "fizika",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Olamdagi eng tez narsa nima? Bu yorug'lik!",
+   "show": [
+    "light bulb",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "Yorug'lik bir soniyada uch yuz ming kilometr yo'l bosadi.",
+   "show": [
+    "stopwatch",
+    "dashing away"
+   ],
+   "big": "300 000 KM/S"
+  },
+  {
+   "say": "Bir soniyada yorug'lik Yer atrofini yetti martadan ko'proq aylanib chiqa oladi!",
+   "show": [
+    "globe showing europe-africa"
+   ],
+   "big": "7 MARTA"
+  },
+  {
+   "say": "Quyosh nuri bizgacha taxminan sakkiz daqiqada yetib keladi.",
+   "show": [
+    "sun",
+    "hourglass not done"
+   ],
+   "big": "8 DAQIQA"
+  },
+  {
+   "say": "Demak, Quyoshga qaraganingizda uni sakkiz daqiqa oldingi holatida ko'rasiz!",
+   "show": [
+    "sun",
+    "eye"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

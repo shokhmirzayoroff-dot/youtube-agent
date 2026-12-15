@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-20",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Batteries Work? 🔋 | Wonder Buddies #shorts",
+ "description": "How do batteries make power? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do batteries work",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do batteries make power?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do batteries make power?",
+   "show": [
+    "battery"
+   ]
+  },
+  {
+   "say": "A battery stores energy inside, like a tiny lunch box of power.",
+   "show": [
+    "battery",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "When you connect it, the energy flows out as electricity.",
+   "show": [
+    "high voltage",
+    "battery"
+   ]
+  },
+  {
+   "say": "That's what makes toys, flashlights, and remotes work!",
+   "show": [
+    "teddy bear",
+    "flashlight"
+   ],
+   "big": "POWER!"
+  },
+  {
+   "say": "When it's empty, some batteries can be charged again.",
+   "show": [
+    "battery",
+    "repeat button"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

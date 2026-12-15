@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-05",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Bambuk bir kunda deyarli 1 metr o'sadi! 🎋 #shorts",
+ "description": "Bambuk bir kunda deyarli 1 metr o'sadi! 🎋\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "bambuk",
+  "o'simliklar",
+  "tabiat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "O'simliklar haqida hayratlanarli faktlar!",
+   "show": [
+    "seedling"
+   ]
+  },
+  {
+   "say": "Ba'zi bambuk turlari bir kunda to'qson santimetrgacha o'sadi!",
+   "show": [
+    "seedling",
+    "straight ruler"
+   ],
+   "big": "~90 SM"
+  },
+  {
+   "say": "O'simliklar quyosh nuri, suv va havodan o'zlari uchun ovqat tayyorlaydi.",
+   "show": [
+    "sun",
+    "seedling"
+   ]
+  },
+  {
+   "say": "Bu jarayonda ular biz nafas oladigan kislorodni chiqaradi.",
+   "show": [
+    "deciduous tree",
+    "wind face"
+   ]
+  },
+  {
+   "say": "Shuning uchun daraxt ekish havoni tozalashga yordam beradi!",
+   "show": [
+    "deciduous tree",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

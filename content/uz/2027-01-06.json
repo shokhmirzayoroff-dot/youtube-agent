@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-06",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Algebra va algoritm so'zlari Xorazmiydan! 🧮 #shorts",
+ "description": "Algebra va algoritm so'zlari Xorazmiydan! 🧮\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "xorazmiy",
+  "tarix",
+  "matematika",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Har kuni ishlatadigan ikki so'z bobomizning nomidan kelib chiqqanini bilasizmi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Muhammad ibn Muso al-Xorazmiy to'qqizinchi asrda Bag'doddagi mashhur Bilimlar uyida ishlagan.",
+   "show": [
+    "classical building",
+    "books"
+   ]
+  },
+  {
+   "say": "Uning al-jabr nomli kitobidan algebra so'zi kelib chiqqan.",
+   "show": [
+    "open book",
+    "abacus"
+   ],
+   "big": "ALGEBRA"
+  },
+  {
+   "say": "Algoritm so'zi esa uning o'z ismi, al-Xorazmiydan olingan.",
+   "show": [
+    "laptop",
+    "gear"
+   ],
+   "big": "ALGORITM"
+  },
+  {
+   "say": "Bugun har bir kompyuter va telefon algoritmlar asosida ishlaydi!",
+   "show": [
+    "mobile phone",
+    "laptop"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

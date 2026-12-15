@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-16",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Hit the sack — inglizcha ibora 😴 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Hit the sack\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "hit the sack",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Hit the sack.",
+   "show": [
+    "bed"
+   ],
+   "big": "HIT THE SACK",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: qopni urmoq. Ma'nosi esa: uxlashga yotmoq!",
+   "show": [
+    "bed",
+    "sleeping face"
+   ]
+  },
+  {
+   "say": "Juda charchagan bo'lsangiz, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "bed"
+   ]
+  },
+  {
+   "say": "I'm so tired, I'm going to hit the sack.",
+   "show": [
+    "sleeping face",
+    "speech balloon"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: Juda charchadim, uxlashga yotaman.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

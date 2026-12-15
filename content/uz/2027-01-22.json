@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-22",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Chumoli o'z vaznidan o'nlab barobar og'ir yuk ko'taradi! 🐜 #shorts",
+ "description": "Chumoli o'z vaznidan o'nlab barobar og'ir yuk ko'taradi! 🐜\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "chumoli",
+  "hasharotlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Kichkina, lekin kuchli chumolilar haqida faktlar!",
+   "show": [
+    "ant"
+   ]
+  },
+  {
+   "say": "Chumoli o'z vaznidan o'nlab barobar og'irroq yukni ko'tara oladi.",
+   "show": [
+    "ant",
+    "flexed biceps"
+   ],
+   "big": "O'NLAB BAROBAR"
+  },
+  {
+   "say": "Chumolilar bir-biri bilan maxsus hidlar yordamida gaplashadi.",
+   "show": [
+    "ant",
+    "nose"
+   ]
+  },
+  {
+   "say": "Ular jamoa bo'lib ishlaydi: biri ovqat topadi, biri uyni quradi, biri bolalarni boqadi.",
+   "show": [
+    "ant",
+    "house"
+   ]
+  },
+  {
+   "say": "Chumolilar Yer yuzida dinozavrlar davridan beri yashab kelmoqda!",
+   "show": [
+    "ant",
+    "sauropod"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2027-02-05",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "A Baby Kangaroo Is as Small as a Jelly Bean! 🦘 | Wonder Buddies #shorts",
+ "description": "How big is a baby kangaroo? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "kangaroo for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How big is a baby kangaroo?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How big is a baby kangaroo?",
+   "show": [
+    "kangaroo"
+   ]
+  },
+  {
+   "say": "A newborn kangaroo, called a joey, is about the size of a jelly bean!",
+   "show": [
+    "kangaroo",
+    "candy"
+   ],
+   "big": "TINY!"
+  },
+  {
+   "say": "The joey crawls into its mom's pouch and stays there for months.",
+   "show": [
+    "kangaroo",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Kangaroos hop on their strong back legs.",
+   "show": [
+    "kangaroo",
+    "up arrow"
+   ]
+  },
+  {
+   "say": "They use their big tail to help them balance.",
+   "show": [
+    "kangaroo",
+    "balance scale"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "date": "2027-03-12",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ilonlar tili bilan hid sezadi! 🐍 #shorts",
+ "description": "Ilonlar tili bilan hid sezadi! 🐍\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ilon",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Ilonlar haqida qiziqarli faktlar!",
+   "show": [
+    "snake"
+   ]
+  },
+  {
+   "say": "Ilon tilini tez-tez chiqarib, havodagi hidlarni ushlaydi.",
+   "show": [
+    "snake",
+    "nose"
+   ]
+  },
+  {
+   "say": "Ilonning ko'z qovog'i yo'q. Shuning uchun u ko'zini ochib uxlaydi.",
+   "show": [
+    "snake",
+    "eye"
+   ]
+  },
+  {
+   "say": "O'sgan sari ilon eski terisini butunlay tashlab yuboradi.",
+   "show": [
+    "snake",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Ko'p ilonlar o'ljasini chaynamasdan, butunligicha yutadi.",
+   "show": [
+    "snake",
+    "mouse"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

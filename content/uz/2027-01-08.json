@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-08",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Delfinlar bir ko'zini ochib uxlaydi! 🐬 #shorts",
+ "description": "Delfinlar bir ko'zini ochib uxlaydi! 🐬\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "delfin",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Delfinlar haqida hayratlanarli faktlar!",
+   "show": [
+    "dolphin"
+   ]
+  },
+  {
+   "say": "Delfin uxlaganda miyasining faqat yarmi dam oladi, bir ko'zi esa ochiq turadi.",
+   "show": [
+    "dolphin",
+    "eye"
+   ],
+   "big": "YARIM UYQU"
+  },
+  {
+   "say": "Shu tufayli u uyquda ham nafas olish uchun suv yuzasiga chiqa oladi.",
+   "show": [
+    "dolphin",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Har bir delfinning o'ziga xos hushtagi bor. Olimlar buni delfinning ismiga o'xshatishadi.",
+   "show": [
+    "dolphin",
+    "musical note"
+   ]
+  },
+  {
+   "say": "Delfinlar tovush aks-sadosi yordamida suv ostida ov qiladi.",
+   "show": [
+    "dolphin",
+    "fish"
+   ]
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

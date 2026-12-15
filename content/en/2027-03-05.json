@@ -1,0 +1,61 @@
+{
+ "date": "2027-03-05",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "A Starfish Is Not a Fish! ⭐ | Wonder Buddies #shorts",
+ "description": "Is a starfish really a fish? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "sea stars for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Is a starfish really a fish?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Is a starfish really a fish?",
+   "show": [
+    "star"
+   ]
+  },
+  {
+   "say": "No! Starfish are called sea stars, and they're not fish at all.",
+   "show": [
+    "star",
+    "cross mark"
+   ],
+   "big": "NOT A FISH"
+  },
+  {
+   "say": "A sea star can grow back a lost arm!",
+   "show": [
+    "star",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "It doesn't have a brain, but it has a tiny eye at the end of each arm.",
+   "show": [
+    "star",
+    "eye"
+   ]
+  },
+  {
+   "say": "Sea stars move using hundreds of tiny tube feet.",
+   "show": [
+    "star",
+    "water wave"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}
