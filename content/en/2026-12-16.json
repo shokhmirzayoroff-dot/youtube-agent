@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-16",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Is the Sky Blue? ☀️🌈 | Wonder Buddies #shorts",
+ "description": "Why is the sky blue and why are sunsets orange? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidsscience #whyisthesky #shorts",
+ "tags": ["why is the sky blue", "science for kids", "kids learning", "wonder buddies", "shorts"],
+ "hook": "Why is the sky blue?",
+ "scenes": [
+  {"say": "Hi buddies! Have you ever wondered, why is the sky blue?", "show": ["thinking face"]},
+  {"say": "Sunlight looks white, but it is really made of all the colors of the rainbow!", "show": ["sun with face", "rainbow"]},
+  {"say": "When sunlight hits the tiny bits of air, the blue light bounces around the most.", "show": ["wind face", "blue circle"]},
+  {"say": "So blue light reaches us from every part of the sky. That's why the sky looks blue!", "show": ["sun behind cloud"], "big": "BLUE!"},
+  {"say": "At sunset, sunlight travels through lots more air. The blue gets lost, so we see orange and red!", "show": ["sunset"]},
+  {"say": "Now you know! Subscribe for a new wonder every day!", "show": ["glowing star", "red heart"]}
+ ]
+}

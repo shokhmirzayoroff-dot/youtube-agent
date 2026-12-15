@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-16",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Asalarilar haqida 4 ta hayratlanarli fakt 🐝 #shorts",
+ "description": "Asalarilarning nechta ko'zi bor? Ular qanday gaplashadi? Bu videoda asalarilar haqida siz bilmagan 4 ta qiziqarli fakt!\n\nHar kuni soat 18:00 da yangi qiziqarli fakt. Obuna bo'ling! 🔔\n\n#bilasizmi #qiziqarlifaktlar #asalari #shorts #uzbek",
+ "tags": ["bilasizmi", "qiziqarli faktlar", "asalari", "uzbek", "shorts", "qiziqarli dunyo"],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {"say": "Asalarilar haqida siz bilmagan to'rtta hayratlanarli fakt!", "show": ["honeybee"]},
+  {"say": "Birinchi: asalarining beshta ko'zi bor. Ikkitasi katta, uchtasi esa boshining tepasida.", "show": ["eye"], "big": "5 TA KO'Z"},
+  {"say": "Ikkinchi: asalarilar raqs orqali gaplashadi. Raqs bilan gullar qayerdaligini bir-biriga ko'rsatadi.", "show": ["honeybee", "blossom"]},
+  {"say": "Uchinchi: bitta asalari butun umri davomida atigi choy qoshig'ining o'n ikkidan bir qismicha asal yig'adi.", "show": ["honey pot", "spoon"], "big": "1/12 QOSHIQ"},
+  {"say": "To'rtinchi: asal deyarli buzilmaydi. Olimlar qadimgi Misr qabrlaridan ham asal topishgan.", "show": ["honey pot", "classical building"], "big": "MING YILLAR!"},
+  {"say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va kanalga obuna bo'ling!", "show": ["bell"]}
+ ]
+}

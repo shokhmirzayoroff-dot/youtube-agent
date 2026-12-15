@@ -1,0 +1,6 @@
+node_modules/
+out/
+engine/public/cache/
+*.work/
+__pycache__/
+samples/
