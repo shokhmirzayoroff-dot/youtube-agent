@@ -1,0 +1,66 @@
+name: Daily Shorts
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 16:00 Tashkent: build + upload, YouTube publishes at 18:00
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Script date (YYYY-MM-DD). Empty = today in Tashkent."
+        required: false
+      mode:
+        description: "schedule = publish at 18:00 Tashkent, private = upload as private, none = only build"
+        default: schedule
+
+concurrency: daily-shorts
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [uz, en]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: engine/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy requests
+          cd engine && npm ci && npx remotion browser ensure
+      - name: Pick script
+        id: pick
+        run: |
+          D="${{ github.event.inputs.date }}"
+          [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
+          F="content/${{ matrix.channel }}/$D.json"
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ -f "$F" ]; then echo "file=$F" >> "$GITHUB_OUTPUT"; else echo "::warning::No script $F"; fi
+      - name: Build video
+        if: steps.pick.outputs.file
+        run: python scripts/make_video.py "${{ steps.pick.outputs.file }}" out
+      - name: Upload to YouTube
+        if: steps.pick.outputs.file && github.event.inputs.mode != 'none'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: |
+          META="out/${{ matrix.channel }}-${{ steps.pick.outputs.date }}.meta.json"
+          if [ "${{ github.event.inputs.mode }}" = "private" ]; then
+            python scripts/upload.py "$META" --private
+          else
+            python scripts/upload.py "$META" --publish-at "${{ steps.pick.outputs.date }}T13:00:00Z"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.pick.outputs.file
+        with:
+          name: ${{ matrix.channel }}-${{ steps.pick.outputs.date }}
+          path: out/*.mp4
+          retention-days: 7
