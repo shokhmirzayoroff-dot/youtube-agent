@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-19",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Airplanes Fly? ✈️ | Wonder Buddies #shorts",
+ "description": "Airplanes are super heavy. So how do they fly? Let's find out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do airplanes fly",
+  "airplanes for kids",
+  "science for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do airplanes fly?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Airplanes are super heavy. So how do they fly?",
+   "show": [
+    "airplane"
+   ]
+  },
+  {
+   "say": "First, big engines push the plane forward, faster and faster down the runway.",
+   "show": [
+    "airplane",
+    "dashing away"
+   ]
+  },
+  {
+   "say": "The wings are shaped to push air down as the plane zooms along.",
+   "show": [
+    "wind face"
+   ]
+  },
+  {
+   "say": "When the wings push air down, the air pushes the wings up. That push is called lift!",
+   "show": [
+    "airplane"
+   ],
+   "big": "LIFT!"
+  },
+  {
+   "say": "With enough speed and lift, up, up, up the plane goes into the sky!",
+   "show": [
+    "airplane",
+    "cloud"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

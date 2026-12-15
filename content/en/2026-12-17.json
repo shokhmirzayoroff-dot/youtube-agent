@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-17",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Do We Hiccup? 😮 | Wonder Buddies #shorts",
+ "description": "Hic! Why do we hiccup? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "why do we hiccup",
+  "hiccups",
+  "human body for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why do we hiccup?",
+ "scenes": [
+  {
+   "say": "Hic! Hi buddies! Why do we hiccup?",
+   "show": [
+    "face with hand over mouth"
+   ]
+  },
+  {
+   "say": "Under your lungs is a big muscle called the diaphragm. It helps you breathe in and out.",
+   "show": [
+    "lungs"
+   ]
+  },
+  {
+   "say": "Sometimes it gets tickled and jumps all by itself. Then you gulp air really fast!",
+   "show": [
+    "zany face",
+    "wind face"
+   ]
+  },
+  {
+   "say": "Your throat snaps shut, and the air makes a funny sound. Hic!",
+   "show": [
+    "face with open mouth"
+   ],
+   "big": "HIC!"
+  },
+  {
+   "say": "Eating too fast or fizzy drinks can start hiccups. Most go away in a few minutes.",
+   "show": [
+    "hourglass not done",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-18",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "How Do Bees Make Honey? 🐝🍯 | Wonder Buddies #shorts",
+ "description": "How do busy bees turn flowers into sweet honey? Let's find out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "how do bees make honey",
+  "bees for kids",
+  "animals for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "How do bees make honey?",
+ "scenes": [
+  {
+   "say": "Hi buddies! How do busy bees make sweet honey?",
+   "show": [
+    "honeybee"
+   ]
+  },
+  {
+   "say": "First, a bee drinks sweet juice from flowers. It is called nectar.",
+   "show": [
+    "honeybee",
+    "sunflower"
+   ]
+  },
+  {
+   "say": "The bee carries the nectar home in a special honey stomach and shares it with other bees.",
+   "show": [
+    "honeybee",
+    "droplet"
+   ]
+  },
+  {
+   "say": "In the hive, bees flap their wings like tiny fans to dry the nectar. It turns into thick, sticky honey!",
+   "show": [
+    "dashing away",
+    "honey pot"
+   ],
+   "big": "FLAP FLAP!"
+  },
+  {
+   "say": "Then they close each honey cell with wax, like putting a lid on a jar.",
+   "show": [
+    "honey pot",
+    "sparkles"
+   ]
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}

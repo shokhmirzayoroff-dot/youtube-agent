@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-20",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Ulug'bek rasadxonasi: teleskopsiz 1000 dan ortiq yulduz! 🔭 #shorts",
+ "description": "Mirzo Ulug'bek va Samarqand rasadxonasi haqida hayratlanarli faktlar.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ulug'bek",
+  "tarix",
+  "samarqand",
+  "astronomiya",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Olti yuz yil oldin Samarqandda dunyodagi eng mashhur rasadxonalardan biri qurilgan!",
+   "show": [
+    "telescope",
+    "star"
+   ]
+  },
+  {
+   "say": "Uni buyuk olim va hukmdor Mirzo Ulug'bek o'n beshinchi asrda qurdirgan.",
+   "show": [
+    "classical building",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Ulug'bek va uning olimlari mingdan ortiq yulduzning osmondagi o'rnini aniq o'lchab chiqishgan.",
+   "show": [
+    "star",
+    "milky way"
+   ],
+   "big": "1000+ YULDUZ"
+  },
+  {
+   "say": "Ular bir yilning uzunligini ham hisoblashgan, atigi bir daqiqaga yaqin xato bilan!",
+   "show": [
+    "calendar",
+    "stopwatch"
+   ]
+  },
+  {
+   "say": "Bularning hammasi teleskop ixtiro qilinishidan ancha oldin, oddiy ko'z bilan qilingan!",
+   "show": [
+    "eye",
+    "exploding head"
+   ]
+  },
+  {
+   "say": "Bobolarimiz bilan faxrlanasizmi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "red heart",
+    "bell"
+   ]
+  }
+ ]
+}

@@ -89,7 +89,7 @@ def main(script_path, out_dir):
     scenes, parts, t = [], [], 0.4
     for k, sc in enumerate(script["scenes"]):
         mp3 = work / f"s{k}.mp3"
-        words = asyncio.run(tts(sc["say"], voice, rate, mp3))
+        words = asyncio.run(tts(sc["say"], sc.get("voice", voice), sc.get("rate", rate), mp3))
         words = attach_punctuation(words, sc["say"])
         d = duration(mp3)
         scenes.append({

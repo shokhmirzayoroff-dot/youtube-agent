@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-17",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Sabr tagi — sariq oltin: bu maqol nimani anglatadi? 🌱 #shorts",
+ "description": "\"Sabr tagi — sariq oltin\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "sabr",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Sabr tagi sariq oltin!",
+   "show": [
+    "hourglass not done",
+    "coin"
+   ]
+  },
+  {
+   "say": "Bu nimani anglatadi? Shoshilmasdan, sabr bilan harakat qilgan odam oxirida katta natijaga erishadi.",
+   "show": [
+    "snail",
+    "trophy"
+   ]
+  },
+  {
+   "say": "Masalan, kichik urug' ekdingiz. Har kuni suv quyasiz, lekin u darhol daraxt bo'lib qolmaydi.",
+   "show": [
+    "seedling",
+    "droplet"
+   ]
+  },
+  {
+   "say": "Sabr qilsangiz, bir kun u katta daraxtga aylanadi va shirin meva beradi.",
+   "show": [
+    "deciduous tree",
+    "red apple"
+   ]
+  },
+  {
+   "say": "Til o'rganish, sport va o'qish ham xuddi shunday. Har kuni ozgina, lekin to'xtamasdan!",
+   "show": [
+    "books",
+    "flexed biceps"
+   ],
+   "big": "HAR KUNI OZGINA"
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "speech balloon",
+    "bell"
+   ]
+  }
+ ]
+}

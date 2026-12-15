@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-19",
+ "channel": "uz",
+ "voice": "uz-UZ-MadinaNeural",
+ "rate": "+8%",
+ "title": "Piece of cake — inglizcha ibora 🍰 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"piece of cake\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Piece of cake.",
+   "show": [
+    "shortcake"
+   ],
+   "big": "PIECE OF CAKE",
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: bir bo'lak tort. Lekin aslida bu ibora juda oson degan ma'noni bildiradi!",
+   "show": [
+    "shortcake",
+    "thumbs up"
+   ]
+  },
+  {
+   "say": "Masalan, do'stingiz imtihon qiyinmidi deb so'rasa, shunday javob berasiz:",
+   "show": [
+    "school",
+    "open book"
+   ]
+  },
+  {
+   "say": "The exam was a piece of cake!",
+   "show": [
+    "graduation cap",
+    "partying face"
+   ],
+   "voice": "en-US-AnaNeural"
+  },
+  {
+   "say": "Ya'ni: imtihon juda oson edi! Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "speech balloon",
+    "bell"
+   ]
+  }
+ ]
+}

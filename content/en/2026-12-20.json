@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-20",
+ "channel": "en",
+ "voice": "en-US-AnaNeural",
+ "rate": "+0%",
+ "madeForKids": true,
+ "title": "Why Does the Moon Change Shape? 🌙 | Wonder Buddies #shorts",
+ "description": "Why does the Moon look different every night? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "tags": [
+  "moon phases for kids",
+  "why does the moon change shape",
+  "space for kids",
+  "wonder buddies",
+  "science for kids",
+  "kids learning",
+  "shorts"
+ ],
+ "hook": "Why does the Moon change shape?",
+ "scenes": [
+  {
+   "say": "Hi buddies! Why does the Moon look different every night?",
+   "show": [
+    "full moon",
+    "waxing crescent moon"
+   ]
+  },
+  {
+   "say": "The Moon does not make its own light. It shines because sunlight bounces off it.",
+   "show": [
+    "sun",
+    "full moon"
+   ]
+  },
+  {
+   "say": "Half of the Moon is always lit by the Sun, like a ball next to a lamp.",
+   "show": [
+    "light bulb",
+    "full moon"
+   ]
+  },
+  {
+   "say": "As the Moon travels around the Earth, we see different amounts of that bright half.",
+   "show": [
+    "globe showing europe-africa",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "Sometimes it's a thin crescent, sometimes a big round full Moon. One whole trip takes about a month!",
+   "show": [
+    "crescent moon",
+    "full moon"
+   ],
+   "big": "ABOUT 1 MONTH"
+  },
+  {
+   "say": "Now you know! Subscribe for a new wonder every day!",
+   "show": [
+    "glowing star",
+    "red heart"
+   ]
+  }
+ ]
+}
