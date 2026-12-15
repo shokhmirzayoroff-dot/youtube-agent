@@ -23,10 +23,10 @@ jobs:
       matrix:
         channel: [uz, en]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22, cache: npm, cache-dependency-path: engine/package-lock.json }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install
         run: |
@@ -58,7 +58,7 @@ jobs:
           else
             python scripts/upload.py "$META" --publish-at "${{ steps.pick.outputs.date }}T13:00:00Z"
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always() && steps.pick.outputs.file
         with:
           name: ${{ matrix.channel }}-${{ steps.pick.outputs.date }}
