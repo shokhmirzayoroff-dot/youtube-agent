@@ -5,7 +5,7 @@
 Needs environment variables (stored as GitHub Actions secrets, never in the repo):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_UZ / YT_REFRESH_TOKEN_EN
 """
-import argparse, json, os, sys, time
+import argparse, datetime, json, os, sys, time
 from pathlib import Path
 
 import requests
@@ -23,6 +23,9 @@ def access_token(channel):
         "grant_type": "refresh_token",
     }, timeout=30)
     if r.status_code != 200:
+        if "expired or revoked" in r.text or "invalid_grant" in r.text:
+            print(f"::error::YouTube access for the {channel} channel has expired or was revoked. "
+                  f"Make a new refresh token (OAuth Playground) and update the secret YT_REFRESH_TOKEN_{channel.upper()}.")
         sys.exit(f"Token refresh failed: {r.status_code} {r.text}")
     return r.json()["access_token"]
 
@@ -42,7 +45,8 @@ def main():
     status = {"selfDeclaredMadeForKids": bool(meta.get("madeForKids")), "containsSyntheticMedia": False}
     if a.private:
         status["privacyStatus"] = "private"
-    elif a.publish_at:
+    elif a.publish_at and datetime.datetime.fromisoformat(a.publish_at.replace("Z", "+00:00")) > \
+            datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=15):
         status["privacyStatus"] = "private"  # YouTube makes it public at publishAt
         status["publishAt"] = a.publish_at
     else:

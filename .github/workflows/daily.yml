@@ -2,7 +2,7 @@ name: Daily Shorts
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 16:00 Tashkent: build + upload, YouTube publishes at 18:00
+    - cron: "17 3 * * *"   # 08:17 Tashkent: build + upload early (GitHub can delay schedules by hours); YouTube publishes at 18:00
   workflow_dispatch:
     inputs:
       date:
