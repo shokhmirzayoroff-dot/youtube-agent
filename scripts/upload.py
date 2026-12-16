@@ -17,9 +17,9 @@ CHUNK = 8 * 1024 * 1024
 
 def access_token(channel):
     r = requests.post(TOKEN_URL, data={
-        "client_id": os.environ["YT_CLIENT_ID"],
-        "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ[f"YT_REFRESH_TOKEN_{channel.upper()}"],
+        "client_id": os.environ["YT_CLIENT_ID"].strip(),
+        "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ[f"YT_REFRESH_TOKEN_{channel.upper()}"].strip(),
         "grant_type": "refresh_token",
     }, timeout=30)
     if r.status_code != 200:
@@ -27,7 +27,11 @@ def access_token(channel):
             print(f"::error::YouTube access for the {channel} channel has expired or was revoked. "
                   f"Make a new refresh token (OAuth Playground) and update the secret YT_REFRESH_TOKEN_{channel.upper()}.")
         sys.exit(f"Token refresh failed: {r.status_code} {r.text}")
-    return r.json()["access_token"]
+    tok = r.json()["access_token"].strip()
+    if any(c.isspace() for c in tok):
+        sys.exit("::error::Google returned an unusable access token. Check that the secret "
+                 f"YT_REFRESH_TOKEN_{channel.upper()} holds only the refresh token (starts with 1//), nothing else.")
+    return tok
 
 
 def main():

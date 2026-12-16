@@ -11,6 +11,9 @@ on:
       mode:
         description: "schedule = publish at 18:00 Tashkent, private = upload as private, none = only build"
         default: schedule
+      channel:
+        description: "Which channel: both, uz or en"
+        default: both
 
 concurrency: daily-shorts
 
@@ -43,6 +46,8 @@ jobs:
           [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
           F="content/${{ matrix.channel }}/$D.json"
           echo "date=$D" >> "$GITHUB_OUTPUT"
+          C="${{ github.event.inputs.channel }}"
+          if [ -n "$C" ] && [ "$C" != "both" ] && [ "$C" != "${{ matrix.channel }}" ]; then echo "Skipping ${{ matrix.channel }}"; exit 0; fi
           if [ -f "$F" ]; then echo "file=$F" >> "$GITHUB_OUTPUT"; else echo "::warning::No script $F"; fi
       - name: Build video
         if: steps.pick.outputs.file
