@@ -25,7 +25,7 @@ def access_token(channel):
     if r.status_code != 200:
         if "expired or revoked" in r.text or "invalid_grant" in r.text:
             print(f"::error::YouTube access for the {channel} channel has expired or was revoked. "
-                  f"Make a new refresh token (OAuth Playground) and update the secret YT_REFRESH_TOKEN_{channel.upper()}.")
+                  f"Make a new refresh token (scripts/get-token.ps1) and update the secret YT_REFRESH_TOKEN_{channel.upper()}.")
         sys.exit(f"Token refresh failed: {r.status_code} {r.text}")
     tok = r.json()["access_token"].strip()
     if any(c.isspace() for c in tok):

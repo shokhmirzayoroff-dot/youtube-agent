@@ -2,7 +2,9 @@ name: Daily Shorts
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # 08:17 Tashkent: build + upload early (GitHub can delay schedules by hours); YouTube publishes at 18:00
+    - cron: "17 3 * * *"   # 08:17 Tashkent; YouTube publishes at 18:00 Tashkent
+    - cron: "17 6 * * *"   # backups: GitHub sometimes delays or drops scheduled runs;
+    - cron: "17 9 * * *"   # a day that already uploaded is skipped
   workflow_dispatch:
     inputs:
       date:
@@ -46,6 +48,8 @@ jobs:
           [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
           F="content/${{ matrix.channel }}/$D.json"
           echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^$D success" content/published.log 2>/dev/null; then
+            echo "Already uploaded for $D"; exit 0; fi
           C="${{ github.event.inputs.channel }}"
           if [ -n "$C" ] && [ "$C" != "both" ] && [ "$C" != "${{ matrix.channel }}" ]; then echo "Skipping ${{ matrix.channel }}"; exit 0; fi
           if [ -f "$F" ]; then echo "file=$F" >> "$GITHUB_OUTPUT"; else echo "::warning::No script $F"; fi
@@ -85,8 +89,9 @@ jobs:
         run: |
           D="${{ github.event.inputs.date }}"
           [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^$D success" content/published.log; then exit 0; fi
           echo "$D ${{ needs.build.result }} run ${{ github.run_id }}" >> content/published.log
           git config user.name "youtube-agent"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/published.log
-          git commit -m "Log uploads for $D" && git push || echo "nothing to push"
+          git commit -m "Log uploads for $D" && (git pull --rebase -q && git push) || echo "nothing to push"
