@@ -2,7 +2,9 @@ name: Daily Shorts
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # 08:17 Tashkent; YouTube publishes at 18:00 Tashkent
+    - cron: "47 23 * * *"  # 04:47 Tashkent. GitHub often starts scheduled runs hours late,
+    - cron: "17 1 * * *"   # so there are several tries; a day already uploaded is skipped.
+    - cron: "17 3 * * *"   # YouTube publishes each video at 18:00 Tashkent
     - cron: "17 6 * * *"   # backups: GitHub sometimes delays or drops scheduled runs;
     - cron: "17 9 * * *"   # a day that already uploaded is skipped
   workflow_dispatch:
