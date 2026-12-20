@@ -72,8 +72,8 @@ You do not render or upload anything; GitHub Actions does that.
 ## Weekly special (3D cartoon)
 
 Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters in a colourful 3D world,
-45–60 s, vertical 1080x1920, with voice and music. Channels alternate week by week, starting with en
-(Wonder Buddies) on 2026-12-26, then uz (Qiziqarli Dunyo).
+45–60 s, vertical 1080x1920, with voice and music. Channels alternate week by week, starting with uz
+(Qiziqarli Dunyo) on 2026-12-26, then en (Wonder Buddies) on 2027-01-02.
 
 - Pick that Saturday's topic from the existing script content/<ch>/<date>.json (or a better fitting one),
   keep its title/description/tags (update them if the story changes), and save the finished video as
