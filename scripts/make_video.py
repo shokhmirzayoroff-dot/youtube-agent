@@ -5,7 +5,7 @@
 Steps: voice (edge-tts, word timings) -> illustrations -> music -> Remotion render -> audio mix.
 Writes out/<channel>-<date>.mp4 and out/<channel>-<date>.meta.json (title, description, tags).
 """
-import asyncio, json, os, subprocess, sys, urllib.parse, urllib.request, hashlib
+import asyncio, json, os, subprocess, sys, urllib.parse, urllib.request, hashlib, shutil
 from pathlib import Path
 
 import edge_tts
@@ -80,6 +80,16 @@ def main(script_path, out_dir):
     ch = script["channel"]
     name = f"{ch}-{script['date']}"
     out = Path(out_dir).resolve()
+    prebuilt = Path(script_path).with_suffix(".mp4")
+    if prebuilt.exists():  # weekly special: a finished cartoon video sits next to its script
+        out.mkdir(parents=True, exist_ok=True)
+        shutil.copy(prebuilt, out / f"{name}.mp4")
+        meta = {k: script[k] for k in ("title", "description", "tags") if k in script}
+        meta.update({"channel": ch, "date": script["date"], "madeForKids": script.get("madeForKids", ch == "en"),
+                     "language": "uz" if ch == "uz" else "en", "video": f"{name}.mp4"})
+        (out / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+        print(f"DONE prebuilt {prebuilt.name}")
+        return
     work = out / f"{name}.work"
     work.mkdir(parents=True, exist_ok=True)
     voice = script.get("voice", DEFAULT_VOICE[ch])

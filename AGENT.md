@@ -68,3 +68,16 @@ You do not render or upload anything; GitHub Actions does that.
  "scenes": [ {"say": "...", "show": ["octopus"], "big": "3 TA YURAK"} ]
 }
 ```
+
+## Weekly special (3D cartoon)
+
+Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters in a colourful 3D world,
+45–60 s, vertical 1080x1920, with voice and music. Channels alternate week by week, starting with en
+(Wonder Buddies) on 2026-12-26, then uz (Qiziqarli Dunyo).
+
+- Pick that Saturday's topic from the existing script content/<ch>/<date>.json (or a better fitting one),
+  keep its title/description/tags (update them if the story changes), and save the finished video as
+  content/<ch>/<date>.mp4 next to it (under 50 MB). scripts/make_video.py then uploads that file instead
+  of rendering the template.
+- Same rules as all scripts: true facts only; en is made for kids (gentle, no scary scenes);
+  uz uses the Madina voice, en the Ana voice.
