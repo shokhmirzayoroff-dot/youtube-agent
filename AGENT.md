@@ -81,3 +81,11 @@ Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters i
   of rendering the template.
 - Same rules as all scripts: true facts only; en is made for kids (gentle, no scary scenes);
   uz uses the Madina voice, en the Ana voice.
+
+## Second daily Uzbek video (queue)
+
+Qiziqarli Dunyo also gets one finished video a day at 12:00 Tashkent, from the user's Instagram @nima.buladi.
+- Queue: `content/uz-extra/NNN-slug.mp4` + `NNN-slug.json` (title, description, tags, `video`, optional `notBefore`). Sent in number order, one a day, by `.github/workflows/extra.yml`.
+- `content/extra.log` lists what went out; never edit it by hand. An empty queue just means no extra video that day.
+- Watch the video before writing its title. Keep files under 50 MB. Tell the user when fewer than 3 are left.
+- The 18:00 template video is separate and unaffected.

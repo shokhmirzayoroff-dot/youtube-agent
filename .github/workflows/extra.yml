@@ -1,0 +1,53 @@
+name: Extra Uzbek Short
+
+# Second daily video on Qiziqarli Dunyo: finished videos queued in content/uz-extra.
+on:
+  schedule:                # several tries, because GitHub delays or drops scheduled runs
+    - cron: "37 23 * * *"  # 04:37 Tashkent
+    - cron: "7 1 * * *"
+    - cron: "7 3 * * *"
+    - cron: "7 5 * * *"
+    - cron: "37 7 * * *"   # after 12:00 Tashkent: publishes immediately
+  workflow_dispatch:
+
+concurrency: extra-short
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Pick next video
+        id: pick
+        run: |
+          D=$(TZ=Asia/Tashkent date +%F)
+          F=$(python scripts/next_extra.py "$D")
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "file=$F" >> "$GITHUB_OUTPUT"
+          echo "Next for $D: ${F:-nothing}"
+      - name: Upload to YouTube
+        if: steps.pick.outputs.file
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+        run: |
+          pip install -q requests
+          python scripts/upload.py "${{ steps.pick.outputs.file }}" --publish-at "${{ steps.pick.outputs.date }}T07:00:00Z"
+      - name: Record upload
+        if: steps.pick.outputs.file
+        run: |
+          echo "${{ steps.pick.outputs.date }} $(basename "${{ steps.pick.outputs.file }}" .json)" >> content/extra.log
+          git config user.name "youtube-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/extra.log
+          git commit -qm "Log extra upload for ${{ steps.pick.outputs.date }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done
+          exit 1
