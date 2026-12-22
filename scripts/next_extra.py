@@ -18,8 +18,11 @@ def pick(date, root=ROOT):
     done = {r[1] for r in rows}
     for f in sorted((root / "uz-extra").glob("*.json")):
         meta = json.loads(f.read_text())
-        if f.stem not in done and meta.get("notBefore", "") <= date and (f.parent / meta["video"]).exists():
-            return f
+        if f.stem in done:
+            continue
+        # Strict order: a video that is not due yet holds back the ones after it.
+        ready = meta.get("notBefore", "") <= date and (f.parent / meta["video"]).exists()
+        return f if ready else None
     return None
 
 
