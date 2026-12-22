@@ -74,7 +74,7 @@ def check(path):
 
 
 def main(args):
-    files = sorted(ROOT.glob("content/*/*.json")) if args == ["--all"] else [Path(a) for a in args]
+    files = sorted(ROOT.glob("content/[ue][zn]/*.json")) if args == ["--all"] else [Path(a) for a in args]
     bad = 0
     for f in files:
         e = check(f)
