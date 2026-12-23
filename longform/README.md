@@ -17,5 +17,5 @@ Every finished video is shown to the user first and is uploaded only after they 
   so the English film uses the free Kokoro voices (kokoro-onnx). Kokoro has no Uzbek; edge-tts (Madina, Sardor) is the free Uzbek option.
 
 ## Uploading an approved video
-1. Put the mp4 on the GitHub release `longform` as `<name>.mp4` (the repository is public, so only after approval).
+1. Push the mp4 to the branch `longform-media` as `<name>.mp4`, under 100 MB (the repository is public, so only after approval; keep it off `main`).
 2. Run the workflow "Long-form video" with that name and, if wanted, a UTC publish time.

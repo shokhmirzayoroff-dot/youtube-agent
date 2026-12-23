@@ -1,7 +1,7 @@
 name: Long-form video
 
 # Uploads one finished regular (16:9) video. Started by hand only, after the user has approved the video.
-# The mp4 is an asset of the GitHub release "longform"; title, text and cover are in longform/<name>.json.
+# The mp4 is on the branch "longform-media" as <name>.mp4 (under 100 MB); title, text and cover are in longform/<name>.json.
 on:
   workflow_dispatch:
     inputs:
@@ -26,7 +26,6 @@ jobs:
         with: { python-version: "3.12" }
       - name: Upload to YouTube
         env:
-          GH_TOKEN: ${{ github.token }}
           NAME: ${{ inputs.name }}
           PUBLISH_AT: ${{ inputs.publish_at }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -35,6 +34,8 @@ jobs:
           YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
         run: |
           [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad name"; exit 1; }
-          gh release download longform -p "$NAME.mp4" -D longform
+          git fetch -q --depth 1 origin longform-media
+          git show "FETCH_HEAD:$NAME.mp4" > "longform/$NAME.mp4"
+          ls -la "longform/$NAME.mp4"
           pip install -q requests
           python scripts/upload.py "longform/$NAME.json" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"}
