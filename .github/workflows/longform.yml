@@ -1,0 +1,40 @@
+name: Long-form video
+
+# Uploads one finished regular (16:9) video. Started by hand only, after the user has approved the video.
+# The mp4 is an asset of the GitHub release "longform"; title, text and cover are in longform/<name>.json.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "File name without extension, e.g. uz-01-afandi-2026-yilda"
+        required: true
+      publish_at:
+        description: "UTC time, e.g. 2026-12-24T14:00:00Z (empty = publish now)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Upload to YouTube
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ inputs.name }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: |
+          [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad name"; exit 1; }
+          gh release download longform -p "$NAME.mp4" -D longform
+          pip install -q requests
+          python scripts/upload.py "longform/$NAME.json" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"}

@@ -1,0 +1,23 @@
+// ---------------------------------------------------------------- timing
+const AFT = W.AFT, LN = AFT.lines as any[]; const ln = (s: number, k: number) => LN.find((l) => l.sc === s && l.k === k)!;
+const A0 = (s: number, k: number) => ln(s, k).t0 as number, A1 = (s: number, k: number) => ln(s, k).t1 as number;
+const WD = (s: number, k: number, w: string, nth = 0) => { const q = ln(s, k).w.filter((x: any) => x[0].toLowerCase().replace(/é/g, "e").replace(/[^a-z']/g, "").startsWith(w)); if (!q[nth]) throw new Error("word " + s + "." + k + " " + w); return q[nth][1] as number; };
+const env15 = (t: number) => { const e = AFT.env[Math.max(0, Math.min(AFT.env.length - 1, Math.round(t * 15)))]; return e < 0.16 ? 0 : e < 0.45 ? 0.45 : e < 0.8 ? 0.75 : 1; };
+const lineAt = (who: string, t: number) => LN.find((l) => l.who === who && t >= l.t0 - 0.03 && t <= l.t1 + 0.03);
+const say = (who: string, t: number) => (lineAt(who, t) ? env15(t) : 0);
+const pr = (t: number, a: number, b: number) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const mix = (a: number, b: number, k: number) => a + (b - a) * k; const mix3 = (a: number[], b: number[], k: number) => a.map((v, i) => mix(v, b[i], k));
+const blk = (t: number, seed: number) => { const p = 2.6 + (seed % 5) * 0.37, u = (t + seed * 0.83) % p; return u < 0.13; };
+const ARMS: Record<string, number[][]> = { rest: [[-10, 4], [10, -4]], open: [[-56, -58], [56, 58]], wide: [[-108, -26], [108, 26]], up: [[-146, -16], [146, 16]], R: [[-10, 4], [56, 86]], L: [[-56, -86], [10, -4]], ptR: [[-10, 4], [92, 2]], ptL: [[-92, -2], [10, -4]], think: [[-10, 4], [30, -172]], head: [[-135, -94], [135, 94]], chest: [[-10, 4], [40, -120]], hips: [[-52, 96], [52, -96]], pray: [[-40, 118], [40, -118]], shrug: [[-34, -92], [34, 92]], fold: [[-36, 112], [36, -112]], upR: [[-10, 4], [150, 14]], upL: [[-150, -14], [10, -4]] };
+const BARM: Record<string, number[][]> = { rest: [[28, 0], [28, 0]], R: [[28, 0], [70, 60]], both: [[92, 66], [92, 66]], ptR: [[28, 0], [112, 30]], ptL: [[112, 30], [28, 0]], up: [[155, 16], [155, 16]], chin: [[28, 0], [40, 118]], L: [[70, 60], [28, 0]] };
+type Keys = [number, string][];
+const G = (t: number, keys: Keys, tab = ARMS) => { let i = 0; while (i + 1 < keys.length && t >= keys[i + 1][0]) i++; const b = tab[keys[i][1]], a = i ? tab[keys[i - 1][1]] : b, k = sm((t - keys[i][0]) / 0.24); return { L: a[0].map((v, j) => Math.round(mix(v, b[0][j], k))), R: a[1].map((v, j) => Math.round(mix(v, b[1][j], k))) }; };
+// talking gestures: a new hand shape about once a second while the character speaks
+const talkKeys = (t: number, who: string, seed: number, idle: string, set: string[]): Keys => { const l = lineAt(who, t); if (!l) { const p = LN.filter((x) => x.who === who && x.t1 < t).pop(); return p && t - p.t1 < 0.6 ? [[-9, "R" in ARMS ? idle : idle], [p.t1, idle]] : [[-9, idle]]; } const ks: Keys = [[-9, idle]]; const n = Math.max(1, Math.round((l.t1 - l.t0) / 1.05)); for (let i = 0; i < n; i++) ks.push([l.t0 + (i * (l.t1 - l.t0)) / n, set[(i + seed + l.k) % set.length]]); return ks; };
+let KEY: string[] = [];
+const WHO = new Map<any, string>(); const SEED = new Map<any, number>();
+const uH = 1000 * SU / 285; // metres per drawing unit of an adult at scale 1
+
+// ---------------------------------------------------------------- shots
+type Shot = { t: number; id: string; c: Cam; c2?: Cam; live?: boolean; z?: number[]; f?: number[]; e?: number };
+const SH: Shot[] = []; const SS = (t: number, id: string, c: Cam, o: Partial<Shot> = {}) => { SH.push(Object.assign({ t, id, c }, o)); };

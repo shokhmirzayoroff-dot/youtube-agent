@@ -61,7 +61,7 @@ def main():
             "title": meta["title"][:100],
             "description": meta.get("description", ""),
             "tags": meta.get("tags", []),
-            "categoryId": "27",  # Education
+            "categoryId": str(meta.get("category", "27")),  # 27 = Education, 1 = Film & Animation
             "defaultLanguage": lang,
             "defaultAudioLanguage": lang,
         },
@@ -101,7 +101,13 @@ def main():
             print(f"uploaded {sent * 100 // size}%", flush=True)
 
     vid = r.json()
-    print(f"UPLOADED https://youtube.com/shorts/{vid['id']}  status={vid['status'].get('privacyStatus')} "
+    if meta.get("thumbnail"):  # custom cover, regular videos only; the channel must be phone-verified
+        t = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid["id"]},
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
+                          data=(meta_path.parent / meta["thumbnail"]).read_bytes(), timeout=120)
+        print("Thumbnail set" if t.status_code == 200 else f"::warning::Thumbnail not set: {t.status_code} {t.text[:300]}")
+    link = f"https://www.youtube.com/watch?v={vid['id']}" if meta.get("long") else f"https://youtube.com/shorts/{vid['id']}"
+    print(f"UPLOADED {link}  status={vid['status'].get('privacyStatus')} "
           f"publishAt={vid['status'].get('publishAt')}")
 
 

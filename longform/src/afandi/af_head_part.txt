@@ -1,0 +1,16 @@
+type Cam = { p: number[]; l: number[]; f: number; r?: number };
+const blinkAt = (t: number, seed = 0) => false;
+const KSC = 1.22;
+const W2S = (p: THREE.Vector3) => { const v = p.clone().project(cam); return [(v.x * 0.5 + 0.5) * 960, (-v.y * 0.5 + 0.5) * 540]; };
+W.L = {};
+const handP = (sd: number, a1: number, a2: number) => { const r1 = a1 * Math.PI / 180, ex = sd * 17 + Math.sin(r1) * 33, ey = -156 + Math.cos(r1) * 33, r2 = (a1 + a2) * Math.PI / 180; return [ex + Math.sin(r2) * 30, ey + Math.cos(r2) * 30]; };
+const inHand = (sd: number, a: number[], g: string) => { const [x, y] = handP(sd, a[0], a[1]); return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">${g}</g>`; };
+const PHONE4 = (c = "#7ad1ff") => `<g transform="rotate(-8)"><rect x="-7" y="-15" width="14" height="27" rx="3" fill="#1a1a22"/><rect x="-5.4" y="-12.6" width="10.8" height="21" rx="1.5" fill="${c}"/></g>`;
+const APPLE4 = `<path d="M0,-3 Q-9,-8 -9,1 Q-8,10 0,9 Q8,10 9,1 Q9,-8 0,-3 Z" fill="#cf3a2a" stroke="#5a1a10" stroke-width="1"/><path d="M0,-3 q1,-5 4,-6" stroke="#5a3a1a" stroke-width="1.6" fill="none"/><path d="M9,-1 q-5,3 0,6" fill="#f8ecc8"/>`;
+const EGG4 = `<ellipse cx="0" cy="-5" rx="6" ry="8" fill="#fbf4e4" stroke="#a8906a" stroke-width="1"/>`;
+const BOTTLE4 = `<g transform="rotate(24)"><path d="M-5,6 L-5,-12 Q-5,-17 -2,-19 L-2,-26 L2,-26 L2,-19 Q5,-17 5,-12 L5,6 Z" fill="#8a4a1a" stroke="#3a1a08" stroke-width="1"/><rect x="-5" y="-10" width="10" height="9" fill="#f6ecd0"/></g>`;
+const HOOK4 = `<path d="M0,10 L0,-70" stroke="#7a5a34" stroke-width="4" stroke-linecap="round"/><path d="M0,-70 q0,-12 9,-12 q9,0 9,9" stroke="#8a8a90" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+const WREATHH = `<g>${Array.from({ length: 14 }, (_, i) => { const a = i / 14 * 6.283; return `<ellipse cx="${(Math.cos(a) * 15).toFixed(1)}" cy="${(Math.sin(a) * 12 - 8).toFixed(1)}" rx="5.5" ry="3" fill="${i % 2 ? "#5f9a3a" : "#3f7a2e"}" transform="rotate(${(a * 57 + 60).toFixed(0)},${(Math.cos(a) * 15).toFixed(1)},${(Math.sin(a) * 12 - 8).toFixed(1)})"/>`; }).join("")}</g>`;
+const TICKET4 = `<g transform="rotate(8)"><rect x="-10" y="-18" width="20" height="24" fill="#fff" stroke="#3a3a3a" stroke-width="1"/><path d="M-6,-13 h12 M-6,-8 h12 M-6,-3 h8" stroke="#6a6a6a" stroke-width="1.6"/><rect x="-7" y="1" width="6" height="3" fill="#c8302a"/></g>`;
+const allGroups = () => [RZ, MZ, IZ, SZ, OFZ, CHZ, BZ, SPZ, UZ, KZ, NDZ, LZ, FZ4, GATE4, WELL, BTH];
+

@@ -1,8 +1,21 @@
 # Long-form cartoons (16:9, about 5 minutes, regular videos, not Shorts)
 
-Two per channel were requested on 2026-12-23. Status: storyboards and scripts for the first pair are waiting for the user's approval; nothing is voiced or rendered yet.
+Two per channel were requested on 2026-12-23. The scripts and storyboards were approved the same day ("Boshla").
+Every finished video is shown to the user first and is uploaded only after they approve it.
 
-- `en-01-worst-race-ever-run.md`, `uz-01-afandi-2026-yilda.md`: full scripts.
-- `storyboard/*.jpg`: storyboards made from real frames. `sb_set.txt`, `sb_tl.txt`, `SB_ui.js`: the new sets, characters and cameras
-  (they build on the nima-buladi-video skill engine, rendered at 960x540 x2 instead of 540x960 x2).
-- Next ideas: English 2 = Victor Lustig, the man who sold the Eiffel Tower; Uzbek 2 = the small wedding that grew to 500 guests.
+| Video | Channel | State (2026-12-23) |
+|---|---|---|
+| `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | finished, sent to the user, waiting for approval |
+| `en-01-worst-race-ever-run` | English channel | frames rendering, sound and overlays finished |
+| Uzbek 2: the small wedding that grew to 500 guests | Qiziqarli Dunyo | idea only |
+| English 2: Victor Lustig, the man who sold the Eiffel Tower | English channel | idea only, facts not checked yet |
+
+- `<name>.md` = script, `<name>.json` = title, description, tags, cover; `thumbs/` = covers; `storyboard/` = storyboards.
+- `src/afandi`, `src/marathon` = sets, scenes, cameras, overlays, music and sound scripts. They build on the
+  nima-buladi-video skill engine in a workspace at `/home/claude/nb` and are not runnable from here alone.
+- Voices: Afandi uses ElevenLabs takes that were already paid for. The user asked not to spend more ElevenLabs credits,
+  so the English film uses the free Kokoro voices (kokoro-onnx). Kokoro has no Uzbek; edge-tts (Madina, Sardor) is the free Uzbek option.
+
+## Uploading an approved video
+1. Put the mp4 on the GitHub release `longform` as `<name>.mp4` (the repository is public, so only after approval).
+2. Run the workflow "Long-form video" with that name and, if wanted, a UTC publish time.

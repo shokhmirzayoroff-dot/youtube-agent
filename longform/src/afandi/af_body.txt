@@ -1,0 +1,271 @@
+// ---------------------------------------------------------------- timing
+const AFT = W.AFT, LN = AFT.lines as any[]; const ln = (s: number, k: number) => LN.find((l) => l.sc === s && l.k === k)!;
+const A0 = (s: number, k: number) => ln(s, k).t0 as number, A1 = (s: number, k: number) => ln(s, k).t1 as number;
+const WD = (s: number, k: number, w: string, nth = 0) => { const q = ln(s, k).w.filter((x: any) => x[0].toLowerCase().replace(/[^a-z']/g, "").startsWith(w)); if (!q[nth]) throw new Error("word " + s + "." + k + " " + w); return q[nth][1] as number; };
+const env15 = (t: number) => { const e = AFT.env[Math.max(0, Math.min(AFT.env.length - 1, Math.round(t * 15)))]; return e < 0.16 ? 0 : e < 0.45 ? 0.45 : e < 0.8 ? 0.75 : 1; };
+const lineAt = (who: string, t: number) => LN.find((l) => l.who === who && t >= l.t0 - 0.03 && t <= l.t1 + 0.03);
+const say = (who: string, t: number) => (lineAt(who, t) ? env15(t) : 0);
+const pr = (t: number, a: number, b: number) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const mix = (a: number, b: number, k: number) => a + (b - a) * k; const mix3 = (a: number[], b: number[], k: number) => a.map((v, i) => mix(v, b[i], k));
+const blk = (t: number, seed: number) => { const p = 2.6 + (seed % 5) * 0.37, u = (t + seed * 0.83) % p; return u < 0.13; };
+const ARMS: Record<string, number[][]> = { rest: [[-10, 4], [10, -4]], open: [[-56, -58], [56, 58]], wide: [[-108, -26], [108, 26]], up: [[-146, -16], [146, 16]], R: [[-10, 4], [56, 86]], L: [[-56, -86], [10, -4]], ptR: [[-10, 4], [92, 2]], ptL: [[-92, -2], [10, -4]], think: [[-10, 4], [30, -172]], head: [[-135, -94], [135, 94]], chest: [[-10, 4], [40, -120]], hips: [[-52, 96], [52, -96]], pray: [[-40, 118], [40, -118]], shrug: [[-34, -92], [34, 92]], fold: [[-36, 112], [36, -112]], upR: [[-10, 4], [150, 14]], upL: [[-150, -14], [10, -4]] };
+const BARM: Record<string, number[][]> = { rest: [[28, 0], [28, 0]], R: [[28, 0], [70, 60]], both: [[92, 66], [92, 66]], ptR: [[28, 0], [112, 30]], ptL: [[112, 30], [28, 0]], up: [[155, 16], [155, 16]], chin: [[28, 0], [40, 118]], L: [[70, 60], [28, 0]] };
+type Keys = [number, string][];
+const G = (t: number, keys: Keys, tab = ARMS) => { let i = 0; while (i + 1 < keys.length && t >= keys[i + 1][0]) i++; const b = tab[keys[i][1]], a = i ? tab[keys[i - 1][1]] : b, k = sm((t - keys[i][0]) / 0.24); return { L: a[0].map((v, j) => Math.round(mix(v, b[0][j], k))), R: a[1].map((v, j) => Math.round(mix(v, b[1][j], k))) }; };
+// talking gestures: a new hand shape about once a second while the character speaks
+const talkKeys = (t: number, who: string, seed: number, idle: string, set: string[]): Keys => { const l = lineAt(who, t); if (!l) { const p = LN.filter((x) => x.who === who && x.t1 < t).pop(); return p && t - p.t1 < 0.6 ? [[-9, "R" in ARMS ? idle : idle], [p.t1, idle]] : [[-9, idle]]; } const ks: Keys = [[-9, idle]]; const n = Math.max(1, Math.round((l.t1 - l.t0) / 1.05)); for (let i = 0; i < n; i++) ks.push([l.t0 + (i * (l.t1 - l.t0)) / n, set[(i + seed + l.k) % set.length]]); return ks; };
+let KEY: string[] = [];
+const WHO = new Map<any, string>(); const SEED = new Map<any, number>();
+const uH = 1000 * SU / 285; // metres per drawing unit of an adult at scale 1
+
+// ---------------------------------------------------------------- shots
+type Shot = { t: number; id: string; c: Cam; c2?: Cam; live?: boolean; z?: number[]; f?: number[]; e?: number };
+const SH: Shot[] = []; const SS = (t: number, id: string, c: Cam, o: Partial<Shot> = {}) => { SH.push(Object.assign({ t, id, c }, o)); };
+const TITLE0 = A1(0, 4) + 0.75, S1 = A0(1, 0) - 0.95;
+// 0 — well at night
+SS(0, "0a", { p: PK(1.4, 4.7, 12.8), l: PK(0.3, 1.5, -4), f: 42 }, { c2: { p: PK(2.2, 2.5, 7.0), l: PK(0.4, 1.2, -3), f: 42 }, live: true });
+SS(WD(0, 0, "qarasa") - 0.15, "0b", { p: PK(2.75, 3.25, 4.1), l: PK(0.75, 0.95, 0.9), f: 37 }, { z: [1, 1.09], f: [0.56, 0.6] });
+SS(A0(0, 1) - 0.25, "0c", { p: PK(0.35, 1.95, 4.0), l: PK(-0.3, 1.72, 1.0), f: 37 }, { z: [1, 1.06], f: [0.5, 0.42] });
+SS(A0(0, 2) - 0.2, "0d", { p: PK(1.0, 2.35, 6.6), l: PK(-0.1, 1.15, -3), f: 42 }, { z: [1, 1.05], f: [0.5, 0.6] });
+SS(WD(0, 2, "osmonga") - 0.1, "0e", { p: PK(-1.0, 2.7, 3.9), l: PK(-1.35, 0.35, 0.9), f: 38 }, { z: [1, 1.05] });
+SS(WD(0, 2, "oy") - 0.12, "0m", { p: PK(-0.4, 1.3, 4), l: PK(-26, 38, -100), f: 34 }, { z: [1, 1.1], f: [0.45, 0.4] });
+SS(A0(0, 3) - 0.45, "0f", { p: PK(0.6, 1.15, 5.2), l: PK(-0.75, 1.75, 0.9), f: 40 }, { z: [1, 1.07], f: [0.48, 0.45] });
+SS(A0(0, 4) - 0.15, "0g", { p: PK(0.6, 2.2, 7.4), l: PK(0.2, 1.05, -2), f: 41 }, { z: [1, 1.03], f: [0.55, 0.6] });
+SS(WD(0, 4, "eshagi") - 0.1, "0h", { p: PK(-2.0, 1.95, 3.6), l: PK(-2.35, 1.45, -0.4), f: 38 }, { z: [1, 1.08], f: [0.6, 0.35] });
+SS(WD(0, 4, "o'zi") - 0.15, "0i", { p: PK(0.6, 2.2, 7.4), l: PK(0.2, 1.05, -2), f: 41 }, { z: [1.03, 1.05], f: [0.55, 0.6] });
+SS(TITLE0, "TT", { p: PK(0.6, 2.2, 7.4), l: PK(0.2, 1.05, -2), f: 41 });
+// 1 — Tashkent traffic
+const cA1: Cam = { p: [85.6, 2.35, 13.7], l: [84.72, 2.02, 10.5], f: 36 }, cW1: Cam = { p: [85.6, 2.05, 15.0], l: [84.4, 1.55, 4], f: 52 }, cD1: Cam = { p: [83.5, 1.95, 13.9], l: [82.45, 1.72, 10.9], f: 35 }, c2S1: Cam = { p: [84.0, 1.95, 14.7], l: [83.7, 1.6, 8], f: 43 };
+SS(S1, "1a", cA1, { z: [1.0, 1.07], f: [0.5, 0.4] });
+SS(WD(1, 0, "baland") - 0.1, "1b", { p: [84.6, 1.4, 14.5], l: [88, 12.5, -14], f: 58 }, { c2: { p: [85.6, 1.4, 14.5], l: [91, 14, -14], f: 58 }, live: true });
+SS(WD(1, 0, "minglab") - 0.1, "1c", { p: [97.2, 8.6, 21.9], l: [83, 0.4, 5], f: 45 }, { c2: { p: [94.2, 6.4, 20.6], l: [84, 0.9, 7], f: 43 }, live: true });
+SS(WD(1, 0, "bu") - 0.1, "1d", cW1, { z: [1, 1.08], f: [0.48, 0.55] });
+SS(A0(1, 1) - 0.3, "1e", cD1, { z: [1, 1.05] });
+SS(A0(1, 2) - 0.14, "1f", cA1, { z: [1, 1.05], f: [0.5, 0.4] });
+SS(A0(1, 3) - 0.14, "1g", cD1, { z: [1.03, 1.08] });
+SS(A0(1, 4) - 0.14, "1h", c2S1, { z: [1, 1.05] });
+SS(A0(1, 6) - 0.2, "1i", cW1, { z: [1, 1.06], f: [0.5, 0.6] });
+// 2 — inspector
+const cW2: Cam = { p: [80.3, 1.95, 11.7], l: [80.15, 1.6, 18.2], f: 47 }, cA2: Cam = { p: [81.0, 1.95, 12.9], l: [80.75, 1.7, 17], f: 38 }, cI2: Cam = { p: [79.25, 1.95, 13.45], l: [78.3, 1.8, 16.1], f: 38 };
+SS(A0(2, 0) - 1.0, "2a", cW2, { z: [1, 1.05] });
+SS(A0(2, 1) - 0.2, "2b", cA2, { z: [1, 1.04], f: [0.5, 0.45] });
+SS(A0(2, 2) - 0.14, "2c", cI2, { z: [1, 1.05], f: [0.5, 0.4] });
+SS(A0(2, 3) - 0.2, "2d", cA2, { z: [1, 1.07], f: [0.5, 0.45] });
+SS(A0(2, 4) - 0.14, "2e", cI2, { z: [1.02, 1.08], f: [0.5, 0.4] });
+SS(A0(2, 5) - 0.2, "2f", cW2, { z: [1, 1.09], f: [0.5, 0.5] });
+// 3 — So'roqbek and the phone
+const cW3: Cam = { p: PM(0.3, 1.6, -3.0), l: PM(0.2, 1.42, 5), f: 42 }, cS3: Cam = { p: PM(1.1, 1.35, -1.75), l: PM(1.32, 1.2, 1.7), f: 38 }, cA3: Cam = { p: PM(-0.1, 1.85, -1.75), l: PM(-0.45, 1.68, 1.6), f: 38 }, c23: Cam = { p: PM(0.45, 1.6, -2.0), l: PM(0.42, 1.35, 1.7), f: 40 };
+SS(A0(3, 0) - 0.95, "3a", cW3, { z: [1, 1.06] });
+SS(A0(3, 1) - 0.14, "3b", cA3, { z: [1, 1.05], f: [0.5, 0.4] });
+SS(A0(3, 2) - 0.14, "3c", cS3, { z: [1, 1.05], f: [0.5, 0.45] });
+SS(A0(3, 3) - 0.25, "3d", c23, { z: [1, 1.06] });
+SS(A0(3, 5) - 0.14, "3e", c23, { z: [1.03, 1.09], f: [0.5, 0.42] });
+SS(A0(3, 6) - 0.3, "3p", { p: PM(0.9, 1.45, -0.6), l: PM(0.9, 1.42, 5), f: 40 }, { z: [1, 1.04] });
+SS(A0(3, 7) - 0.35, "3f", cW3, { z: [1.02, 1.1], f: [0.55, 0.45] });
+// 4 — the flat
+const cW4: Cam = { p: PI_(-0.6, 1.62, 0.15), l: PI_(5, 1.18, 0.1), f: 47 }, cT4: Cam = { p: PI_(2.75, 1.5, 0), l: PI_(5, 1.5, 0), f: 36 }, cA4: Cam = { p: PI_(0.55, 1.7, -0.75), l: PI_(3.1, 1.62, -1.2), f: 40 }, cS4: Cam = { p: PI_(0.35, 1.35, 1.35), l: PI_(3.0, 1.12, 1.6), f: 38 }, cF4: Cam = { p: PI_(0.75, 0.62, 1.75), l: PI_(3.3, 0.82, 0.0), f: 47 };
+SS(A0(4, 0) - 0.95, "4a", cW4, { z: [1, 1.07] });
+SS(A0(4, 1) - 0.2, "4b", cT4, { z: [1, 1.05] });
+SS(A0(4, 2) - 0.14, "4c", cA4, { z: [1, 1.05], f: [0.5, 0.42] });
+SS(A0(4, 3) - 0.14, "4d", cS4, { z: [1, 1.05] });
+SS(A0(4, 4) - 0.2, "4e", cA4, { z: [1.02, 1.07], f: [0.5, 0.42] });
+SS(A0(4, 5) - 0.3, "4f", cF4, { z: [1, 1.05] });
+SS(A0(4, 6) - 0.3, "4g", cW4, { z: [1, 1.05] });
+SS(A0(4, 7) - 0.14, "4h", cS4, { z: [1, 1.05] });
+SS(A0(4, 8) - 0.14, "4i", cW4, { z: [1.02, 1.07] });
+SS(A0(4, 10) - 0.3, "4j", { p: PI_(0.6, 1.62, 0.2), l: PI_(3.0, 1.42, 0.15), f: 44 }, { z: [1, 1.08], f: [0.45, 0.42] });
+// 5 — phone shop
+const cW5: Cam = { p: PS(0.6, 1.78, 2.3), l: PS(-0.05, 1.42, -5), f: 47 }, cV5: Cam = { p: PS(0.7, 1.75, -0.2), l: PS(0.88, 1.68, -3.1), f: 38 }, cA5: Cam = { p: PS(-0.45, 1.85, 2.1), l: PS(-0.95, 1.72, -1), f: 38 }, cS5: Cam = { p: PS(1.7, 1.4, 1.9), l: PS(2.05, 1.2, -1.2), f: 38 };
+SS(A0(5, 0) - 0.95, "5a", cW5, { z: [1, 1.05] });
+SS(A0(5, 1) - 0.14, "5b", cV5, { z: [1, 1.06], f: [0.5, 0.42] });
+SS(A0(5, 2) - 0.14, "5c", cA5, { z: [1, 1.05], f: [0.5, 0.42] });
+SS(A0(5, 3) - 0.14, "5d", cS5, { z: [1, 1.05] });
+SS(A0(5, 4) - 0.14, "5e", { p: PS(-0.1, 1.95, 2.5), l: PS(-0.35, 1.95, -1), f: 42 }, { z: [1, 1.04] });
+SS(A0(5, 5) - 0.25, "5k", { p: PS(0.5, 1.75, -0.2), l: PS(0.55, 1.68, -3.1), f: 38 }, { z: [1, 1.03] });
+SS(A0(5, 6) - 0.2, "5f", cW5, { z: [1, 1.07], f: [0.45, 0.45] });
+SS(A0(5, 7) - 0.2, "5g", cV5, { z: [1.03, 1.06], f: [0.5, 0.42] });
+SS(A0(5, 8) - 0.25, "5h", cW5, { z: [1, 1.09], f: [0.36, 0.45] });
+// 6 — silent teahouse
+const cW6: Cam = { p: PC(0.9, 1.8, 4.7), l: PC(0.1, 1.0, -0.6), f: 45 }, cL6: Cam = { p: PC(0.3, 1.45, 2.5), l: PC(-1.25, 1.12, -0.2), f: 44 }, cR6: Cam = { p: PC(-0.1, 1.45, 2.5), l: PC(1.3, 1.12, -0.2), f: 42 }, cA6: Cam = { p: PC(0.25, 1.75, 1.5), l: PC(0.0, 1.62, -1.75), f: 40 };
+SS(A0(6, 0) - 0.95, "6a", { p: PC(4.4, 3.2, 8.4), l: PC(0, 1.0, -1.5), f: 44 }, { c2: { p: PC(1.8, 2.1, 5.9), l: PC(0.1, 1.0, -0.8), f: 44 }, live: true });
+SS(WD(6, 0, "bir") - 0.1, "6b", cW6, { z: [1, 1.05] });
+SS(WD(6, 0, "to'rttalasi") - 0.1, "6c", cR6, { z: [1, 1.05] });
+SS(WD(6, 0, "hech") - 0.1, "6d", cL6, { z: [1, 1.05] });
+SS(A1(6, 0) + 0.3, "6e", cA6, { z: [1, 1.07], f: [0.5, 0.42] });
+SS(A0(6, 2) - 0.14, "6f", cL6, { z: [1, 1.05] });
+SS(A0(6, 3) - 0.2, "6g", cW6, { z: [1.02, 1.08], f: [0.42, 0.5] });
+SS(A0(6, 6) - 0.45, "6h", cL6, { z: [1.05, 1.13], f: [0.3, 0.45] });
+// 7 — phones in the hat, the king's bath
+SS(A0(7, 0) - 0.6, "7a", cW6, { z: [1, 1.05] });
+SS(A0(7, 1) - 0.2, "7b", cA6, { z: [1, 1.06], f: [0.5, 0.42] });
+const cWB: Cam = { p: PBT(0.45, 1.75, 3.7), l: PBT(0.02, 1.28, -3), f: 42 }, cKB: Cam = { p: PBT(0.3, 1.75, 2.2), l: PBT(0.95, 1.55, -0.9), f: 40 }, cAB: Cam = { p: PBT(-0.3, 1.8, 2.2), l: PBT(-0.95, 1.62, -0.6), f: 38 };
+SS(WD(7, 1, "bir") - 0.15, "7c", cWB, { z: [1, 1.06] });
+SS(WD(7, 1, "afandi") - 0.1, "7d", cKB, { z: [1, 1.05], f: [0.5, 0.42] });
+SS(WD(7, 1, "oltmish") - 0.12, "7e", cAB, { z: [1, 1.04], f: [0.5, 0.42] });
+SS(WD(7, 1, "ahmoq") - 0.15, "7f", cKB, { z: [1.02, 1.1], f: [0.5, 0.5] });
+SS(WD(7, 1, "ha", 1) - 0.15, "7g", cWB, { z: [1.04, 1.14], f: [0.42, 0.45] });
+SS(A0(7, 2) - 0.75, "7h", { p: PC(-0.9, 1.8, 4.5), l: PC(0.1, 1.05, -0.6), f: 45 }, { z: [1, 1.05] });
+SS(WD(7, 2, "choy") - 0.1, "7i", { p: PC(0.55, 1.42, 1.55), l: PC(-0.1, 0.78, -0.1), f: 38 }, { z: [1, 1.07] });
+SS(WD(7, 2, "telefonlar") - 0.1, "7j", { p: PC(0.2, 1.5, 0.6), l: PC(0.25, 1.32, -1.7), f: 36 }, { z: [1, 1.08] });
+SS(WD(7, 2, "hech") - 0.1, "7k", { p: PC(-0.9, 1.8, 4.5), l: PC(0.1, 1.05, -0.6), f: 45 }, { z: [1.02, 1.08] });
+// 8 — goodbye, home
+const cW8: Cam = { p: PM(0.2, 1.65, -3.2), l: PM(0.05, 1.42, 5), f: 43 }, cS8: Cam = { p: PM(1.0, 1.35, -1.7), l: PM(1.25, 1.18, 1.7), f: 38 };
+SS(A0(8, 0) - 1.15, "8a", cW8, { z: [1, 1.05] });
+SS(A0(8, 1) - 0.14, "8b", { p: PM(-0.05, 1.98, -2.3), l: PM(-0.15, 1.98, 1.6), f: 41 }, { z: [1, 1.05] });
+SS(WD(8, 1, "faqat") - 0.2, "8c", { p: PM(0.45, 1.6, -2.1), l: PM(0.42, 1.4, 1.7), f: 40 }, { z: [1, 1.07], f: [0.5, 0.42] });
+SS(A0(8, 2) - 0.14, "8d", cS8, { z: [1.02, 1.05] });
+SS(A0(8, 3) - 0.35, "8e", { p: PM(0.45, 1.6, -2.1), l: PM(0.42, 1.4, 1.7), f: 40 }, { z: [1.07, 1.16], f: [0.5, 0.42] });
+const cW9: Cam = { p: PK(0.9, 1.85, 6.8), l: PK(0.35, 1.45, -5), f: 43 };
+SS(A0(8, 4) - 0.75, "8f", cW9, { c2: { p: PK(0.8, 1.8, 6.4), l: PK(0.35, 1.5, -5), f: 43 }, z: [1, 1.03] });
+SS(A0(8, 5) - 0.2, "8g", { p: PK(0.2, 1.85, 4.4), l: PK(-0.25, 1.66, 1.4), f: 39 }, { z: [1, 1.05], f: [0.5, 0.42] });
+SS(A0(8, 6) - 0.14, "8h", { p: PK(1.05, 1.8, 3.1), l: PK(1.0, 1.6, -0.3), f: 38 }, { z: [1, 1.05], f: [0.5, 0.42] });
+SS(A0(8, 7) - 0.14, "8i", cW9, { z: [1.02, 1.05] });
+SS(A1(8, 7) + 0.05, "8j", { p: PK(2.5, 1.75, 4.5), l: PK(2.55, 1.35, 0.5), f: 40 }, { z: [1, 1.07], f: [0.5, 0.45] });
+SS(A0(8, 9) - 0.2, "8k", { p: PK(1.1, 1.8, 6.0), l: PK(1.15, 1.42, 0), f: 42 }, { z: [1, 1.08], f: [0.55, 0.5] });
+SS(A1(8, 9) + 0.25, "8l", { p: PK(2.5, 1.75, 4.5), l: PK(2.55, 1.35, 0.5), f: 40 }, { z: [1, 1.05], f: [0.5, 0.45] });
+SS(A1(8, 9) + 2.1, "8m", { p: PK(1.2, 2.1, 7.6), l: PK(0.7, 1.5, -5), f: 45 }, { z: [1, 1.05] });
+SH.sort((a, b) => a.t - b.t); SH.forEach((s, i) => (s.e = i + 1 < SH.length ? SH[i + 1].t : AFT.TOTAL));
+
+let LASTKEY = "";
+const A3 = (v: THREE.Vector3) => { const a = W2S(v), c = W2S(v.clone().add(V(0, -1, 0))); return [a[0], a[1], Math.hypot(c[0] - a[0], c[1] - a[1])].map((q) => Math.round(q * 10) / 10); };
+async function frame(t: number) {
+  let si = 0; while (si + 1 < SH.length && t >= SH[si + 1].t - 1e-4) si++; const sh = SH[si], id = sh.id, sc = id[0], uu = pr(t, sh.t, sh.e!);
+  const T = Math.floor(t * 15 + 1e-4) / 15; KEY = [String(si)];
+  if (id === "TT") return JSON.stringify({ k: "TT", a: {}, s: si, id });
+  for (const ch of [...allChars, ...CHMEN]) { ch.hide(); ch.roll = 0; ch.full = false; } for (const f of allFx) f.mesh.visible = false; for (const g of allGroups()) g.visible = false;
+  gateL.visible = gateR.visible = false; sky.visible = true; clouds.visible = true; scene.background = null; for (const kk in PL) PL[kk].visible = false;
+  for (const o of [HERO.g, POL.g, BCAR.g, JAR, SHAWL, COVER, MPH.g, SKYMOON, SKYMOONG, POOF, STARS6, SUNG, SPAWN.m, BEAM, FOAM, DESK, LAMPG, TELE, OC1, OC2, ROPE]) (o as THREE.Object3D).visible = false; setFall(t, "none"); setSeason("summer");
+  for (const l of [ALLCARDS, CAMELS, HORSES, CARDS4, AFCARDS]) l.forEach((c) => (c.mesh.visible = false)); BIRDS7.forEach((m) => (m.visible = false)); DUST.forEach((m) => (m.visible = false)); STEAM.forEach((m) => (m.visible = false)); for (const cr of cars) cr.g.visible = false;
+  sun.castShadow = true; NEWS.visible = ROBV.visible = NMOUTH.visible = STARN.visible = false; LANT.forEach((m) => (m.visible = false)); TVS[0].visible = true;
+  const focus = V(0, 0, 0); let sR = 12, sunDir = V(-0.5, 0.7, 0.5); const ANCH: Record<string, number[]> = {};
+//LIGHTS
+  { const k = sm(uu), q = sh.c2 && sh.live ? { p: mix3(sh.c.p, sh.c2.p, k), l: mix3(sh.c.l, sh.c2.l, k), f: mix(sh.c.f, sh.c2.f, k) } : sh.c; cam.position.set(q.p[0], q.p[1], q.p[2]); cam.up.set(0, 1, 0); cam.lookAt(q.l[0], q.l[1], q.l[2]); cam.fov = q.f; cam.near = 0.3; cam.far = 2600; cam.updateProjectionMatrix(); cam.updateMatrixWorld(); if (sh.live) KEY.push("L" + Math.round(t * 30)); }
+  const night2 = () => { night(); setSky(["#34487e", "#22326a", "#172452", "#0f1a40", "#0a1230"], [0, 4, 12, 26, 60]); scene.fog = new THREE.Fog(untone("#22305e"), 30, 300); look([0.5, 0.62, 1.04], [0.13, 0.16, 0.34], [0.02, 0.03, 0.09], 0.95); };
+  const put = async (ch: any, p: number[], pose: any, s = 1.08, ground: number | null = 0) => { KEY.push(JSON.stringify(pose), p.map((v) => v.toFixed(3)).join(), ch.roll.toFixed(2)); await ch.pose(pose); ch.place(p[0], p[1], p[2], s, ground); };
+  // adult: speaks, blinks, sways and gestures by itself
+  const P = async (ch: any, who: string, seed: number, p: number[], o: any = {}, s = 1.1, ground: number | null = 0) => { const { keys, idle, set, ...rest } = o; const tk = o.talk ?? say(who, T); const arms = o.arms ?? G(T, keys ?? talkKeys(T, who, seed, idle ?? "rest", set ?? ["open", "R", "chest", "L"]));
+    const sway = tk || lineAt(who, T) ? Math.round(3 * Math.sin(T * 4.4 + seed)) : Math.round(1.3 * Math.sin(T * 1.3 + seed * 1.7)); const pose = Object.assign({ expr: "soft", look: 0 }, rest, { arms, talk: tk, blink: o.blink ?? blk(T, seed), tilt: (o.tilt ?? 0) + sway }); if (typeof o.hold === "function") pose.hold = o.hold(arms);
+    await put(ch, p, pose, s, ground); const ak = who === "x" ? "x" + seed : who; if (!ANCH[ak]) ANCH[ak] = A3(V(p[0], p[1] + 234 * uH * s, p[2])); };
+  const B = async (p: number[], o: any = {}, s = KSC) => { const { keys, idle, set, ...rest } = o; const tk = o.talk ?? say("S", T); const arms = G(T, keys ?? talkKeys(T, "S", 3, idle ?? "rest", set ?? ["R", "both", "ptR", "L"]), BARM);
+    const sway = tk || lineAt("S", T) ? Math.round(3 * Math.sin(T * 4.8)) : Math.round(1.4 * Math.sin(T * 1.5)); const pose: any = Object.assign({ expr: "smile", look: 0 }, rest, { arms, talk: tk, blink: blk(T, 4), tilt: (o.tilt ?? 0) + sway }); await put(BOY, p, pose, s, 0); ANCH.S = A3(V(p[0], p[1] + 1.27 * s, p[2])); };
+  const HP = `<path d="M92,-262 Q122,-312 160,-262" stroke="#c8302a" stroke-width="13" fill="none"/><ellipse cx="110" cy="-246" rx="15" ry="20" fill="#c8302a" stroke="#2a2420" stroke-width="5"/>`, SHADES = `<path d="M130,-254 h40 q2,22 -14,22 q-16,0 -18,-15 q-2,15 -14,13 Z" fill="#15151a"/>`;
+  const D = async (p: number[], o: any = {}, s = 1, rz = 0) => { const ear = o.ear ?? ((T * 0.9 + 0.3) % 3.1 < 0.2 ? -10 : 0), nod = (o.nod ?? 0) + Math.round(1.6 * Math.sin(T * 1.1)); const { flip, zoom, ...q } = o; let g = W.donkey(Object.assign({}, q, { ear, nod })); if (zoom) { g = `<g transform="scale(${zoom})">${g}</g>`; s /= zoom; } if (flip) g = `<g transform="scale(-1,1)">${g}</g>`; KEY.push(g, p.map((v) => v.toFixed(3)).join(), rz.toFixed(2)); await DONKEY.draw(g); DONKEY.at(p[0], p[1], p[2], s); if (rz) DONKEY.mesh.rotateZ(rz); };
+  const card = async (c: SvgCard, g: string, p: number[], s: number, rz = 0, op = 1) => { KEY.push(g, p.map((v) => v.toFixed(3)).join(), s.toFixed(3), rz.toFixed(2), op.toFixed(2)); await c.draw(g); c.at(p[0], p[1], p[2], s, op); c.mesh.quaternion.copy(cam.quaternion); if (rz) c.mesh.rotateZ(rz); };
+  const drops = (k: number) => Array.from({ length: 16 }, (_, i) => { const a = (i / 15 - 0.5) * 2.5, v = 210 + (i * 53) % 130, x = Math.sin(a) * v * k, y = -(Math.cos(a) * v * 1.7 * k - 330 * k * k); return `<ellipse cx="${x.toFixed(0)}" cy="${(y - 20).toFixed(0)}" rx="${8 + (i % 3) * 4}" ry="${12 + (i % 4) * 4}" fill="#9fd2f2" stroke="#2f5f8a" stroke-width="4"/>`; }).join("");
+  const live = (k = 15) => KEY.push("t" + Math.floor(t * k + 1e-4));
+  const splash = async (t0: number, p: number[]) => { const k = (T - t0) / 0.75; if (k > 0 && k < 1) await card(SPLASH, drops(k), p, 1); };
+
+  // ------------------------------------------------------------ 0: old town, night
+  if (sc === "0") { KZ.visible = WELL.visible = true; night2(); LANT.forEach((m) => { m.visible = true; if ((m as any).isGlow) { m.quaternion.copy(cam.quaternion); m.scale.setScalar(2.5 + 0.12 * Math.sin(Math.floor(T * 5) * 1.9 + m.position.x)); } }); STARN.visible = true; STARN.position.copy(cam.position); WELL.position.set(...PK(1.2, 0, 1.0)); focus.set(...PK(0, 0, 0)); sunDir = V(-0.5, 0.8, 0.3);
+    const far = V(...PK(-40, 62, -150)); SKYMOON.visible = SKYMOONG.visible = true; SKYMOON.position.copy(far); SKYMOON.scale.setScalar(id === "0m" ? 11 : 9); SKYMOON.quaternion.copy(cam.quaternion); (SKYMOON.material as any).opacity = 1; SKYMOONG.position.copy(far); SKYMOONG.scale.setScalar(58); SKYMOONG.quaternion.copy(cam.quaternion); (SKYMOONG.material as any).opacity = 0.7;
+    const HK = `<g transform="rotate(112) scale(1.45)">${HOOK4}</g>`;
+    if (id === "0a") { const k = 1 - Math.pow(1 - uu, 1.5), st = Math.sin(T * 9); await P(AFAN, "A", 1, PK(mix(-1.6, -0.3, k), Math.abs(st) * 0.05 * (k < 0.97 ? 1 : 0), mix(-8.5, 1.0, k)), { arms: { L: [-10, 4], R: [70, 40] }, hold: inHand(1, [70, 40], HK), tilt: k < 0.97 ? Math.round(3 * st) : 0, look: 0.4 }, 1.12); await D(PK(mix(-3.6, -2.7, k), 0, mix(-11, -0.4, k)), { step: k < 0.97 ? Math.sin(T * 9 + 1) : 0, look: 0.5 }); }
+    else if (id === "0b") { await P(AFAN, "A", 1, PK(-0.35, 0, 0.75), { expr: T > sh.t + 1.1 ? "worry" : "neutral", arms: { L: [-10, 4], R: [60, -30] }, tilt: 13, look: 1 }, 1.12); await D(PK(-2.7, 0, -0.4), { look: 1 }); }
+    else if (id === "0c") { await P(AFAN, "A", 1, PK(-0.3, 0, 1.0), { expr: "worry", keys: [[-9, "rest"], [A0(0, 1) - 0.1, "head"], [WD(0, 1, "oy"), "ptR"], [WD(0, 1, "endi"), "wide"], [WD(0, 1, "qorong'ida"), "head"]], look: T > WD(0, 1, "oy") && T < WD(0, 1, "endi") ? 1 : 0, sweat: 1 }, 1.12); await D(PK(-2.7, 0, -0.4), { look: 1 }); }
+    else if (id === "0d") { const tH = WD(0, 2, "ilgakni"), tS = WD(0, 2, "toshga"), t1 = WD(0, 2, "tortdi"), t2 = WD(0, 2, "tortdi", 1), tU = WD(0, 2, "uzildi"), x = -0.45;
+      const pull = T > tS && T < tU ? (T > t2 ? 1 : T > t1 ? 0.75 : 0.35) : 0, wob = pull ? Math.round(4 * Math.sin(T * 13) * pull) : 0, fall = sm((T - tU) / 0.42); const arms = T < tH ? G(T, [[-9, "rest"], [sh.t + 0.2, "upR"]]) : T < tU ? { L: [Math.round(mix(-10, 62, pull ? 1 : 0)), 20], R: [Math.round(76 - pull * 6), 4] } : { L: [-120, -30], R: [120, 30] };
+      AFAN.roll = fall * (Math.PI / 2 - 0.12); await P(AFAN, "A", 1, PK(x - pull * 0.25 - fall * 0.5, fall ? 0.24 * fall : 0, 1.0), { expr: T > tU ? "worry" : pull ? "angry" : "neutral", arms, look: 0.8, tilt: pull ? -12 * pull + wob : 4, sweat: pull > 0.5 ? 1 : 0, hold: T < tH ? inHand(1, arms.R, HK) : undefined }, 1.12);
+      const hand = PK(x - pull * 0.25 + (17 + 33 * Math.sin(arms.R[0] / 57.3) + 30 * Math.sin((arms.R[0] + arms.R[1]) / 57.3)) * uH * 1.12, (156 - 33 * Math.cos(arms.R[0] / 57.3) - 30 * Math.cos((arms.R[0] + arms.R[1]) / 57.3)) * uH * 1.12 + 0.02, 1.02); if (T >= tH && T < tU) { const k = sm((T - tH) / 0.35); rope(hand, PK(mix(hand[0] - 24000, 1.15, k), mix(1.9, 0.62, k), 1.0)); KEY.push("rp" + k.toFixed(2)); }
+      await D(PK(-2.9, 0, -0.6), { look: 1, nod: pull ? -4 : 0 }); }
+    else if (id === "0e") { AFAN.roll = Math.PI / 2 - 0.12; await P(AFAN, "A", 1, PK(-0.5, 0.24, 1.0), { expr: "neutral", arms: { L: [-120, -30], R: [120, 30] }, dizzy: Math.round(T * 8) / 3, look: 0 }, 1.12, null); await D(PK(-3.1, 0, -0.9), { look: 1, nod: 8 }); }
+    else if (id === "0m") { /* sky only */ live(8); }
+    else if (id === "0f") { await P(AFAN, "A", 1, PK(-0.75, 0, 0.9), { expr: "laugh", keys: [[-9, "rest"], [A0(0, 3) - 0.1, "up"], [WD(0, 3, "joyiga"), "hips"]], look: 0.2 }, 1.12); await D(PK(-2.9, 0, -0.6), { look: 1, happy: 1 }); }
+    else if (id === "0g" || id === "0i") { const tw = WD(0, 4, "ikki"), tb = WD(0, 4, "orqada"), tq = WD(0, 4, "quduq"); const x = mix(-1.0, 0.05, sm((T - tw) / (tb - tw))), j = pr(T, tq, tq + 0.62);
+      if (id === "0g" && j < 1) { AFAN.roll = -0.9 * sm(j * 1.4); await P(AFAN, "A", 1, PK(mix(x, 1.2, sm(j * 1.3)), j ? 0.75 * Math.sin(Math.min(1, j * 1.25) * Math.PI) + 0.35 * j - 3.0 * Math.max(0, j - 0.5) : Math.abs(Math.sin(T * 7)) * (T > tw && T < tb ? 0.06 : 0), 1.0), { expr: j ? "worry" : "laugh", arms: j ? { L: [-150, -10], R: [150, 10] } : { L: [-56, -58], R: [56, 58] }, look: -0.4 }, 1.12, j ? null : 0); }
+      if (id === "0g") { await splash(tq + 0.55, PK(1.2, 0.7, 1.2)); await D(PK(-2.9, 0, -0.6), { look: 1, nod: j > 0.3 ? -6 : 0 }); }
+      else { const ts = WD(0, 4, "sakradi") - 0.35, q = pr(T, ts, ts + 0.72), run = sm((T - sh.t) / Math.max(0.2, ts - sh.t)); if (q < 1) await D(PK(q ? mix(-1.4, 1.2, sm(q * 1.25)) : mix(-2.9, -1.4, run), q ? 1.7 * Math.sin(Math.min(1, q * 1.15) * Math.PI) - 2.6 * Math.max(0, q - 0.72) * 3 : 0, q ? 0.95 : mix(-0.6, 0.6, run)), { look: 1, happy: 1, step: q ? 1 : Math.sin(T * 14) }, 1, q ? -1.0 * sm((q - 0.35) * 1.8) + 0.25 * Math.sin(Math.min(1, q * 2) * Math.PI) : 0); await splash(ts + 0.68, PK(1.2, 0.7, 1.2)); } }
+    else if (id === "0h") { await D(PK(-2.9, 0, -0.6), { look: 1, nod: T > sh.t + 0.8 ? 7 : 0, flat: 0 }); }
+  }
+  // ------------------------------------------------------------ 1: Tashkent, six in the evening
+  else if (sc === "1") { RZ.visible = true; day(); setLook({ lit: [1.4, 1.32, 1.17], shade: [0.4, 0.4, 0.52], lift: [0.05, 0.05, 0.09], sat: 1.04 }); focus.set(84, 0, 9); sunDir = V(0.75, 0.9, 0.12); if (id === "1c") sR = 22; if (id === "1b") { focus.set(88, 0, 0); sR = 26; }
+    const cnt = [0, 0, 0, 0, 0, 0]; const AH = [LANE.l1, LANE.l2, LANE.l3]; for (const cr of cars) { const neg = cr.lane < 0, li = AH.findIndex((z) => Math.abs(z - Math.abs(cr.lane)) < 0.5), n = cnt[li + (neg ? 3 : 0)]++; cr.g.visible = true; cr.g.rotation.set(0, neg ? Math.PI : 0, 0); if (neg) { cr.g.position.set(52 + n * 6.4 + li * 2.1, 0, cr.lane); if (n > 11) cr.g.visible = false; continue; } const x = li === 2 ? (n < 6 ? 79.9 - n * 6.4 : 92.6 + (n - 6) * 6.3) : 55 + n * 6.3 + li * 2.7; cr.g.position.set(x, 0, cr.lane); if (x > 134) cr.g.visible = false; }
+    const adv = id === "1i" ? sm((T - WD(1, 6, "lekin")) / 1.3) : 0, dx = adv * 1.15, look = id === "1a" ? Math.round(10 * Math.sin((T - sh.t) * 2.1)) / 10 : id === "1b" ? 0.6 : id === "1d" ? Math.round(10 * Math.sin(T * 1.4)) / 10 : -0.8;
+    const eyes = id === "1a" && T < sh.t + 0.95; await D([85.0 + dx, 0, 10.4], { look: id === "1a" || id === "1d" ? -look : 1, flat: id === "1i" ? 0 : 1, happy: adv > 0.1 ? 1 : 0, step: adv > 0 && adv < 1 ? Math.sin(T * 11) : 0 });
+    const ak: any = id === "1a" ? { expr: eyes ? "closed" : "worry", blink: eyes, keys: [[-9, "rest"], [sh.t + 1.2, "head"]] } : id === "1d" ? { expr: "worry", idle: "shrug" } : id === "1h" ? { expr: "smile" } : { expr: "smile" };
+    if (id !== "1b") await P(AFAN, "A", 1, [84.75 + dx, 0.34, 10.55], Object.assign({ sit: true, look }, ak), 1.08, null);
+    const proud = T >= A0(1, 5) - 0.1 && T < A1(1, 5) + 0.3; await P(DRV, "D", 6, [82.45, 0, 10.9], { expr: id === "1i" ? "sad" : id === "1h" ? (proud ? "smile" : "neutral") : "angry", look: 0.8, idle: id === "1i" ? "rest" : "shrug", set: id === "1h" ? ["hips"] : ["wide", "ptR", "open", "head"], sweat: id === "1g" ? 1 : 0 }, 1.05);
+    if (id === "1c" || id === "1b") birds.forEach((m, i) => { m.visible = true; m.position.set(56 + ((i * 6 + t * 3) % 60), 17 + (i % 4) * 1.5, -20 + (i % 3) * 8); m.quaternion.copy(cam.quaternion); }); }
+  // ------------------------------------------------------------ 2: papers, please
+  else if (sc === "2") { RZ.visible = true; day(); look([1.46, 1.37, 1.2], [0.4, 0.4, 0.52], [0.05, 0.05, 0.09], 1.02); POL.g.visible = true; POL.g.position.set(74.6, 0.16, 17.7); POL.g.rotation.y = 0.2; focus.set(80, 0, 17); sunDir = V(-0.6, 0.7, -0.6);
+    for (let i = 0; i < 3; i++) await P(PEDS[i], "x", i + 2, [83.75 + i * 0.95, 0.16, 18.1 - (i % 2) * 0.4], { expr: id === "2f" ? "laugh" : "smile", look: 0.5, arms: i === 1 ? { L: [-8, 6], R: [60, 110] } : ARMSO("rest"), hold: i === 1 ? inHand(1, [60, 110], PHONE4()) : undefined }, 1, 0.16);
+    const eat = id === "2f" && T > WD(2, 5, "eshakka") + 0.25, slip = `<g transform="translate(176,-196) rotate(${eat ? Math.round(9 * Math.sin(T * 12)) : 0})"><rect x="-6" y="-6" width="58" height="34" rx="4" fill="#fff" stroke="#2a2420" stroke-width="5"/><path d="M4,6 h38 M4,16 h24" stroke="#c8302a" stroke-width="6"/></g>`;
+    await D([81.55, 0.16, 17.0], { look: 1, nod: eat ? Math.round(4 * Math.sin(T * 12)) : id === "2b" ? -4 : 0, happy: eat ? 1 : 0, extra: eat ? slip : "" });
+    const kI = sm((T - A0(2, 0) + 1.0) / 0.8); const holdT = (id === "2e" || id === "2f") && !eat; const iarm = T < A0(2, 1) ? G(T, [[-9, "upR"], [A0(2, 0) + 0.5, "R"]]) : holdT ? { L: [-10, 4], R: [96, -10] } : undefined;
+    await P(AFAN, "A", 1, [79.75, 0.16, 16.2], { expr: id === "2b" ? "neutral" : "smile", look: id === "2b" ? (T > A0(2, 1) + 0.3 ? -1 : 0.8) : id === "2d" ? (T > WD(2, 3, "yem") ? -0.8 : 0.7) : 0.7, set: id === "2f" ? ["ptL", "chest", "shrug"] : ["L", "open", "R", "chest"] }, 1.1, 0.16);
+    await P(POLC, "I", 8, [mix(76.6, 78.2, kI), 0.16 + (kI < 1 ? Math.abs(Math.sin(T * 11)) * 0.05 : 0), 16.1], { expr: eat ? "worry" : id === "2e" ? "angry" : "neutral", look: -0.7, set: ["L", "ptL"], ...(eat ? { idle: "shrug" } : {}), ...(holdT ? { arms: { L: [-94, 8], R: [10, -4] }, hold: inHand(-1, [-94, 8], TICKET4) } : {}), sweat: eat ? 1 : 0 }, 1.1, 0.16); }
+  // ------------------------------------------------------------ 3: So'roqbek
+  else if (sc === "3") { MZ.visible = true; gateL.visible = gateR.visible = true; gateL.rotation.y = 1.6; gateR.rotation.y = -1.6; day(); focus.set(...PM(0, 0, 3)); sunDir = V(-0.6, 0.7, -0.6);
+    const BPH = `<g transform="rotate(-8)"><rect x="-24" y="-46" width="48" height="86" rx="9" fill="#1a1a22"/><rect x="-19" y="-39" width="38" height="70" rx="5" fill="#7ad1ff"/></g>`; const show = T > A0(3, 2) - 0.2;
+    if (id !== "3p") { const inn = id === "3a" ? sm((T - sh.t) / 0.8) : 1; await B(PM(mix(3.2, 1.35, inn), inn < 1 ? Math.abs(Math.sin(T * 12)) * 0.08 : 0, 1.7), { expr: id === "3a" ? "open" : id === "3f" ? "laugh" : "grin", look: -0.5, a: inn < 1 ? "walk" : undefined, ph: inn < 1 ? Math.round(T * 15) / 7 : undefined, ...(show ? { keys: [[-9, "R"]], hold: BPH } : { set: ["ptR", "both", "R"] }) });
+      const lean = id === "3d" || id === "3e"; await P(AFAN, "A", 1, PM(lean ? 0.05 : -0.4, 0, 1.6), { expr: id === "3d" ? "worry" : id === "3f" ? "laugh" : id === "3e" ? "neutral" : "smile", look: T > WD(3, 1, "qo'lingdagi") - 0.2 ? -1 : -0.7, tilt: lean ? -7 : 0, set: id === "3b" ? ["chest", "open", "ptL"] : id === "3e" ? ["upL", "think", "open"] : ["L", "open", "chest"] }, 1.1);
+      await D(PM(-2.6, 0, 3.0), { flip: 1, look: -1, happy: id === "3f" ? 1 : 0 }); await P(KID, "x", 5, PM(3.3, 0, 3.4), { expr: "laugh", arms: ARMSO("rest") }, 1.0); }
+    else { const a = sm((T - sh.t) / 0.3), q1 = T > A0(3, 6) - 0.05, wv = Math.round(T * 15), bars = [0, 1, 2, 3, 4, 5, 6].map((i) => { const h = 8 + (q1 && env15(T) ? 26 * Math.abs(Math.sin(wv * 0.9 + i * 1.7)) : 3); return `<rect x="${-39 + i * 12}" y="${-62 - h / 2}" width="7" height="${h.toFixed(0)}" rx="3.5" fill="${["#4a8ad8", "#6a9ae0", "#58b0c8"][i % 3]}"/>`; }).join("");
+      const g = `<rect x="-108" y="-394" width="216" height="388" rx="30" fill="#17171d"/><rect x="-97" y="-382" width="194" height="364" rx="21" fill="#eef3f8"/><rect x="-24" y="-376" width="48" height="10" rx="5" fill="#17171d"/><text x="0" y="-342" text-anchor="middle" font-family="Fredoka,Arial" font-weight="700" font-size="17" fill="#3a4a5e">Sun’iy intellekt</text><path d="M-84,-330 h168" stroke="#cfd9e4" stroke-width="2"/>` +
+        `<rect x="-78" y="-316" width="166" height="66" rx="15" fill="#2f6fc0"/><text x="5" y="-291" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="17" fill="#fff">Dunyoda eng aqlli</text><text x="5" y="-268" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="17" fill="#fff">odam kim?</text>` +
+        (q1 ? `<rect x="-86" y="-234" width="152" height="90" rx="15" fill="#fff" stroke="#c4d0dc" stroke-width="2"/><text x="-10" y="-208" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="17" fill="#2a3440">Bu savolga aniq</text><text x="-10" y="-184" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="17" fill="#2a3440">javob berish</text><text x="-10" y="-160" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="17" fill="#2a3440">qiyin.</text>` : `<rect x="-86" y="-234" width="72" height="40" rx="15" fill="#fff" stroke="#c4d0dc" stroke-width="2"/>${[0, 1, 2].map((i) => `<circle cx="${-66 + i * 16}" cy="${-214 - (wv % 6 === i * 2 ? 4 : 0)}" r="5" fill="#8a9ab0"/>`).join("")}`) + bars + `<path d="M108,-150 q30,-4 32,24 q0,20 -34,18 Z M108,-108 q26,-2 28,20 q0,18 -30,16 Z M-108,-96 q-38,-34 -46,8 q-4,54 46,82 Z" fill="#f6c9a0" stroke="#c99468" stroke-width="3"/><path d="M-150,-60 q-40,40 -34,110 l110,0 l-20,-54 Z" fill="#fb8a35"/>`;
+      await card(PHCARD, g, PM(0.9, 1.42 - 0.5 * 1.02 + mix(-0.9, 0, a), 1.0), 1.02, -0.03 + 0.012 * Math.round(2 * Math.sin(T * 2))); } }
+  // ------------------------------------------------------------ 4: the flat
+  else if (sc === "4") { IZ.visible = true; indoor(); NEWS.visible = ROBV.visible = true; TVS[0].visible = false; IZWIN[0].visible = true; IZWIN[1].visible = false; IZBOX.visible = BILLS.visible = NOOD.visible = false; FDOOR.rotation.y = 0; focus.set(...PI_(3, 0, 0)); sR = 7; sunDir = V(-0.6, 0.9, 0.2);
+    const bt = say("B", T); NMOUTH.visible = bt > 0; NMOUTH.scale.set(1, 0.35 + bt * 0.5, 0.9); KEY.push("n" + bt); ANCH.B = A3(V(...PI_(4.86, 1.78, 0)));
+    const tr = A0(4, 5), te = WD(4, 5, "oyog'iga"), k = pr(T, tr + 0.5, te + 0.2); const path = (u: number) => { const pts = [[-3.4, 1.0], [0.9, 0.35], [2.5, 1.15], [3.5, 0.7], [2.86, 0.1]]; const x = u * 4, i = Math.min(3, Math.floor(x)), f = x - i; return [mix(pts[i][0], pts[i + 1][0], f), mix(pts[i][1], pts[i + 1][1], f)]; }; const rv = T < tr ? [3.0, 0.45] : path(k), idleR = id === "4g" || id === "4h" || id === "4i" || id === "4j"; const ra = idleR ? T * 1.3 : 0; ROBV.position.set(idleR ? 2.35 + 0.3 * Math.cos(ra) : rv[0], 0, idleR ? 0.62 + 0.35 * Math.sin(ra) : rv[1]); ROBV.rotation.y = T * 1.7; ROBV.visible = T >= tr; if (T >= tr) KEY.push(ROBV.position.x.toFixed(2), ROBV.position.z.toFixed(2));
+    if (id !== "4b") { const inn = id === "4a" ? sm((T - sh.t - 0.2) / 1.6) : 1, jump = id === "4g" ? Math.max(0, Math.sin(pr(T, sh.t + 0.05, sh.t + 0.6) * Math.PI)) * 0.42 : 0, cup = id === "4a" || id === "4c" || id === "4d" || id === "4e"; const CUP = `<path d="M-9,-6 Q-8,6 0,7 Q8,6 9,-6 Z" fill="#f8f4ea" stroke="#2f5f8a" stroke-width="1.6"/><path d="M-3,-10 q3,-4 0,-8 M3,-10 q3,-4 0,-8" stroke="#fff" stroke-width="1.4" fill="none"/>`;
+      const ak: any = id === "4a" ? { expr: "smile", keys: [[-9, "rest"]], look: inn < 1 ? 0.4 : 0.8 } : id === "4c" ? { expr: "laugh", tilt: T < A0(4, 2) + 0.9 ? 12 : 0, look: 0.9, keys: [[-9, "chest"], [WD(4, 2, "kir"), "ptL"], [WD(4, 2, "kir", 1), "L"], [WD(4, 2, "eshikda"), "ptL"], [WD(4, 2, "choy"), "open"]] } : id === "4d" ? { expr: "smile", look: 0.8 } : id === "4e" ? { expr: "neutral", look: 0.8, set: ["shrug", "ptR"] } : id === "4f" ? { expr: T > te - 0.8 ? "worry" : "neutral", look: T > te - 0.8 ? 0.4 : 0.9, idle: T > te - 0.6 ? "head" : "rest" } : id === "4g" ? { expr: "worry", look: 0.6, set: ["head", "ptR", "open"], sweat: 1 } : id === "4i" ? { expr: "open", look: 0.8, set: ["open", "shrug", "chest"] } : id === "4j" ? { expr: "smile", look: 1, tilt: 9, keys: [[-9, "L"], [WD(4, 10, "tezroq"), "open"]] } : { expr: "neutral", look: 0.6 };
+      const az = id === "4j" ? -0.42 : "fghi".includes(id[1]) ? -0.12 : mix(-3.0, -1.35, inn); await P(AFAN, "A", 1, PI_(3.1, jump + (inn < 1 ? Math.abs(Math.sin(T * 8)) * 0.04 : 0), az), ak, 1.08); if (cup) 0;
+      const bz = id === "4j" ? 0.75 : mix(3.2, 1.65, inn); await B(PI_(3.0, 0, bz), id === "4a" ? { expr: "grin", look: -0.4, keys: [[-9, "rest"], [A0(4, 0) + 2.6, "ptL"]] } : id === "4d" ? { expr: "laugh", look: -0.6, set: ["both", "ptL"] } : id === "4g" ? { expr: "laugh", look: -0.6 } : id === "4h" ? { expr: "smile", look: -0.5, set: ["ptL", "both", "L"] } : id === "4j" ? { expr: "open", look: -0.6 } : { expr: "smile", look: -0.6 }, 1.08);
+      if (id === "4j") { const td = WD(4, 10, "eshagim", 0), k2 = sm((T - WD(4, 10, "tezroq") - 0.1) / 0.45); if (k2 > 0) await D(PI_(4.0, 0, mix(3.9, 2.35, k2)), { flip: 1, look: -1, flat: 1, ear: 0 }, 0.92); } } }
+  // ------------------------------------------------------------ 5: phone shop
+  else if (sc === "5") { SZ.visible = true; indoor(); focus.set(...PS(0, 0, -2)); sR = 8; sunDir = V(0.3, 0.9, 0.6);
+    const got = T > A1(5, 2) + 0.1, hp = T > A1(5, 4); const calc = id === "5k";
+    await P(SEL, "V", 7, PS(0.9, 0, -3.1), { hair: "short", apron: 0, top: "#2a5aa8", tie: "#ffd23a", expr: id === "5g" ? "worry" : id === "5b" || id === "5a" ? "laugh" : id === "5h" ? "worry" : "smile", look: id === "5g" ? (T > A0(5, 7) + 0.35 ? 0.9 : -0.6) : -0.5, idle: id === "5b" ? "open" : calc ? "think" : id === "5h" ? "head" : "rest", set: id === "5g" ? ["think"] : ["open", "ptL", "wide", "chest"], sweat: id === "5g" || id === "5h" ? 1 : 0 }, 1.08, null);
+    const inn = id === "5a" ? sm((T - sh.t) / 1.0) : 1;
+    if (id !== "5b" && id !== "5g" && id !== "5k") await P(AFAN, "A", 1, PS(mix(-3.4, -0.95, inn), inn < 1 ? Math.abs(Math.sin(T * 8)) * 0.04 : 0, -1.0), { expr: id === "5c" || id === "5h" ? "laugh" : id === "5f" ? "neutral" : "smile", look: id === "5e" ? (T < WD(5, 4, "yilda") ? 1 : 0) : 0.7, set: id === "5a" ? ["ptR", "R"] : id === "5c" ? ["up", "wide"] : id === "5e" ? ["chest", "L", "R", "open"] : id === "5f" ? ["think", "R", "open", "shrug"] : ["ptL", "open"], ...(got && (id === "5e") ? {} : {}) }, 1.1);
+    if (id !== "5b" && id !== "5g" && id !== "5k") await B(PS(2.05, 0, -1.2), { expr: id === "5a" ? "smile" : id === "5d" ? "shock" : id === "5h" ? "laugh" : "nervous", look: -0.6, idle: id === "5d" || id === "5c" ? "both" : "rest", set: ["both", "R"] });
+    if (id !== "5b" && id !== "5g" && id !== "5k" && id !== "5d") { const shock = id === "5h" && T > WD(5, 8, "eshagimni") + 0.2; await D(PS(mix(-5.2, -2.75, inn), shock ? 0.1 * Math.abs(Math.sin(pr(T, WD(5, 8, "eshagimni") + 0.2, WD(5, 8, "eshagimni") + 0.6) * Math.PI)) : 0, -1.3), { look: 1, happy: shock ? 0 : 1, flat: shock ? 1 : 0, nod: shock ? -10 : hp ? Math.round(4 * Math.sin(T * 7)) : 0, step: inn < 1 ? Math.sin(T * 10) : 0, extra: hp ? HP : "" }, 0.95); }
+    if (calc) { const n = [WD(5, 5, "bitta"), WD(5, 5, "uchta"), WD(5, 5, "uchta") + 0.28, WD(5, 5, "uchta") + 0.56], total = T > n[3] + 0.15 ? "30 000 000" : T > n[0] ? "10 000 000" : "0"; const ph = (x: number, y: number, s: number, c: string) => `<g transform="translate(${x},${y}) scale(${s})"><rect x="-20" y="-38" width="40" height="76" rx="8" fill="#1a1a22"/><rect x="-16" y="-32" width="32" height="62" rx="5" fill="${c}"/></g>`; const pp = (i: number) => { const k = pr(T, n[i], n[i] + 0.22); return k <= 0 ? 0 : k < 1 ? 1.25 * Math.sin(k * 1.9) : 1; };
+      const g = `<rect x="-190" y="-390" width="380" height="380" rx="24" fill="#fffdf6" stroke="#2a2430" stroke-width="6"/><rect x="-166" y="-366" width="332" height="72" rx="12" fill="#cfe0cc" stroke="#2a2430" stroke-width="4"/><text x="150" y="-314" text-anchor="end" font-family="Fredoka,Arial" font-weight="700" font-size="50" fill="#22332a">${total}</text><text x="0" y="-256" text-anchor="middle" font-family="Fredoka,Arial" font-weight="600" font-size="27" fill="#6a4a3a">10 yil nasiya</text>` + ph(-118, -132, 1.45 * pp(0), "#ffd23a") + `<text x="-46" y="-116" text-anchor="middle" font-family="Fredoka,Arial" font-weight="700" font-size="56" fill="#2a2430" opacity="${pp(1) ? 1 : 0}">=</text>` + [1, 2, 3].map((i) => ph(18 + (i - 1) * 62, -132, 1.15 * pp(i), "#ffd23a")).join("") + `<text x="0" y="-32" text-anchor="middle" font-family="Fredoka,Arial" font-weight="700" font-size="30" fill="#b83a34" opacity="${pp(3) ? 1 : 0}">1 ta telefon = 3 ta narx</text>`;
+      const a = sm((T - sh.t - 0.1) / 0.3); await card(CTCARD, g, PS(0.1, 1.72 - 0.4 + mix(-1.1, 0, a), -1.6), 0.8, 0.02); } }
+  // ------------------------------------------------------------ 6 / 7: teahouse
+  else if (sc === "6" || (sc === "7" && !"cdefg".includes(id[1]))) { CHZ.visible = true; dusk(); CHBULBS.forEach((m) => (m.material as THREE.MeshBasicMaterial).color.setRGB(2.2, 1.8, 1.1)); focus.set(...PC(0, 0, 0)); sR = 8; sunDir = V(-0.6, 0.5, 0.6);
+    const fun = sc === "7" && "hijk".includes(id[1]); const pos = [[-1.05, -0.75], [1.08, -0.75], [-1.45, 0.6], [1.5, 0.55]], who = ["J", "x", "N", "x"];
+    const taken = (i: number) => sc === "7" && T > A0(7, 0) + 0.5 + i * 0.55;
+    for (let i = 0; i < 4; i++) { const tk = taken(i), nn = i === 2 && T > A0(6, 6) - 0.12 && sc === "6"; const bounce = fun ? Math.abs(Math.sin(T * 9 + i * 1.3)) * 0.05 : 0;
+      await P(CHMEN[i], who[i], i + 1, PC(pos[i][0], 0.22 + Math.round(bounce * 50) / 50, pos[i][1]), fun ? { sit: true, expr: "laugh", tears: i === 0 || i === 3 ? 0.5 : 0, arms: G(T, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((q) => [A0(7, 2) - 0.8 + q * 0.62 + i * 0.13, ["wide", "chest", "upR", "open", "upL"][(q + i) % 5]]) as Keys), tilt: Math.round(6 * Math.sin(T * 5 + i)) } : tk ? { sit: true, expr: id === "7b" ? "neutral" : "worry", look: pos[i][0] < 0 ? 0.8 : -0.8, idle: T < A0(7, 0) + 1.6 + i * 0.55 ? "shrug" : "rest" } : { sit: true, expr: "down", tilt: i % 2 ? 9 : -9, ...(nn ? { arms: { L: [-150, -10], R: [30, 95] } } : { arms: { L: [-14, 60], R: [30, 95 + (Math.floor(T * 3 + i) % 3 === 0 ? 4 : 0)] } }), hold: inHand(1, [30, 95], PHONE4()) }, 1.05, null); }
+    const HATP = (ring: number) => `<path d="M-24,-2 Q-22,18 0,20 Q22,18 24,-2 Z" fill="#1d1d24"/><path d="M-24,-2 L24,-2" stroke="#e8e8e8" stroke-width="2.4" stroke-dasharray="4 3"/>${[-14, -4, 6, 15].map((x, i) => taken(i) ? `<g transform="translate(${ring ? (Math.floor(T * 15 + i) % 2 ? 1 : -1) : 0},0) rotate(${(i - 1.5) * 8})"><rect x="${x - 4}" y="${-15 - (i % 2) * 4}" width="9" height="15" rx="1.6" fill="#1a1a22"/><rect x="${x - 2.8}" y="${-13.6 - (i % 2) * 4}" width="6.6" height="12" fill="${ring && Math.floor(T * 4 + i) % 2 ? "#ffd86a" : "#7ad1ff"}"/></g>` : "").join("")}`;
+    if (id === "7j") { const g = `<path d="M150,20 L60,-20 L10,-34" stroke="#f2ead8" stroke-width="74" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="-34" rx="44" ry="26" fill="#dba67c"/><g transform="translate(0,-150) scale(6.2)">${HATP(1)}</g>` + [-1, 1].map((d) => [0, 1, 2].map((i) => `<path d="M${d * (128 + i * 22)},${-300 - i * 12} q${d * 22},50 0,${100 + i * 24}" stroke="#f2c84a" stroke-width="8" fill="none" stroke-linecap="round" opacity="${(Math.floor(T * 8) + i) % 3 ? 1 : 0.25}"/>`).join("")).join(""); await card(TRAYC, g, PC(0.23, 0.92, -0.75), 0.85, 0.04 * (Math.floor(T * 15) % 2 ? 1 : -1)); }
+    else if (id === "7i") { live(6); }
+    else if (id !== "6c") { const inn = id === "6a" ? sm(uu * 1.1) : 1; const az = -1.75; let ax = 0; if (id === "7a") { ax = Math.round(20 * 0.55 * Math.sin((T - A0(7, 0)) * 1.75)) / 20; } const hat = sc === "7"; const harm = fun ? { L: [-110, -30], R: [96, 24] } : id === "7a" ? { L: [-10, 4], R: [84, 30] } : { L: [-56, -86], R: [60, 60] };
+      const ak: any = hat ? { expr: "laugh", arms: harm, hold: inHand(1, harm.R, HATP(0)), look: id === "7a" ? (ax < 0 ? -0.8 : 0.8) : 0 } : id === "6e" ? { expr: "worry", keys: [[-9, "rest"], [A0(6, 1) - 0.6, "pray"], [A0(6, 1), "open"]], look: 0.2, tilt: 6 } : id === "6g" ? { expr: "worry", look: T > A0(6, 5) - 0.3 ? 0.9 * Math.sign(Math.sin((T - A0(6, 5)) * 6 + 0.4)) : -0.7, set: ["shrug", "ptL", "wide"], idle: "shrug", tilt: -3 } : { expr: "neutral", idle: "fold", look: Math.round(8 * Math.sin(T * 1.6)) / 10 };
+      await P(AFAN, "A", 1, PC(ax, 0, mix(-3.4, az, inn)), ak, 1.14); if (id === "7a" || fun) await B(PC(2.7, 0, -1.0), { expr: "laugh", look: -0.6, keys: [[-9, fun ? "both" : "rest"]] }, 1.05); else if (sc === "6" && id !== "6d" && id !== "6f" && id !== "6h" && id !== "6e") await B(PC(2.7, 0, -1.0), { expr: "nervous", look: -0.6, keys: [[-9, "rest"]] }, 1.05); } }
+  // ------------------------------------------------------------ 7: the king's bath
+  else if (sc === "7") { BTH.visible = true; indoor(); scene.background = new THREE.Color("#d8c4a0"); focus.set(...PBT(0, 0, -1)); sR = 8; sunDir = V(-0.3, 0.9, 0.55); look([1.42, 1.28, 1.08], [0.42, 0.37, 0.4], [0.06, 0.05, 0.06], 1.02); sun.castShadow = true;
+    STEAM.forEach((m, i) => { const u = (T * 0.12 + i * 0.137) % 1; m.visible = true; m.position.set(...PBT(-3.4 + ((i * 1.9) % 6.8) + Math.sin(T * 0.5 + i) * 0.3, 0.3 + u * 2.8, -2.6 + (i % 3) * 0.5)); m.scale.setScalar(1.6 + u * 1.8); m.quaternion.copy(cam.quaternion); (m.material as THREE.MeshBasicMaterial).opacity = 0.34 * Math.sin(u * Math.PI); }); live(8);
+    const q = (a: number, b: number) => (T >= a && T <= b ? env15(T) : 0), tA = WD(7, 1, "afandi"), tO = WD(7, 1, "oltmish"), tH = WD(7, 1, "ahmoq"), tL = WD(7, 1, "ha", 1), end = A1(7, 1); const kT = q(tA, tO - 0.15) || q(tH, tL - 0.1), aT = q(tO, tH - 0.1) || q(tL, end); const TAG = `<g transform="translate(-6,-70) rotate(8)"><path d="M0,-14 L0,-4" stroke="#6a5a3a" stroke-width="1.4"/><rect x="-17" y="-4" width="34" height="20" rx="3" fill="#fff8e0" stroke="#6a4a1a" stroke-width="1.4"/><text x="0" y="11" text-anchor="middle" font-family="Fredoka,Arial" font-weight="700" font-size="13" fill="#8a2a1a">60</text></g>`;
+    await P(KING, "K", 2, PBT(0.95, 0, -0.9), { talk: kT, expr: T > tH ? (T > tL + 1.2 ? "worry" : "angry") : "smile", look: -0.7, keys: [[-9, "hips"], [tA + 0.8, "open"], [tO - 0.1, "hips"], [tH, "up"], [tH + 0.7, "ptL"], [WD(7, 1, "lungining"), "chest"], [WD(7, 1, "turadi"), "wide"], [tL, "hips"], [tL + 1.3, "shrug"]], hold: T > WD(7, 1, "lungining") - 0.1 ? TAG : undefined }, 1.14); ANCH.K = A3(V(...PBT(0.95, 2.2, -0.9)));
+    await P(AFB, "A2", 1, PBT(-0.95, 0, -0.6), { talk: aT, expr: T > tL ? "laugh" : "smile", look: 0.8, keys: [[-9, "rest"], [tO, "chest"], [tO + 0.9, "open"], [tH - 0.2, "rest"], [tL, "ptR"], [tL + 1.0, "open"], [end - 0.6, "wide"]] }, 1.08); }
+  // ------------------------------------------------------------ 8: goodbye at the well
+  else if (sc === "8" && "abcde".includes(id[1])) { MZ.visible = WELL.visible = true; WELL.position.set(...PM(-1.9, 0, 3.0)); gateL.visible = gateR.visible = true; gateL.rotation.y = 1.6; gateR.rotation.y = -1.6; dusk(); focus.set(...PM(0, 0, 3)); sunDir = V(-0.7, 0.55, -0.6);
+    const close = id === "8e"; const PHN = `<g transform="scale(1.1)">${PHONE4("#ffd23a")}</g>`;
+    await B(PM(close ? 1.1 : 1.3, 0, 1.7), { expr: id === "8e" ? (T > A1(8, 3) - 0.3 ? "smile" : "neutral") : id === "8d" ? "open" : "neutral", mouth: id === "8a" || id === "8b" ? "sad" : undefined, bm: id === "8a" || id === "8b" ? "sad" : undefined, look: -0.6, set: ["both"], keys: id === "8e" ? [[-9, "rest"]] : undefined });
+    await P(AFAN, "A", 1, PM(close ? 0.0 : -0.25, 0, 1.6), { expr: id === "8b" ? "smile" : id === "8e" ? "soft" : id === "8c" ? "sad" : "smile", look: id === "8b" ? (T > WD(8, 1, "zamoningiz") && T < WD(8, 1, "faqat") ? 0 : -0.8) : -0.9, tilt: id === "8c" || id === "8e" ? -6 : 0, ...(id === "8e" ? { arms: { L: [-74, -14], R: [10, -4] } } : { set: ["chest", "L", "open", "R"] }) }, 1.1);
+    await D(PM(-3.15, 0, 1.5), { flip: 1, look: -1, extra: HP, nod: Math.round(4 * Math.sin(T * 7)) }); }
+  // ------------------------------------------------------------ 8: back home
+  else if (sc === "8") { KZ.visible = WELL.visible = true; WELL.position.set(...PK(-2.7, 0, 0.2)); day(); focus.set(...PK(0, 0, 0)); sunDir = V(0.5, 0.8, 0.5);
+    const tz = A0(8, 4), rise = pr(T, tz - 0.35, tz + 0.75), out = id === "8f" ? sm((T - tz - 0.9) / 0.8) : 1; const gather = id === "8f" ? sm((T - WD(8, 4, "butun") + 0.5) / 1.6) : 1;
+    const cu = id === "8h" || id === "8j" || id === "8l"; const SELF = `<g transform="scale(1.5)">${PHONE4("#ffd8a0")}</g>`;
+    if (!cu) { const y = out > 0 ? mix(0.75, 0, out) + 0.55 * Math.sin(out * Math.PI) : -1.7 + 2.45 * sm(rise * 1.1); const ap = out > 0 || rise > 0 ? PK(mix(-2.7, -0.35, out), y, mix(0.2, 1.4, out)) : PK(-2.7, -3, 0.2);
+      if (rise > 0 || out > 0) await P(AFAN, "A", 1, ap, id === "8f" ? { expr: "laugh", keys: [[-9, "up"], [tz + 1.8, "open"]] } : id === "8g" ? { expr: "laugh", arms: { L: [-30, 96], R: [100, 60] }, hold: inHand(1, [100, 60], SELF), look: 0.4 } : id === "8i" ? { expr: "smile", look: 1, keys: [[-9, "rest"], [A0(8, 7) - 0.05, "ptR"]] } : id === "8m" ? { expr: "laugh", keys: [[-9, "shrug"], [sh.t + 1.2, "open"], [sh.t + 2.6, "upR"]] } : { expr: T > WD(8, 9, "zamonaviy") - 0.1 ? "laugh" : "neutral", look: T > WD(8, 9, "zamonaviy") ? 0 : 0.9, keys: [[-9, "rest"], [A0(8, 9), "L"], [WD(8, 9, "chaqirsam"), "ptR"], [WD(8, 9, "zamonaviy"), "wide"]] }, 1.12, out > 0.98 ? 0 : null); if (id === "8f") await splash(tz - 0.3, PK(-2.7, 0.7, 0.4)); }
+    const FP = [[1.0, -0.3], [1.9, -1.3], [-1.55, -0.9], [-3.6, -2.2], [0.2, -1.7], [2.9, -3.4], [-1.0, -3.0], [-3.2, -5]]; const laughN = id === "8k" ? T > WD(8, 9, "bo'lib") : id === "8l" || id === "8m";
+    if (id !== "8j" && id !== "8l") for (let i = 0; i < FOLK.length; i++) { if (id === "8g" && i > 6) continue; const g = i === 2 || i === 3 ? 1 : gather; const from = [FP[i][0] + (FP[i][0] > 0 ? 5 : -5) * 0.6, FP[i][1] - 7]; const isQ = i === 0; await P(FOLK[i], isQ ? "Q" : "x", i + 2, PK(mix(from[0], FP[i][0], g), g < 1 && g > 0 ? Math.abs(Math.sin(T * 9 + i)) * 0.05 : 0, mix(from[1], FP[i][1], g)), { expr: laughN ? "laugh" : isQ ? (T > A0(8, 8) - 0.2 ? "worry" : "angry") : id === "8f" || id === "8g" ? "open" : "neutral", look: isQ ? (T > A0(8, 7) ? 0.8 : -0.8) : FP[i][0] < -0.3 ? 0.5 : -0.5, set: ["ptL", "open"], idle: laughN ? (i % 2 ? "chest" : "open") : isQ ? "hips" : "rest" }, 1.04); }
+    const HOOF = `<path d="M84,-120 L158,-92 L222,-126" fill="none" stroke="#2a2420" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/><path d="M84,-120 L158,-92 L220,-125" fill="none" stroke="#9a948c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(228,-156) rotate(-16)"><rect x="-19" y="-33" width="36" height="62" rx="6" fill="#1a1a22" stroke="#2a2420" stroke-width="3"/><rect x="-14.5" y="-27" width="27" height="49" rx="3" fill="#7ad1ff"/></g>`;
+    if ("jklm".includes(id[1])) { const w = id === "8j" ? sm((T - sh.t) / 0.95) : 1; await D(PK(mix(5.6, 2.75, w), w < 1 ? Math.abs(Math.sin(T * 10)) * 0.06 : 0, 0.7), { flip: 1, look: -1, happy: 1, step: w < 1 ? Math.sin(T * 10) : 0, extra: HP + SHADES, extraB: HOOF, nod: 3 + Math.round(5 * Math.sin(T * 8.2)), zoom: 0.8 }); }
+    await CAMELS[0].draw(W.camel({ step: 0.5 })); CAMELS[0].at(...PK(-4.2, 0, -8), 1); }
+  sky.position.copy(cam.position); clouds.position.set(cam.position.x, 0, cam.position.z);
+  for (const m of clouds.children) m.lookAt(cam.position.x, m.getWorldPosition(V(0, 0, 0)).y, cam.position.z);
+  sunFrom(focus, sunDir, sR); for (const f of allFx) if (f.mesh.visible) f.mesh.quaternion.copy(cam.quaternion);
+  lensPre.enabled = lensMain.enabled = false; const key = KEY.join("|");
+  if (key !== LASTKEY && !W.NORENDER) { composer.render(); LASTKEY = key; }
+  let h1 = 5381, h2 = 52711; for (let i = 0; i < key.length; i++) { const c = key.charCodeAt(i); h1 = (h1 * 33) ^ c; h2 = (h2 * 31) ^ c; }
+  return JSON.stringify({ k: (h1 >>> 0).toString(36) + (h2 >>> 0).toString(36), a: ANCH, s: si, id });
+}
+function ARMSO(n: string) { return { L: ARMS[n][0], R: ARMS[n][1] }; }
+W.setHalf = () => { renderer.setPixelRatio(1); composer.setSize(960, 540); }; W.R3 = frame; W.SHOTS = SH.map((s) => ({ t: s.t, e: s.e, id: s.id, z: s.z ?? [1, 1], f: s.f ?? [0.5, 0.5], live: !!s.live })); W.TITLE = [TITLE0, S1]; W.grab = (q = 0.93) => renderer.domElement.toDataURL("image/jpeg", q).slice(23); W.ready = true;

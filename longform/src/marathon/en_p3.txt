@@ -1,0 +1,10 @@
+  sky.position.copy(cam.position); clouds.position.set(cam.position.x, 0, cam.position.z);
+  for (const m of clouds.children) m.lookAt(cam.position.x, m.getWorldPosition(V(0, 0, 0)).y, cam.position.z);
+  sunFrom(focus, sunDir, sR); for (const f of allFx) if (f.mesh.visible) f.mesh.quaternion.copy(cam.quaternion);
+  lensPre.enabled = lensMain.enabled = false; const key = KEY.join("|");
+  if (key !== LASTKEY && !W.NORENDER) { composer.render(); LASTKEY = key; }
+  let h1 = 5381, h2 = 52711; for (let i = 0; i < key.length; i++) { const c = key.charCodeAt(i); h1 = (h1 * 33) ^ c; h2 = (h2 * 31) ^ c; }
+  return JSON.stringify({ k: (h1 >>> 0).toString(36) + (h2 >>> 0).toString(36), a: ANCH, s: si, id });
+}
+function ARMSO(n: string) { return { L: ARMS[n][0], R: ARMS[n][1] }; }
+W.setHalf = () => { renderer.setPixelRatio(1); composer.setSize(960, 540); }; W.R3 = frame; W.SHOTS = SH.map((s) => ({ t: s.t, e: s.e, id: s.id, z: s.z ?? [1, 1], f: s.f ?? [0.5, 0.5], live: !!s.live })); W.TITLE = [TITLE0, S1]; W.grab = (q = 0.93) => renderer.domElement.toDataURL("image/jpeg", q).slice(23); W.ready = true;
