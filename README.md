@@ -5,7 +5,7 @@ Daily YouTube Shorts for two channels:
 | Channel | Language | Template | Voice |
 |---|---|---|---|
 | Qiziqarli Dunyo | Uzbek | `FactsUz` | uz-UZ-MadinaNeural |
-| Wonder Buddies | English (made for kids) | `WonderBuddies` | en-US-AnaNeural |
+| Wonder Buddies (English) | English, general audience (kids format until 2026-12-23) | `FactsEn` | en-US-AndrewNeural |
 
 ## How a video is made
 

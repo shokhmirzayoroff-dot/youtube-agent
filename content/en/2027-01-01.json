@@ -1,60 +1,72 @@
 {
  "date": "2027-01-01",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Giraffes Have Long Necks? 🦒 | Wonder Buddies #shorts",
- "description": "Why do giraffes have such long necks? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The First New Year's Promise: Give Back the Tools 🛠️ #shorts",
+ "description": "New Year's resolutions are about four thousand years old, and the first ones were very practical.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "giraffes for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "new year",
+  "babylon",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do giraffes have such long necks?",
+ "hook": "GIVE IT BACK",
  "scenes": [
   {
-   "say": "Hi buddies! Why do giraffes have such long necks?",
+   "say": "New Year's resolutions are about four thousand years old. The first ones were not about the gym.",
    "show": [
-    "giraffe"
+    "party popper",
+    "person lifting weights"
    ]
   },
   {
-   "say": "A long neck helps giraffes reach yummy leaves high up in the trees.",
+   "say": "In ancient Babylon, the new year began in spring, when the crops were planted.",
    "show": [
-    "giraffe",
-    "deciduous tree"
-   ]
-  },
-  {
-   "say": "Their necks have seven bones, the same number as your neck. Each one is just much bigger!",
-   "show": [
-    "giraffe",
-    "bone"
+    "seedling",
+    "classical building"
    ],
-   "big": "7 BONES"
+   "big": "BABYLON"
   },
   {
-   "say": "Giraffes have long dark tongues to grab leaves between the thorns.",
+   "say": "During a festival of about twelve days, people made promises to their gods.",
    "show": [
-    "giraffe",
-    "tongue"
+    "raised hand",
+    "fire"
+   ],
+   "big": "12 DAYS"
+  },
+  {
+   "say": "A popular one was to pay your debts and return the farm tools you had borrowed.",
+   "show": [
+    "hammer",
+    "money bag"
    ]
   },
   {
-   "say": "Giraffes are the tallest animals in the whole world!",
+   "say": "Keep your word, and the gods would be kind to you. Forget it, and good luck.",
    "show": [
-    "giraffe",
-    "1st place medal"
+    "high voltage",
+    "worried face"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "So before you promise to run a marathon, maybe give your neighbour his ladder back.",
+   "show": [
+    "ladder",
+    "face with tears of joy"
+   ],
+   "big": "THE LADDER"
+  },
+  {
+   "say": "Happy New Year! Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "fireworks"
    ]
   }
  ]

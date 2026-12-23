@@ -1,60 +1,71 @@
 {
  "date": "2027-01-07",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Many Bones Do You Have? 🦴 | Wonder Buddies #shorts",
- "description": "How many bones are in your body? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Why You Can't Tickle Yourself 🪶 #shorts",
+ "description": "Your brain spoils the surprise. Scientists needed a robot to beat it.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "bones for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "brain",
+  "human body",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How many bones are in your body?",
+ "hook": "TRY IT NOW",
  "scenes": [
   {
-   "say": "Hi buddies! How many bones are in your body?",
+   "say": "Try to tickle yourself. Go on, nobody is watching.",
    "show": [
-    "bone"
+    "feather",
+    "smirking face"
    ]
   },
   {
-   "say": "Grown-ups have two hundred and six bones!",
+   "say": "Nothing? That's because your brain knows exactly what your hand is about to do.",
    "show": [
-    "bone",
-    "person standing"
+    "brain",
+    "raised hand"
+   ]
+  },
+  {
+   "say": "A part at the back of the brain predicts the touch and turns the feeling down.",
+   "show": [
+    "brain",
+    "down arrow"
    ],
-   "big": "206 BONES"
+   "big": "CANCELLED"
   },
   {
-   "say": "Babies are born with even more, but some bones join together as they grow.",
+   "say": "It's useful. Otherwise you'd giggle every time you put on socks.",
    "show": [
-    "baby",
-    "bone"
+    "socks",
+    "face with tears of joy"
    ]
   },
   {
-   "say": "The smallest bone is in your ear!",
+   "say": "Then scientists built a robot that copied people's own movements, with a tiny delay.",
    "show": [
-    "ear",
-    "magnifying glass tilted left"
+    "robot",
+    "stopwatch"
+   ],
+   "big": "ROBOT"
+  },
+  {
+   "say": "The longer the delay, the more it tickled. So yes, you can tickle yourself. You just need a robot.",
+   "show": [
+    "robot",
+    "rolling on the floor laughing"
    ]
   },
   {
-   "say": "Milk, cheese, and yogurt help keep your bones strong.",
-   "show": [
-    "glass of milk",
-    "cheese wedge"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "feather"
    ]
   }
  ]

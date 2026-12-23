@@ -1,61 +1,70 @@
 {
  "date": "2026-12-28",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Octopuses Have Three Hearts! 🐙 | Wonder Buddies #shorts",
- "description": "Did you know an octopus has three hearts? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Only Animal That Poops Cubes 🟫 #shorts",
+ "description": "Wombats make cubes. Scientists needed years to find out how.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "octopus for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "wombat",
+  "science",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Did you know an octopus has three hearts?",
+ "hook": "CUBE POOP",
  "scenes": [
   {
-   "say": "Hi buddies! Did you know an octopus has three hearts?",
+   "say": "Only one animal on Earth poops cubes. And scientists really did study it.",
    "show": [
-    "octopus"
+    "pile of poo",
+    "ice"
    ]
   },
   {
-   "say": "Two hearts pump blood to the gills, and one pumps blood to the rest of the body.",
+   "say": "Meet the wombat, a chubby digger from Australia. It can make up to a hundred cubes in one night.",
    "show": [
-    "anatomical heart",
-    "octopus"
+    "bear",
+    "crescent moon"
    ],
-   "big": "3 HEARTS"
+   "big": "100 A NIGHT"
   },
   {
-   "say": "And guess what? Octopus blood is blue, not red!",
+   "say": "The secret is in its gut. Some parts of the wall are stiff, others are stretchy.",
    "show": [
-    "blue heart",
-    "drop of blood"
+    "microscope",
+    "thinking face"
+   ]
+  },
+  {
+   "say": "As the food dries out, those uneven squeezes slowly shape it into corners.",
+   "show": [
+    "game die"
    ],
-   "big": "BLUE BLOOD"
+   "big": "CORNERS"
   },
   {
-   "say": "An octopus can change its color in a blink to hide from danger.",
+   "say": "Why bother? Wombats leave it on rocks and logs as a message for others. Cubes don't roll away.",
    "show": [
-    "octopus",
-    "artist palette"
+    "rock",
+    "wood"
    ]
   },
   {
-   "say": "It has eight bendy arms that can touch and even taste!",
+   "say": "The researchers won an Ig Nobel Prize, the award for science that makes you laugh, then think.",
    "show": [
-    "octopus",
-    "tongue"
+    "trophy",
+    "face with tears of joy"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "thumbs up"
    ]
   }
  ]

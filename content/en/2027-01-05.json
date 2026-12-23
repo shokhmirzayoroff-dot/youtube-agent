@@ -1,60 +1,73 @@
 {
  "date": "2027-01-05",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Does Ice Float? 🧊 | Wonder Buddies #shorts",
- "description": "Why does ice float in water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Shortest War in History: 38 Minutes ⏱️ #shorts",
+ "description": "27 August 1896, Zanzibar. A war shorter than your lunch break.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why does ice float",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "zanzibar",
+  "shortest war",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why does ice float in water?",
+ "hook": "38 MINUTES",
  "scenes": [
   {
-   "say": "Hi buddies! Why does ice float in water?",
+   "say": "The shortest war in history was over before lunch. Long before lunch.",
    "show": [
-    "ice"
+    "stopwatch",
+    "crossed swords"
    ]
   },
   {
-   "say": "When water freezes, it spreads out and takes up more space.",
+   "say": "Zanzibar, eighteen ninety six. A new sultan takes the throne without British permission.",
    "show": [
-    "droplet",
-    "ice"
-   ]
-  },
-  {
-   "say": "That makes ice lighter than the same amount of water.",
-   "show": [
-    "ice",
-    "balance scale"
+    "crown",
+    "desert island"
    ],
-   "big": "LIGHTER!"
+   "big": "1896"
   },
   {
-   "say": "So ice floats on top, like a little boat!",
+   "say": "Britain parks warships in front of his palace and gives him until nine in the morning to leave.",
    "show": [
-    "ice",
-    "sailboat"
+    "ship",
+    "alarm clock"
+   ],
+   "big": "9:00"
+  },
+  {
+   "say": "He answers that he does not believe they would really open fire.",
+   "show": [
+    "speaking head",
+    "smirking face"
    ]
   },
   {
-   "say": "That's why lakes freeze on top, and fish can swim safely below.",
+   "say": "At two minutes past nine, they open fire.",
    "show": [
-    "fish",
-    "water wave"
-   ]
+    "collision",
+    "ship"
+   ],
+   "big": "9:02"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "About thirty eight minutes later the flag was down, and the war was finished.",
+   "show": [
+    "white flag",
+    "stopwatch"
+   ],
+   "big": "38 MIN"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "scroll"
    ]
   }
  ]

@@ -1,60 +1,71 @@
 {
  "date": "2026-12-31",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Your Heart Is as Big as Your Fist! ❤️ | Wonder Buddies #shorts",
- "description": "How big is your heart? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Longest Year in History Had 445 Days 📜 #shorts",
+ "description": "Julius Caesar fixed the calendar. First he had to break it.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "heart for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "julius caesar",
+  "new year",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How big is your heart?",
+ "hook": "445 DAYS",
  "scenes": [
   {
-   "say": "Hi buddies! How big is your heart?",
+   "say": "Did this year feel long? One year in history really had four hundred and forty five days.",
    "show": [
-    "anatomical heart"
+    "tear-off calendar",
+    "weary face"
    ]
   },
   {
-   "say": "Make a fist. Your heart is about that big!",
+   "say": "Ancient Rome's calendar was run by priests, and they kept forgetting to add the extra days it needed.",
    "show": [
-    "raised fist",
-    "anatomical heart"
+    "classical building",
+    "scroll"
    ]
   },
   {
-   "say": "Your heart is a strong muscle that pumps blood all around your body.",
+   "say": "After a while, the harvest festivals no longer matched the harvest.",
    "show": [
-    "anatomical heart",
-    "flexed biceps"
+    "sheaf of rice",
+    "snowflake"
    ]
   },
   {
-   "say": "It beats about one hundred thousand times every single day!",
+   "say": "So Julius Caesar ordered a reset. To catch up with the sun, forty six B C got about three extra months.",
    "show": [
-    "anatomical heart",
-    "stopwatch"
+    "sun",
+    "crown"
    ],
-   "big": "100,000"
+   "big": "+3 MONTHS"
   },
   {
-   "say": "Playing and running keep your heart strong!",
+   "say": "Romans remembered it as the last year of confusion.",
    "show": [
-    "person running",
-    "red heart"
-   ]
+    "face with spiral eyes"
+   ],
+   "big": "CONFUSION"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The next year was the first with our familiar three hundred and sixty five days.",
    "show": [
-    "glowing star",
-    "red heart"
+    "check mark button",
+    "calendar"
+   ],
+   "big": "365"
+  },
+  {
+   "say": "Happy New Year! Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "fireworks"
    ]
   }
  ]

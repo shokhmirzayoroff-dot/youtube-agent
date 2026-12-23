@@ -1,60 +1,72 @@
 {
  "date": "2027-01-02",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Bikes Stay Up? 🚲 | Wonder Buddies #shorts",
- "description": "How does a bike stay up? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Town Had a Cat for a Mayor for 20 Years 🐈 #shorts",
+ "description": "Stubbs, honorary mayor of Talkeetna, Alaska. No scandals. Many naps.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "how do bikes work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "cat",
+  "alaska",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a bike stay up?",
+ "hook": "MAYOR CAT",
  "scenes": [
   {
-   "say": "Hi buddies! How does a bike stay up?",
+   "say": "For twenty years, the mayor of this town was a cat.",
    "show": [
-    "bicycle"
+    "cat",
+    "top hat"
    ]
   },
   {
-   "say": "A bike stays up best when it's moving.",
+   "say": "Talkeetna is a small town in Alaska, with fewer than a thousand people and no real mayor.",
    "show": [
-    "bicycle",
-    "dashing away"
-   ]
-  },
-  {
-   "say": "When it starts to tip, you turn the handlebars a little, and it balances again.",
-   "show": [
-    "bicycle",
-    "balance scale"
-   ]
-  },
-  {
-   "say": "The faster you go, the easier it is to balance!",
-   "show": [
-    "bicycle",
-    "sparkles"
+    "snow-capped mountain",
+    "house"
    ],
-   "big": "KEEP ROLLING!"
+   "big": "ALASKA"
   },
   {
-   "say": "Always wear a helmet when you ride!",
+   "say": "In nineteen ninety seven a ginger kitten called Stubbs was found, and he became the honorary mayor.",
    "show": [
-    "rescue workers helmet",
-    "thumbs up"
+    "cat face",
+    "ballot box with ballot"
+   ],
+   "big": "1997"
+  },
+  {
+   "say": "His office was the general store. Every afternoon he walked to the pub next door.",
+   "show": [
+    "convenience store",
+    "paw prints"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "There he drank water with catnip, served in a wine glass.",
+   "show": [
+    "wine glass",
+    "herb"
+   ]
+  },
+  {
+   "say": "He raised no taxes, started no wars, and slept through every meeting. People travelled far to meet him.",
+   "show": [
+    "sleeping face",
+    "airplane"
+   ],
+   "big": "0 SCANDALS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "cat"
    ]
   }
  ]

@@ -1,59 +1,71 @@
 {
  "date": "2026-12-24",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Sneeze? 🤧 | Wonder Buddies #shorts",
- "description": "Why do we sneeze? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "They Paused a World War for Christmas 🎄 #shorts",
+ "description": "Christmas 1914: soldiers on both sides climbed out of the trenches and wished each other a merry Christmas.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why do we sneeze",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "christmas truce",
+  "world war 1",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we sneeze?",
+ "hook": "WAR ON PAUSE",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we sneeze?",
+   "say": "In December nineteen fourteen, soldiers stopped a world war. Without asking their bosses.",
    "show": [
-    "sneezing face"
+    "military helmet",
+    "christmas tree"
    ]
   },
   {
-   "say": "Sometimes dust or pollen gets inside your nose and tickles it.",
+   "say": "On Christmas Eve, German troops put candles on small trees and started singing carols.",
    "show": [
-    "nose",
-    "blossom"
-   ]
-  },
-  {
-   "say": "Your body wants it out, fast!",
-   "show": [
-    "dashing away"
-   ]
-  },
-  {
-   "say": "So it takes a big breath and blows the air out with a big sneeze. Achoo!",
-   "show": [
-    "sneezing face",
-    "wind face"
+    "candle",
+    "musical notes"
    ],
-   "big": "ACHOO!"
+   "big": "1914"
   },
   {
-   "say": "Always sneeze into a tissue or your elbow to keep germs away!",
+   "say": "The British across the field answered with their own songs. Basically, a war turned into a sing off.",
    "show": [
-    "roll of paper",
-    "thumbs up"
+    "speaking head",
+    "musical notes"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Then men from both sides walked into no man's land, shook hands, and swapped food, buttons and tobacco.",
    "show": [
-    "glowing star",
-    "red heart"
+    "handshake",
+    "wrapped gift"
+   ],
+   "big": "TRUCE"
+  },
+  {
+   "say": "In some places they even kicked a football around.",
+   "show": [
+    "soccer ball",
+    "snowflake"
+   ]
+  },
+  {
+   "say": "The generals were furious, and gave strict orders that it must never happen again.",
+   "show": [
+    "pouting face",
+    "scroll"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day. And merry Christmas!",
+   "show": [
+    "santa claus",
+    "glowing star"
    ]
   }
  ]

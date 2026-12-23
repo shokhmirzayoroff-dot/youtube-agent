@@ -1,60 +1,71 @@
 {
  "date": "2027-01-03",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Is Mars Red? 🔴 | Wonder Buddies #shorts",
- "description": "Why is Mars red? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Astronauts Get Taller in Space 📏 #shorts",
+ "description": "Go to space, gain a couple of inches. There is a catch.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "mars for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "astronaut",
+  "human body",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why is Mars red?",
+ "hook": "TALLER",
  "scenes": [
   {
-   "say": "Hi buddies! Why is Mars red?",
+   "say": "Want to be taller? Easy. Just leave the planet.",
    "show": [
-    "red circle"
+    "rocket",
+    "up arrow"
    ]
   },
   {
-   "say": "Mars is covered in dust with lots of rust in it.",
+   "say": "In space, astronauts can grow by up to three percent. For many, that is about five centimetres.",
    "show": [
-    "red circle",
-    "rock"
-   ]
-  },
-  {
-   "say": "Rust is reddish, just like an old rusty bike!",
-   "show": [
-    "bicycle",
-    "red circle"
+    "astronaut",
+    "straight ruler"
    ],
-   "big": "RUSTY!"
+   "big": "+5 CM"
   },
   {
-   "say": "Mars has the biggest volcano in our solar system.",
+   "say": "On Earth, gravity squeezes the soft discs in your spine all day long.",
    "show": [
-    "volcano",
-    "1st place medal"
+    "bone",
+    "down arrow"
    ]
   },
   {
-   "say": "Robots called rovers are exploring Mars right now!",
+   "say": "Up there nothing squeezes them, so the spine relaxes and stretches out.",
    "show": [
-    "robot",
-    "rocket"
+    "person in lotus position",
+    "sparkles"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Spacesuits are fitted with this in mind. Nobody wants tight trousers on a spacewalk.",
+   "show": [
+    "jeans",
+    "astronaut"
+   ]
+  },
+  {
+   "say": "The catch? Back on Earth, gravity takes every centimetre back.",
+   "show": [
+    "globe showing asia-australia",
+    "crying face"
+   ],
+   "big": "ALL GONE"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "ringed planet"
    ]
   }
  ]

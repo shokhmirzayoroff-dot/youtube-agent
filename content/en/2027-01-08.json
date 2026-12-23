@@ -1,59 +1,70 @@
 {
  "date": "2027-01-08",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Owls Turn Their Heads? 🦉 | Wonder Buddies #shorts",
- "description": "How can owls turn their heads so far? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Cows Have Best Friends 🐄 #shorts",
+ "description": "A researcher measured cows' heartbeats. The result is adorable.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "owls for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "cows",
+  "science",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can owls turn their heads so far?",
+ "hook": "BEST FRIENDS",
  "scenes": [
   {
-   "say": "Hi buddies! How can owls turn their heads so far?",
+   "say": "Cows have best friends. And someone measured it.",
    "show": [
-    "owl"
+    "cow face",
+    "two hearts"
    ]
   },
   {
-   "say": "An owl's eyes can't move around like ours. So it turns its whole head to look!",
+   "say": "A British researcher put cows in a pen for thirty minutes. Some with their favourite partner, some with a stranger.",
    "show": [
-    "owl",
-    "eye"
-   ]
-  },
-  {
-   "say": "Owls can turn their heads about three quarters of the way around.",
-   "show": [
-    "owl",
-    "repeat button"
+    "cow",
+    "cow"
    ],
-   "big": "WAY AROUND!"
+   "big": "30 MINUTES"
   },
   {
-   "say": "Special soft feathers help owls fly almost without a sound.",
+   "say": "Then she checked their heart rates.",
    "show": [
-    "owl",
-    "muted speaker"
+    "beating heart",
+    "chart increasing"
    ]
   },
   {
-   "say": "Owls have super hearing to find food in the dark!",
+   "say": "Next to a friend, the cows were calmer. Next to a stranger, their hearts beat faster.",
    "show": [
-    "owl",
-    "ear"
+    "relieved face",
+    "worried face"
+   ],
+   "big": "CALMER"
+  },
+  {
+   "say": "So a cow at a party where she knows nobody feels just like you do.",
+   "show": [
+    "party popper",
+    "anxious face with sweat"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Farmers can use this. A relaxed cow is a healthier cow.",
    "show": [
-    "glowing star",
+    "farmer",
+    "glass of milk"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day. And send this to your best cow.",
+   "show": [
+    "cow face",
     "red heart"
    ]
   }

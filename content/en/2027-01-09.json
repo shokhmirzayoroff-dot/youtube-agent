@@ -1,57 +1,70 @@
 {
  "date": "2027-01-09",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Light Bulb Glow? 💡 | Wonder Buddies #shorts",
- "description": "How does a light bulb glow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Eiffel Tower Was Supposed to Be Torn Down 🗼 #shorts",
+ "description": "It had a permit for twenty years. Radio saved it.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "how does a light bulb work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "eiffel tower",
+  "paris",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a light bulb glow?",
+ "hook": "TEAR IT DOWN",
  "scenes": [
   {
-   "say": "Hi buddies! How does a light bulb glow?",
+   "say": "The Eiffel Tower was only supposed to stand for twenty years.",
    "show": [
-    "light bulb"
+    "tokyo tower",
+    "tear-off calendar"
    ]
   },
   {
-   "say": "When you flip the switch, electricity flows into the bulb.",
+   "say": "It was built as the entrance to a world's fair in Paris, in eighteen eighty nine.",
+   "show": [
+    "party popper",
+    "tokyo tower"
+   ],
+   "big": "1889"
+  },
+  {
+   "say": "Famous artists hated it. They signed a letter calling it useless and monstrous.",
+   "show": [
+    "artist palette",
+    "pouting face"
+   ],
+   "big": "MONSTROUS"
+  },
+  {
+   "say": "The deal was simple. After twenty years, the city could take it apart.",
+   "show": [
+    "hammer",
+    "scroll"
+   ],
+   "big": "20 YEARS"
+  },
+  {
+   "say": "But Gustave Eiffel had an idea. He let the army use the top for radio experiments.",
+   "show": [
+    "radio",
+    "satellite antenna"
+   ]
+  },
+  {
+   "say": "Suddenly the useless tower was the best antenna in France, and nobody dared to touch it.",
    "show": [
     "high voltage",
-    "light bulb"
-   ]
-  },
-  {
-   "say": "Inside, the electricity makes a tiny part shine bright.",
-   "show": [
-    "light bulb",
-    "sparkles"
+    "tokyo tower"
    ],
-   "big": "GLOW!"
+   "big": "SAVED"
   },
   {
-   "say": "Long ago, people used candles and oil lamps for light.",
-   "show": [
-    "candle",
-    "hourglass done"
-   ]
-  },
-  {
-   "say": "Remember to turn off the light when you leave the room!",
-   "show": [
-    "light bulb",
-    "thumbs up"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "red heart"

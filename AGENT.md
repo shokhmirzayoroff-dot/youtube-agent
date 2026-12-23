@@ -8,7 +8,7 @@ script into a video at 16:00 Tashkent and YouTube publishes it at 18:00 Tashkent
 
 1. Work in this repository on `main` (pull first).
 2. Find the dates: the 7 days after the newest file in `content/uz/` (and the same for `content/en/`). Scripts are written months ahead, so this extends the buffer; that is expected.
-   Never overwrite an existing file. If today's or tomorrow's file is missing, write those first.
+   Never overwrite an existing file (exception: old kids-format English scripts, see below). If today's or tomorrow's file is missing, write those first.
 3. Read `content/topics.md` and pick topics that are **not** in it.
 4. Write one JSON file per channel per day, following the calendar and rules below.
 5. Run `python scripts/validate.py --all`. Fix every FAIL.
@@ -18,17 +18,25 @@ script into a video at 16:00 Tashkent and YouTube publishes it at 18:00 Tashkent
 
 You do not render or upload anything; GitHub Actions does that.
 
+## English channel: general audience since 2026-12-24
+
+The user moved the English channel (still named Wonder Buddies until they rename it) from kids to everyone.
+Scripts from 2026-12-24 to 2027-01-10 are in the new format. Older files after that are still the old kids format
+("Hi buddies!", `madeForKids: true`, Ana voice) and must keep that flag for as long as they exist.
+**Until none are left, the weekly run does this for English instead of adding new dates:** overwrite the next 14
+old kids-format files (earliest dates first) with new general-audience scripts. This is the one case where existing files are replaced.
+
 ## Calendar (by weekday of the publish date)
 
-| Day | Qiziqarli Dunyo (uz) | Wonder Buddies (en, kids) |
+| Day | Qiziqarli Dunyo (uz) | English channel (everyone) |
 |---|---|---|
-| Mon | Bilasizmi? — ilm-fan fakti | Animal wonders |
-| Tue | Ingliz tili — 1 ibora | Why…? (everyday science) |
-| Wed | Tarixdan fakt (O'zbekiston, Temuriylar, olimlar, dunyo tarixi) | Nature & weather |
-| Thu | Maqol va uning ma'nosi | Human body |
-| Fri | Bilasizmi? — hayvonlar va tabiat | Animal wonders |
-| Sat | Ingliz tili — 1 ibora | How things work |
-| Sun | Haftaning eng qiziq fakti | Space |
+| Mon | Bilasizmi? — ilm-fan fakti | Animals behaving strangely |
+| Tue | Ingliz tili — 1 ibora | Absurd history |
+| Wed | Tarixdan fakt (O'zbekiston, Temuriylar, olimlar, dunyo tarixi) | Records and unlikely people |
+| Thu | Maqol va uning ma'nosi | Your body and brain |
+| Fri | Bilasizmi? — hayvonlar va tabiat | Animals / holidays |
+| Sat | Ingliz tili — 1 ibora | Places and inventions with a funny story |
+| Sun | Haftaning eng qiziq fakti | Space, or the wildest story of the week |
 
 ## Rules for every script
 
@@ -50,15 +58,17 @@ You do not render or upload anything; GitHub Actions does that.
 - Last scene: invite a comment + subscribe ("Izohda yozing va obuna bo'ling!").
 - Audience: general (teens and adults).
 
-### Wonder Buddies (en)
-- Audience: children 4–9 and their parents. Set `"madeForKids": true`.
-- Start with "Hi buddies!" and the question. Short words, warm tone, one idea per scene.
-- Nothing scary, violent, or sad. No brands, no personal data, no asking kids to comment.
-- Last scene: "Now you know! Subscribe for a new wonder every day!"
+### English channel (en)
+- Audience: teens and adults. Set `"madeForKids": false`, voice `en-US-AndrewNeural`, rate `+6%`.
+- One strange true story per video, told deadpan: absurd fact first, then escalate, dry joke, twist. Never explain the joke.
+- No "Hi buddies", no baby talk, no kids hashtags. It must not look or sound like a video for children, otherwise
+  YouTube requires the made-for-kids flag (validate.py checks the obvious signs).
+- No gore, no mocking of victims. Skip a story if the fun depends on someone dying.
+- Do not write the channel name in titles or descriptions. Last scene: "Follow for one strange true story every day."
 
 ## File format
 
-`content/<uz|en>/<YYYY-MM-DD>.json` — see `content/uz/2026-12-19.json` and `content/en/2026-12-18.json`.
+`content/<uz|en>/<YYYY-MM-DD>.json` — see `content/uz/2026-12-19.json` and `content/en/2026-12-26.json`.
 
 ```json
 {
@@ -73,14 +83,14 @@ You do not render or upload anything; GitHub Actions does that.
 
 Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters in a colourful 3D world,
 45–60 s, vertical 1080x1920, with voice and music. Channels alternate week by week, starting with uz
-(Qiziqarli Dunyo) on 2026-12-26, then en (Wonder Buddies) on 2027-01-02.
+(Qiziqarli Dunyo) on 2026-12-26, then en on 2027-01-02.
 
 - Pick that Saturday's topic from the existing script content/<ch>/<date>.json (or a better fitting one),
   keep its title/description/tags (update them if the story changes), and save the finished video as
   content/<ch>/<date>.mp4 next to it (under 50 MB). scripts/make_video.py then uploads that file instead
   of rendering the template.
-- Same rules as all scripts: true facts only; en is made for kids (gentle, no scary scenes);
-  uz uses the Madina voice, en the Ana voice.
+- Same rules as all scripts: true facts only; both channels are for a general audience (`madeForKids: false`);
+  uz uses the Madina voice, en the Andrew voice.
 
 ## Second daily Uzbek video (queue)
 

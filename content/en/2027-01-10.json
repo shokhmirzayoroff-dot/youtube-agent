@@ -1,60 +1,73 @@
 {
  "date": "2027-01-10",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Jupiter Has a Storm Bigger Than Earth! 🌀 | Wonder Buddies #shorts",
- "description": "What's the biggest planet? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Chicken Lived 18 Months Without a Head 🐓 #shorts",
+ "description": "Colorado, 1945. Mike the chicken did not get the message.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "jupiter for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "chicken",
+  "strange but true",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What's the biggest planet?",
+ "hook": "NO HEAD",
  "scenes": [
   {
-   "say": "Hi buddies! What's the biggest planet?",
+   "say": "In nineteen forty five, a chicken lost its head, and then simply carried on with its day.",
    "show": [
-    "ringed planet"
+    "rooster",
+    "face with raised eyebrow"
    ]
   },
   {
-   "say": "It's Jupiter! All the other planets could fit inside it.",
+   "say": "A farmer in Colorado was preparing dinner. The next morning the bird was still walking around.",
    "show": [
-    "ringed planet",
-    "1st place medal"
+    "farmer",
+    "rooster"
    ],
-   "big": "BIGGEST!"
+   "big": "1945"
   },
   {
-   "say": "Jupiter has a giant red storm called the Great Red Spot.",
+   "say": "The cut had missed the brain stem, the part that controls breathing and balance.",
    "show": [
-    "cyclone",
-    "red circle"
+    "brain",
+    "microscope"
    ]
   },
   {
-   "say": "That storm is bigger than our whole Earth!",
+   "say": "So the family fed him milk and grain straight into the throat, and named him Mike.",
    "show": [
-    "cyclone",
-    "globe showing europe-africa"
-   ]
+    "glass of milk",
+    "sheaf of rice"
+   ],
+   "big": "MIKE"
   },
   {
-   "say": "Jupiter has lots and lots of moons!",
+   "say": "Mike went on tour. People paid twenty five cents to see him, and he even gained weight.",
    "show": [
-    "crescent moon",
-    "sparkles"
-   ]
+    "circus tent",
+    "money bag"
+   ],
+   "big": "25 CENTS"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "He lived for eighteen months. His town still holds a festival for him.",
+   "show": [
+    "spiral calendar",
+    "party popper"
+   ],
+   "big": "18 MONTHS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "rooster"
    ]
   }
  ]

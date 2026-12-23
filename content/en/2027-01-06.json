@@ -1,60 +1,72 @@
 {
  "date": "2027-01-06",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Does Every Snowflake Have Six Sides? ❄️ | Wonder Buddies #shorts",
- "description": "Why do snowflakes have six sides? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Lightning Hit This Man 7 Times ⚡ #shorts",
+ "description": "Roy Sullivan, park ranger, world record holder, very unlucky. Or very lucky.\n\nOne strange true story every day.\n\n#records #facts #didyouknow #shorts",
  "tags": [
-  "snowflakes for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "records",
+  "lightning",
+  "true story",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do snowflakes have six sides?",
+ "hook": "7 STRIKES",
  "scenes": [
   {
-   "say": "Hi buddies! Why do snowflakes have six sides?",
+   "say": "Most people are never hit by lightning. Roy Sullivan was hit seven times.",
    "show": [
-    "snowflake"
+    "high voltage",
+    "person"
    ]
   },
   {
-   "say": "Snowflakes are made of frozen water.",
+   "say": "He was a park ranger in Virginia, in the United States. The first strike came in nineteen forty two.",
    "show": [
-    "snowflake",
-    "droplet"
-   ]
-  },
-  {
-   "say": "Tiny bits of water always stick together in a six-sided shape when they freeze.",
-   "show": [
-    "snowflake",
-    "sparkles"
+    "evergreen tree",
+    "cloud with lightning"
    ],
-   "big": "6 SIDES"
+   "big": "1942"
   },
   {
-   "say": "As a snowflake falls, it grows new arms that are all a little different.",
+   "say": "Over the years it took his eyebrows, burned his shoulder, and once set his hair on fire.",
    "show": [
-    "snowflake",
-    "down arrow"
+    "fire",
+    "flushed face"
    ]
   },
   {
-   "say": "Every snowflake takes its own path, so they all look a bit different!",
+   "say": "After that, he kept a can of water in his truck. Just in case.",
    "show": [
-    "snowflake",
-    "sparkles"
+    "droplet",
+    "delivery truck"
+   ],
+   "big": "JUST IN CASE"
+  },
+  {
+   "say": "Friends would walk away from him when clouds appeared.",
+   "show": [
+    "cloud with rain",
+    "person running"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The seventh strike hit in nineteen seventy seven, while he was fishing. He survived them all.",
+   "show": [
+    "fishing pole",
+    "high voltage"
+   ],
+   "big": "7 TIMES"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "trophy"
    ]
   }
  ]

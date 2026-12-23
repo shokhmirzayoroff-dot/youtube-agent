@@ -15,8 +15,8 @@ ENGINE = ROOT / "engine"
 CACHE = ENGINE / "public" / "cache"
 EMOJI_INDEX = json.loads((ENGINE / "data" / "emoji-index.json").read_text())
 EMOJI_BASE = "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/"
-COMPOSITION = {"uz": "FactsUz", "en": "WonderBuddies"}
-DEFAULT_VOICE = {"uz": "uz-UZ-MadinaNeural", "en": "en-US-AnaNeural"}
+COMPOSITION = {"uz": "FactsUz", "en": "FactsEn"}  # old en scripts with madeForKids use WonderBuddies
+DEFAULT_VOICE = {"uz": "uz-UZ-MadinaNeural", "en": "en-US-AndrewNeural"}
 GAP = 0.35  # seconds of silence between scenes
 PROXY = os.environ.get("HTTPS_PROXY") or None
 
@@ -32,7 +32,19 @@ def duration(path):
     return float(out.strip())
 
 
-async def tts(text, voice, rate, out_mp3):
+async def tts(text, voice, rate, out_mp3, tries=5):
+    """Speak one line; the free voice service sometimes drops the connection, so retry."""
+    for k in range(tries):
+        try:
+            return await tts_once(text, voice, rate, out_mp3)
+        except Exception as e:
+            if k == tries - 1:
+                raise
+            print(f"voice service failed ({type(e).__name__}), retry {k + 1}", flush=True)
+            await asyncio.sleep(4 * (k + 1))
+
+
+async def tts_once(text, voice, rate, out_mp3):
     words = []
     c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary", proxy=PROXY)
     with open(out_mp3, "wb") as f:
@@ -85,7 +97,7 @@ def main(script_path, out_dir):
         out.mkdir(parents=True, exist_ok=True)
         shutil.copy(prebuilt, out / f"{name}.mp4")
         meta = {k: script[k] for k in ("title", "description", "tags") if k in script}
-        meta.update({"channel": ch, "date": script["date"], "madeForKids": script.get("madeForKids", ch == "en"),
+        meta.update({"channel": ch, "date": script["date"], "madeForKids": script.get("madeForKids", False),
                      "language": "uz" if ch == "uz" else "en", "video": f"{name}.mp4"})
         (out / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         print(f"DONE prebuilt {prebuilt.name}")
@@ -129,8 +141,9 @@ def main(script_path, out_dir):
     run([sys.executable, str(ROOT / "scripts" / "music.py"), str(total), str(seed), str(music_wav)])
 
     # 3. Render picture
+    kids = ch == "en" and script.get("madeForKids", False)
     mascot = None
-    if ch == "en":
+    if kids:
         # the channel's own character if present, otherwise a stand-in illustration
         mascot = "mascot.png" if (ENGINE / "public" / "mascot.png").exists() else "cache/emoji/" + fetch_emoji("girl")
     props = {"channel": ch, "title": script["title"], "hook": script.get("hook", ""), "scenes": scenes,
@@ -138,7 +151,7 @@ def main(script_path, out_dir):
     props_path = work / "props.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=1))
     silent = work / "picture.mp4"
-    cmd = ["npx", "remotion", "render", "src/index.ts", COMPOSITION[ch], str(silent), f"--props={props_path}",
+    cmd = ["npx", "remotion", "render", "src/index.ts", "WonderBuddies" if kids else COMPOSITION[ch], str(silent), f"--props={props_path}",
            "--codec=h264", "--crf=18", "--log=warn"]
     if os.environ.get("REMOTION_BROWSER"):
         cmd.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
@@ -154,7 +167,7 @@ def main(script_path, out_dir):
          "-movflags", "+faststart", "-shortest", str(final)])
 
     meta = {k: script[k] for k in ("title", "description", "tags") if k in script}
-    meta.update({"channel": ch, "date": script["date"], "madeForKids": script.get("madeForKids", ch == "en"),
+    meta.update({"channel": ch, "date": script["date"], "madeForKids": script.get("madeForKids", False),
                  "language": "uz" if ch == "uz" else "en", "video": final.name})
     (out / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(f"DONE {final} ({total:.1f}s)")

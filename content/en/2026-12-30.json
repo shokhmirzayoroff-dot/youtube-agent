@@ -1,60 +1,71 @@
 {
  "date": "2026-12-30",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Are Clouds Made Of? ☁️ | Wonder Buddies #shorts",
- "description": "What are clouds made of? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Country That Deleted a Day 🗓️ #shorts",
+ "description": "Samoa had no December 30, 2011. Here is why.\n\nOne strange true story every day.\n\n#geography #facts #didyouknow #shorts",
  "tags": [
-  "clouds for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "geography",
+  "samoa",
+  "time zones",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What are clouds made of?",
+ "hook": "DAY DELETED",
  "scenes": [
   {
-   "say": "Hi buddies! What are clouds made of?",
+   "say": "In twenty eleven, an entire country skipped December thirtieth. It never happened.",
    "show": [
-    "cloud"
+    "tear-off calendar",
+    "cross mark"
    ]
   },
   {
-   "say": "The sun warms water from oceans, lakes, and puddles.",
+   "say": "Samoa is an island nation in the Pacific, right next to the International Date Line.",
    "show": [
-    "sun",
-    "water wave"
-   ]
-  },
-  {
-   "say": "The water turns into invisible vapor and floats up into the sky.",
-   "show": [
-    "up arrow",
-    "wind face"
-   ]
-  },
-  {
-   "say": "High up, it's cold, so the vapor turns into tiny drops of water.",
-   "show": [
-    "droplet",
-    "snowflake"
-   ]
-  },
-  {
-   "say": "Billions of tiny drops together make a cloud!",
-   "show": [
-    "cloud",
-    "sparkles"
+    "desert island",
+    "world map"
    ],
-   "big": "TINY DROPS!"
+   "big": "SAMOA"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "It did most of its business with Australia and New Zealand, but it was almost a full day behind them.",
+   "show": [
+    "globe showing asia-australia",
+    "hourglass done"
+   ]
+  },
+  {
+   "say": "When it was Friday in Samoa, its partners were already at the beach on Saturday.",
+   "show": [
+    "beach with umbrella",
+    "smiling face with sunglasses"
+   ]
+  },
+  {
+   "say": "So Samoa jumped across the line. People went to bed on Thursday and woke up on Saturday.",
+   "show": [
+    "person in bed",
+    "sun"
+   ],
+   "big": "THU → SAT"
+  },
+  {
+   "say": "If your birthday was December thirtieth, sorry. Try again next year.",
+   "show": [
+    "birthday cake",
+    "loudly crying face"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "spiral calendar"
    ]
   }
  ]

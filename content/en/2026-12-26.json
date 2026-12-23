@@ -1,60 +1,72 @@
 {
  "date": "2026-12-26",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Fridge Keep Food Cold? 🧊 | Wonder Buddies #shorts",
- "description": "How does a fridge keep food cold? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Australia Went to War With Birds. The Birds Won. 🪶 #shorts",
+ "description": "1932: soldiers, machine guns and about twenty thousand emus. It did not go as planned.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "how does a fridge work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "emu war",
+  "australia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a fridge keep food cold?",
+ "hook": "ARMY VS BIRDS",
  "scenes": [
   {
-   "say": "Hi buddies! How does a fridge keep food cold?",
+   "say": "In nineteen thirty two, Australia sent its army to fight birds. The birds won.",
    "show": [
-    "ice"
+    "military helmet",
+    "bird"
    ]
   },
   {
-   "say": "A fridge doesn't make cold. It moves heat out!",
+   "say": "Around twenty thousand emus had marched into farmland and were eating the crops.",
    "show": [
-    "fire",
-    "dashing away"
+    "farmer",
+    "sheaf of rice"
    ],
-   "big": "HEAT OUT!"
+   "big": "20,000 EMUS"
   },
   {
-   "say": "A special liquid flows through pipes inside the fridge and soaks up the heat.",
+   "say": "So the army sent soldiers with two machine guns and ten thousand bullets.",
    "show": [
-    "droplet",
-    "gear"
+    "military helmet",
+    "bomb"
+   ],
+   "big": "2 GUNS"
+  },
+  {
+   "say": "But emus run at fifty kilometres an hour, and they scattered in every direction.",
+   "show": [
+    "dashing away",
+    "feather"
    ]
   },
   {
-   "say": "Then it carries the heat out the back of the fridge.",
+   "say": "The soldiers even put a gun on a truck. The ride was so bumpy that nobody could aim.",
    "show": [
-    "fire",
-    "left arrow"
+    "delivery truck",
+    "face with spiral eyes"
    ]
   },
   {
-   "say": "That keeps your food cool and fresh!",
+   "say": "After about a month, the army gave up and went home.",
    "show": [
-    "green apple",
-    "cheese wedge"
-   ]
+    "white flag",
+    "bird"
+   ],
+   "big": "EMUS WIN"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

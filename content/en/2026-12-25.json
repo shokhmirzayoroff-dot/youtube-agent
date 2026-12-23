@@ -1,60 +1,71 @@
 {
  "date": "2026-12-25",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Penguins Stay Warm? 🐧 | Wonder Buddies #shorts",
- "description": "How do penguins stay warm in the snow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The First Song Played in Space Was a Prank 🔔 #shorts",
+ "description": "December 1965: two astronauts report a mysterious object. Then the harmonica comes out.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "penguins for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "jingle bells",
+  "nasa",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do penguins stay warm in the snow?",
+ "hook": "SPACE PRANK",
  "scenes": [
   {
-   "say": "Hi buddies! How do penguins stay warm in the snow?",
+   "say": "The first song ever played in space was part of a prank.",
    "show": [
-    "penguin"
+    "rocket",
+    "musical notes"
    ]
   },
   {
-   "say": "Penguins have lots of tightly packed feathers, like a cozy winter coat.",
+   "say": "December nineteen sixty five. Two astronauts on Gemini six radio Earth, sounding very serious.",
    "show": [
-    "penguin",
-    "coat"
-   ]
-  },
-  {
-   "say": "Under their skin is a thick layer of fat that keeps the heat in.",
-   "show": [
-    "penguin",
-    "fire"
-   ]
-  },
-  {
-   "say": "When it's super cold, penguins huddle close together and take turns in the warm middle.",
-   "show": [
-    "penguin",
-    "people hugging"
+    "astronaut",
+    "satellite"
    ],
-   "big": "HUDDLE!"
+   "big": "1965"
   },
   {
-   "say": "Penguins can't fly, but they are amazing swimmers!",
+   "say": "They report an unknown object flying from north to south, in a very low orbit.",
    "show": [
-    "penguin",
-    "water wave"
+    "flying saucer",
+    "astonished face"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Its pilot, they add, is wearing a red suit.",
+   "show": [
+    "santa claus"
+   ],
+   "big": "RED SUIT"
+  },
+  {
+   "say": "Then they pull out a harmonica and tiny bells they had smuggled on board, and play Jingle Bells.",
+   "show": [
+    "bell",
+    "musical notes"
+   ],
+   "big": "JINGLE BELLS"
+  },
+  {
+   "say": "They are remembered as the first musical instruments played in space.",
    "show": [
     "glowing star",
-    "red heart"
+    "microphone"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "christmas tree"
    ]
   }
  ]

@@ -1,60 +1,72 @@
 {
  "date": "2027-01-04",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "The Fastest Animal on Land! 🐆 | Wonder Buddies #shorts",
- "description": "Who is the fastest runner on land? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Octopuses Punch Fish. Sometimes for No Reason. 🐙 #shorts",
+ "description": "Scientists filmed it. The fish did nothing wrong.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "cheetah for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "octopus",
+  "ocean",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Who is the fastest runner on land?",
+ "hook": "FISH PUNCH",
  "scenes": [
   {
-   "say": "Hi buddies! Who is the fastest runner on land?",
+   "say": "Octopuses punch fish. On purpose. And scientists have it on video.",
    "show": [
-    "leopard"
+    "octopus",
+    "oncoming fist"
    ]
   },
   {
-   "say": "It's the cheetah! A cheetah can run as fast as a car on the highway.",
+   "say": "In the Red Sea, octopuses and fish often hunt together as a team.",
    "show": [
-    "leopard",
-    "racing car"
+    "octopus",
+    "tropical fish"
    ],
-   "big": "SUPER FAST!"
+   "big": "TEAMWORK"
   },
   {
-   "say": "Its long tail helps it balance and turn quickly while running.",
+   "say": "The fish search, the octopus reaches into the cracks, and everyone gets a snack.",
    "show": [
-    "leopard",
-    "balance scale"
+    "fish",
+    "shrimp"
    ]
   },
   {
-   "say": "But cheetahs get tired fast. They can only sprint for a short time.",
+   "say": "But sometimes a fish gets a quick, sharp punch from one arm.",
    "show": [
-    "leopard",
-    "tired face"
+    "boxing glove",
+    "fish"
+   ],
+   "big": "PUNCH!"
+  },
+  {
+   "say": "Often it is about food. A lazy partner gets pushed out of the way.",
+   "show": [
+    "thinking face",
+    "fish"
    ]
   },
   {
-   "say": "The black lines under their eyes help block the bright sun.",
+   "say": "But in some cases the octopus gained nothing at all. The researchers suggested it might simply be spite.",
    "show": [
-    "leopard",
-    "sun"
-   ]
+    "face with raised eyebrow",
+    "octopus"
+   ],
+   "big": "SPITE?"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "rolling on the floor laughing"
    ]
   }
  ]

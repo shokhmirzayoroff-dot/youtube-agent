@@ -1,60 +1,72 @@
 {
  "date": "2026-12-27",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Big Is the Sun? ☀️ | Wonder Buddies #shorts",
- "description": "How big is the sun? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "On This Planet It May Rain Glass. Sideways. 🪐 #shorts",
+ "description": "A beautiful blue planet you should never, ever visit.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "sun for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "exoplanet",
+  "astronomy",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How big is the sun?",
+ "hook": "GLASS RAIN",
  "scenes": [
   {
-   "say": "Hi buddies! How big is the sun?",
+   "say": "This planet looks like a lovely blue ocean world. It would kill you in a second.",
    "show": [
-    "sun"
+    "ringed planet",
+    "skull"
    ]
   },
   {
-   "say": "The sun is a star, a giant ball of super hot gas.",
+   "say": "It is about sixty four light years away, and its blue colour does not come from water.",
    "show": [
-    "sun",
-    "fire"
-   ]
-  },
-  {
-   "say": "It's so big that about a million Earths could fit inside!",
-   "show": [
-    "sun",
-    "globe showing europe-africa"
+    "telescope",
+    "blue circle"
    ],
-   "big": "1 MILLION EARTHS"
+   "big": "64 LIGHT YEARS"
   },
   {
-   "say": "The sun gives us light and warmth every day.",
+   "say": "Scientists think it comes from clouds full of tiny glass particles.",
    "show": [
-    "sun",
-    "seedling"
+    "cloud",
+    "sparkles"
    ]
   },
   {
-   "say": "Never look straight at the sun. It can hurt your eyes!",
+   "say": "And the wind there blows at more than eight thousand kilometres an hour.",
    "show": [
-    "sun",
-    "eye"
+    "wind face",
+    "dashing away"
+   ],
+   "big": "8,000 KM/H"
+  },
+  {
+   "say": "So it may well be raining glass. Sideways.",
+   "show": [
+    "cloud with rain",
+    "crystal ball"
+   ],
+   "big": "SIDEWAYS"
+  },
+  {
+   "say": "Next time you complain about the weather, think of planet H D one eight nine seven three three b.",
+   "show": [
+    "umbrella with rain drops",
+    "smiling face with sunglasses"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "rocket"
    ]
   }
  ]

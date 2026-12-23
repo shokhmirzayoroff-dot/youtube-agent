@@ -12,24 +12,24 @@ One line per published video. The weekly agent reads this before choosing topics
 | 2026-12-21 | Chaqmoq Quyoshdan ham issiq! ⚡ | Why Do Elephants Have Trunks? 🐘 |
 | 2026-12-22 | Break a leg — inglizcha ibora 🍀 Ingliz tili 1 daqiqada | Why Is the Ocean Salty? 🌊 |
 | 2026-12-23 | Amir Temur haqida 4 ta qiziq fakt ⚔️ | Why Do We See Rainbows? 🌈 |
-| 2026-12-24 | Ilm olish — igna bilan quduq qazish: bu maqol nimani anglatadi? 📜 | Why Do We Sneeze? 🤧 |
-| 2026-12-25 | Tuya o'rkachida suv saqlamaydi! 🐫 | How Do Penguins Stay Warm? 🐧 |
-| 2026-12-26 | Hit the books — inglizcha ibora 📚 Ingliz tili 1 daqiqada | How Does a Fridge Keep Food Cold? 🧊 |
-| 2026-12-27 | Banan rezavor meva, qulupnay esa yo'q! 🍌 | How Big Is the Sun? ☀️ |
-| 2026-12-28 | Suv haqida 4 ta ajoyib fakt 💧 | Octopuses Have Three Hearts! 🐙 |
-| 2026-12-29 | Under the weather — inglizcha ibora 🤒 Ingliz tili 1 daqiqada | Why Do Leaves Change Color? 🍂 |
-| 2026-12-30 | Ibn Sino: 1000 yillik tibbiyot kitobi 📖 | What Are Clouds Made Of? ☁️ |
-| 2026-12-31 | Bir yigitga yetmish hunar oz: bu maqol nimani anglatadi? 📜 | Your Heart Is as Big as Your Fist! ❤️ |
-| 2027-01-01 | Fil xartumida 40 000 ta muskul bor! 🐘 | Why Do Giraffes Have Long Necks? 🦒 |
-| 2027-01-02 | Once in a blue moon — inglizcha ibora 🌕 Ingliz tili 1 daqiqada | How Do Bikes Stay Up? 🚲 |
-| 2027-01-03 | Venerada bir kun bir yildan uzun! 🪐 | Why Is Mars Red? 🔴 |
-| 2027-01-04 | Yorug'lik qanchalik tez? ☀️ 8 daqiqalik sayohat | The Fastest Animal on Land! 🐆 |
-| 2027-01-05 | Cost an arm and a leg — inglizcha ibora 💸 Ingliz tili 1 daqiqada | Why Does Ice Float? 🧊 |
-| 2027-01-06 | Algebra va algoritm so'zlari Xorazmiydan! 🧮 | Why Does Every Snowflake Have Six Sides? ❄️ |
-| 2027-01-07 | Mehnatning tagi — rohat: bu maqol nimani anglatadi? 📜 | How Many Bones Do You Have? 🦴 |
-| 2027-01-08 | Delfinlar bir ko'zini ochib uxlaydi! 🐬 | How Do Owls Turn Their Heads? 🦉 |
-| 2027-01-09 | Spill the beans — inglizcha ibora 🤫 Ingliz tili 1 daqiqada | How Does a Light Bulb Glow? 💡 |
-| 2027-01-10 | Kosmonavtlar kosmosda bo'yi o'sadi! 🚀 | Jupiter Has a Storm Bigger Than Earth! 🌀 |
+| 2026-12-24 | Ilm olish — igna bilan quduq qazish: bu maqol nimani anglatadi? 📜 | They Paused a World War for Christmas 🎄 |
+| 2026-12-25 | Tuya o'rkachida suv saqlamaydi! 🐫 | The First Song Played in Space Was a Prank 🔔 |
+| 2026-12-26 | Hit the books — inglizcha ibora 📚 Ingliz tili 1 daqiqada | Australia Went to War With Birds. The Birds Won. 🪶 |
+| 2026-12-27 | Banan rezavor meva, qulupnay esa yo'q! 🍌 | On This Planet It May Rain Glass. Sideways. 🪐 |
+| 2026-12-28 | Suv haqida 4 ta ajoyib fakt 💧 | The Only Animal That Poops Cubes 🟫 |
+| 2026-12-29 | Under the weather — inglizcha ibora 🤒 Ingliz tili 1 daqiqada | In 1518 a City Could Not Stop Dancing 💃 |
+| 2026-12-30 | Ibn Sino: 1000 yillik tibbiyot kitobi 📖 | The Country That Deleted a Day 🗓️ |
+| 2026-12-31 | Bir yigitga yetmish hunar oz: bu maqol nimani anglatadi? 📜 | The Longest Year in History Had 445 Days 📜 |
+| 2027-01-01 | Fil xartumida 40 000 ta muskul bor! 🐘 | The First New Year's Promise: Give Back the Tools 🛠️ |
+| 2027-01-02 | Once in a blue moon — inglizcha ibora 🌕 Ingliz tili 1 daqiqada | This Town Had a Cat for a Mayor for 20 Years 🐈 |
+| 2027-01-03 | Venerada bir kun bir yildan uzun! 🪐 | Astronauts Get Taller in Space 📏 |
+| 2027-01-04 | Yorug'lik qanchalik tez? ☀️ 8 daqiqalik sayohat | Octopuses Punch Fish. Sometimes for No Reason. 🐙 |
+| 2027-01-05 | Cost an arm and a leg — inglizcha ibora 💸 Ingliz tili 1 daqiqada | The Shortest War in History: 38 Minutes ⏱️ |
+| 2027-01-06 | Algebra va algoritm so'zlari Xorazmiydan! 🧮 | Lightning Hit This Man 7 Times ⚡ |
+| 2027-01-07 | Mehnatning tagi — rohat: bu maqol nimani anglatadi? 📜 | Why You Can't Tickle Yourself 🪶 |
+| 2027-01-08 | Delfinlar bir ko'zini ochib uxlaydi! 🐬 | Cows Have Best Friends 🐄 |
+| 2027-01-09 | Spill the beans — inglizcha ibora 🤫 Ingliz tili 1 daqiqada | The Eiffel Tower Was Supposed to Be Torn Down 🗼 |
+| 2027-01-10 | Kosmonavtlar kosmosda bo'yi o'sadi! 🚀 | This Chicken Lived 18 Months Without a Head 🐓 |
 | 2027-01-11 | Yer — ulkan magnit! 🧲 Kompas nega shimolni ko'rsatadi? | How Do Dolphins Sleep? 🐬 |
 | 2027-01-12 | It's raining cats and dogs — inglizcha ibora 🌧️ Ingliz tili 1 daqiqada | Why Do We See Lightning Before Thunder? ⚡ |
 | 2027-01-13 | Buyuk ipak yo'li: Samarqand dunyoning markazida 🐫 | Where Does Wind Come From? 🌬️ |

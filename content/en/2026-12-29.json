@@ -1,60 +1,72 @@
 {
  "date": "2026-12-29",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Leaves Change Color? 🍂 | Wonder Buddies #shorts",
- "description": "Why do leaves change color in fall? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "In 1518 a City Could Not Stop Dancing 💃 #shorts",
+ "description": "Strasbourg, 1518: hundreds of people danced for weeks. The official cure was more dancing.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why do leaves change color",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "dancing plague",
+  "strange history",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do leaves change color in fall?",
+ "hook": "CAN'T STOP",
  "scenes": [
   {
-   "say": "Hi buddies! Why do leaves change color in fall?",
+   "say": "In fifteen eighteen, a whole city started dancing. And could not stop.",
    "show": [
-    "fallen leaf"
+    "woman dancing",
+    "man dancing"
    ]
   },
   {
-   "say": "Leaves are green because of a green helper that makes food from sunlight.",
+   "say": "It began in Strasbourg with one woman, who stepped into the street and danced for days.",
    "show": [
-    "leaf fluttering in wind",
-    "sun"
-   ]
-  },
-  {
-   "say": "In fall, days get shorter and colder, so trees stop making that green.",
-   "show": [
-    "fallen leaf",
-    "cold face"
-   ]
-  },
-  {
-   "say": "When the green fades away, yellow and orange colors that were hiding show up!",
-   "show": [
-    "maple leaf",
-    "fallen leaf"
+    "woman dancing",
+    "calendar"
    ],
-   "big": "SURPRISE!"
+   "big": "1518"
   },
   {
-   "say": "Then the leaves fall, and the tree rests for winter.",
+   "say": "Within a month, up to four hundred people had joined her. No party. No reason.",
    "show": [
-    "deciduous tree",
-    "snowflake"
+    "man dancing",
+    "astonished face"
+   ],
+   "big": "400 PEOPLE"
+  },
+  {
+   "say": "The city asked the doctors. Their answer was that the dancers simply needed more dancing.",
+   "show": [
+    "scroll",
+    "face with raised eyebrow"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "So the city built a stage and hired musicians. It got worse.",
+   "show": [
+    "musical notes",
+    "violin"
+   ],
+   "big": "IT GOT WORSE"
+  },
+  {
+   "say": "Later that year it faded away. Historians still argue about the cause.",
+   "show": [
+    "thinking face",
+    "red question mark"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
-    "red heart"
+    "man dancing"
    ]
   }
  ]
