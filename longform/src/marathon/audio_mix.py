@@ -133,7 +133,7 @@ put(WD(8,3,'won'),ding(1568),.1); put(WD(8,3,'won')+.12,ding(2093),.1); bed(WD(8
 # 9 Hicks
 [put(T('9a')+.3+i*.9,chirp(),.05,.4) for i in range(3)]; put(WD(9,0,'comes')+.35,creak(.8),.07); bed(WD(9,0,'here',1),T('9f')-.1,crowd(T('9f')-WD(9,0,'here',1)+.1,.7),.045,1.0); runs(T('9b')+.6,T('9d')+2.4,3.0,.17,0,2); [put(T('9c')+.1+i*.115,norm(bp(noise(.05),700,2500)*np.exp(-np.arange(int(.05*SR))/SR*70)),.09,(i%2)*.5-.25) for i in range(44)]
 put(WD(9,0,'three')-.05,pop(),.3); put(WD(9,0,'it')-.1,ding(1318),.08); bed(T('9e')-.4,T('9f')-.05,clap(T('9f')-T('9e')+.5),.05,.6)
-put(T('9f')-.1,snore(),.2,-.1); put(WD(9,1,'woke')-.1,ding(1976),.13); put(WD(9,1,'woke')+.05,rustle(.35),.16); put(WD(9,1,'stretched')-.1,creak(.7),.12); put(T('9f')+.9,chirp(),.05,.4); bed(T('9g')-.1,T('Aa')+.3,crowd(T('Aa')-T('9g')+.5),.08,.4); put(WD(9,1,'fourth')-.33,pop(),.32); put(WD(9,1,'fourth')+.05,ding(2093),.12)
+put(T('9f')-.1,snore(),.2,-.1); put(WD(9,1,'woke')-.1,ding(1976),.13); put(WD(9,1,'woke')+.05,rustle(.35),.16); put(WD(9,1,'stretched')-.1,creak(.7),.12); put(T('9f')+.9,chirp(),.05,.4); bed(T('9g')-.1,T('Aa')+.3,crowd(T('Aa')-T('9g')+.5),.045,.4); put(WD(9,1,'fourth')-.33,pop(),.32); put(WD(9,1,'fourth')+.05,ding(2093),.12)
 # A
 bed(T('Aa'),T('Ab'),crickets(T('Ab')-T('Aa')+.1),.014,.8); bed(T('Ab')-.05,T('Ac'),putt(T('Ac')-T('Ab')+.1),.12,.15); put(T('Ab')+.3,honk(),.16,.2); put(WD(10,0,'poison')-.05,gulp(),.2); put(T('Ad')+.3,snore(),.16,-.1); runs(T('Ad')+2.0,T('Ae')-.2,5,.07,.3)
 bed(T('Ae'),TOT-.4,crickets(TOT-T('Ae')),.02,.8); put(337.55,snore(),.15,-.1); put(338.3,whoosh(.4),.2); put(338.62,ding(1318),.13); put(338.74,ding(1976),.12); put(340.1,moo(1.1),.12,-.4); [put(341.9+i*.3,bark(470),.1,.4) for i in range(2)]
@@ -143,7 +143,7 @@ from scipy.ndimage import maximum_filter1d,uniform_filter1d
 sr,v=wf.read('en/voice.wav'); v=v.astype(np.float64); v=v/32768 if np.abs(v).max()>4 else v; v=v[:,0] if v.ndim>1 else v; v=np.pad(v,(0,max(0,N-len(v))))[:N]
 b,a=sg.butter(2,75/(SR/2),'high'); v=sg.lfilter(b,a,v); en=np.sqrt(np.maximum(uniform_filter1d(v**2,int(0.05*SR)),0)+1e-9); th=0.13; g=np.where(en>th,(th/en)**0.45,1.0); v=v*g; v=v/np.percentile(np.abs(v),99.9)*0.62
 voc=np.stack([v,v],1); w=int(0.35*SR); act=uniform_filter1d((en>0.012).astype(float),w); act=np.clip(act*2.2,0,1)
-mus=np.load('en/mus.npy').astype(np.float64); out=voc+mus*(0.62-0.40*act)[:,None]*0.62+fx*(1.0-0.38*act)[:,None]*0.72
+mus=np.load('en/mus.npy').astype(np.float64); out=voc+mus*(0.62-0.45*act)[:,None]*0.62+fx*(1.0-0.46*act)[:,None]*0.72
 def limiter(x,c=0.89):
     p=np.abs(x).max(1); L=int(0.006*SR); from scipy.ndimage import maximum_filter1d,uniform_filter1d; p=maximum_filter1d(p,2*L+1); g=np.minimum(1,c/np.maximum(p,1e-6)); return x*uniform_filter1d(g,L)[:,None]
 out=limiter(out*1.08); f=int(0.35*SR); out[-f:]*=np.linspace(1,0,f)[:,None]; wf.write('en/mix.wav',SR,out.astype(np.float32)); wf.write('en/bg.wav',SR,((out-voc*1.08)).astype(np.float32)); print('ok',np.abs(out).max())

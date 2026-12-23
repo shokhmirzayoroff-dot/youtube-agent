@@ -36,6 +36,7 @@ def frame(f):
     else:
         r=IDX[f]; im=base(r['k']); u=min(1,max(0,(t-s['t'])/(s['e']-s['t']))); z=s['z'][0]+(s['z'][1]-s['z'][0])*u; fx,fy=s['f'][0]*W,s['f'][1]*H; A=r['a']
         im=cv2.warpAffine(im,np.float32([[z,0,fx*(1-z)],[0,z,fy*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC if z>1.002 else cv2.INTER_LINEAR) if z>1.0005 else im.copy()
+    if s['id'] in('Ip','In'): z=1+(.035 if s['id']=='Ip' else .022)*min(1,max(0,(t-s['t'])/(s['e']-s['t']))); fx,fy=.5*W,(.5 if s['id']=='Ip' else .25)*H; im=cv2.warpAffine(im,np.float32([[z,0,fx*(1-z)],[0,z,fy*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC)
     for t0,a,b in SOFT:                      # storybook dissolve: warm white
         k=1-(t0-t)/a if t0-a<=t<t0 else 1-(t-t0)/b if t0<=t<t0+b else 0
         if k>0: im=cv2.addWeighted(im,1-sm(k),np.full_like(im,(214,240,253)),sm(k),0)

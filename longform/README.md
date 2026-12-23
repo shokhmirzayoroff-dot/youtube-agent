@@ -6,7 +6,7 @@ Every finished video is shown to the user first and is uploaded only after they 
 | Video | Channel | State (2026-12-23) |
 |---|---|---|
 | `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | finished, sent to the user, waiting for approval |
-| `en-01-worst-race-ever-run` | English channel | frames rendering, sound and overlays finished |
+| `en-01-worst-race-ever-run` | English channel | finished, sent to the user, waiting for approval |
 | Uzbek 2: the small wedding that grew to 500 guests | Qiziqarli Dunyo | idea only |
 | English 2: Victor Lustig, the man who sold the Eiffel Tower | English channel | idea only, facts not checked yet |
 
