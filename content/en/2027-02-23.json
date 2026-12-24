@@ -1,59 +1,72 @@
 {
  "date": "2027-02-23",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Stars Twinkle? ✨ | Wonder Buddies #shorts",
- "description": "Why do stars twinkle? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This King Paid Men to Smell Your Coffee ☕ #shorts",
+ "description": "Prussia, 1781. Making coffee at home was a crime with a smell.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why do stars twinkle",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "coffee",
+  "prussia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do stars twinkle?",
+ "hook": "COFFEE POLICE",
  "scenes": [
   {
-   "say": "Hi buddies! Why do stars twinkle?",
+   "say": "In the seventeen eighties, if you roasted coffee at home in Prussia, a man could smell it and knock.",
    "show": [
-    "star"
+    "hot beverage",
+    "door"
    ]
   },
   {
-   "say": "Stars are very, very far away.",
+   "say": "King Frederick the Great did not like how much money went abroad for coffee beans.",
    "show": [
-    "star",
-    "telescope"
-   ]
-  },
-  {
-   "say": "Their light has to pass through our wobbly, moving air.",
-   "show": [
-    "wind face",
-    "star"
-   ]
-  },
-  {
-   "say": "The moving air bends the light a tiny bit, again and again.",
-   "show": [
-    "sparkles",
-    "wind face"
-   ]
-  },
-  {
-   "say": "That makes stars look like they twinkle!",
-   "show": [
-    "glowing star"
+    "crown",
+    "money with wings"
    ],
-   "big": "TWINKLE!"
+   "big": "TOO EXPENSIVE"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "He told his people to drink beer instead. That was healthy, he said.",
    "show": [
-    "glowing star",
-    "red heart"
+    "beer mug",
+    "crown"
+   ],
+   "big": "DRINK BEER"
+  },
+  {
+   "say": "Then only the state was allowed to roast coffee. So people did it in secret.",
+   "show": [
+    "shushing face",
+    "hot beverage"
+   ]
+  },
+  {
+   "say": "The king hired about four hundred old soldiers to walk through the streets and sniff.",
+   "show": [
+    "nose",
+    "man walking"
+   ],
+   "big": "400 NOSES"
+  },
+  {
+   "say": "A few years later the job was gone. The coffee was not.",
+   "show": [
+    "hot beverage",
+    "trophy"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

@@ -1,60 +1,73 @@
 {
  "date": "2027-03-17",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Are Fossils? 🦕 | Wonder Buddies #shorts",
- "description": "What are fossils? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Saint Patrick Was Not Irish ☘️ #shorts",
+ "description": "Also: no snakes, and the wrong colour. Happy Saint Patrick's Day.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "fossils for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "st patricks day",
+  "ireland",
+  "holidays",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What are fossils?",
+ "hook": "NOT IRISH",
  "scenes": [
   {
-   "say": "Hi buddies! What are fossils?",
+   "say": "Happy Saint Patrick's Day. Saint Patrick was not Irish.",
    "show": [
-    "sauropod"
+    "shamrock",
+    "face with raised eyebrow"
    ]
   },
   {
-   "say": "Fossils are the remains of plants and animals from long, long ago.",
+   "say": "He came from Roman Britain. Pirates took him to Ireland when he was about sixteen.",
    "show": [
-    "bone",
-    "hourglass done"
-   ]
-  },
-  {
-   "say": "They got buried under mud and sand.",
-   "show": [
-    "rock",
-    "down arrow"
-   ]
-  },
-  {
-   "say": "Over millions of years, the mud turned into rock, keeping their shape.",
-   "show": [
-    "rock",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "That's how we know dinosaurs lived on Earth!",
-   "show": [
-    "t-rex",
-    "sauropod"
+    "sailboat",
+    "pirate flag"
    ],
-   "big": "DINOSAURS!"
+   "big": "FROM BRITAIN"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "They say he chased all the snakes out of Ireland. There were no snakes. The Ice Age did that.",
    "show": [
-    "glowing star",
-    "red heart"
+    "snake",
+    "ice"
+   ],
+   "big": "NO SNAKES"
+  },
+  {
+   "say": "His colour was not green, either. For a long time it was blue.",
+   "show": [
+    "blue circle",
+    "green circle"
+   ],
+   "big": "IT WAS BLUE"
+  },
+  {
+   "say": "And some of the first big parades were in America, not in Ireland.",
+   "show": [
+    "party popper",
+    "statue of liberty"
+   ]
+  },
+  {
+   "say": "So today, millions wear the wrong colour for a man from the wrong country. Have a great day.",
+   "show": [
+    "top hat",
+    "shamrock"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

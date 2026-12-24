@@ -1,60 +1,74 @@
 {
  "date": "2027-02-03",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Have Seasons? 🌸☀️🍂❄️ | Wonder Buddies #shorts",
- "description": "Why do we have seasons? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Spy Who Invented 27 Friends 🕵️ #shorts",
+ "description": "Germany paid for a whole network of spies. None of them existed.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "seasons for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "garbo",
+  "ww2",
+  "spy",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we have seasons?",
+ "hook": "27 FAKE SPIES",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we have seasons?",
+   "say": "Germany paid this man to spy on Britain. He was not even in Britain.",
    "show": [
-    "globe showing europe-africa"
+    "detective",
+    "money bag"
    ]
   },
   {
-   "say": "Our Earth is a little tilted, like it's leaning to one side.",
+   "say": "Juan Pujol was a Spaniard who hated the Nazis. He told them he was in London. He was sitting in Portugal.",
    "show": [
-    "globe showing europe-africa",
-    "upside-down face"
-   ]
-  },
-  {
-   "say": "As Earth travels around the sun, different parts lean closer to the sun.",
-   "show": [
-    "sun",
-    "globe showing americas"
-   ]
-  },
-  {
-   "say": "When your part leans toward the sun, it's summer!",
-   "show": [
-    "sun",
-    "beach with umbrella"
+    "world map",
+    "hotel"
    ],
-   "big": "SUMMER!"
+   "big": "NOT LONDON"
   },
   {
-   "say": "When it leans away, it's winter. Spring and fall are in between.",
+   "say": "He wrote his secret reports with the help of a library, magazines and tourist guides.",
    "show": [
-    "snowflake",
-    "fallen leaf"
+    "books",
+    "newspaper"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Then Britain hired him for real. Together they invented twenty seven spies who did not exist.",
    "show": [
-    "glowing star",
-    "red heart"
+    "busts in silhouette",
+    "ghost"
+   ],
+   "big": "27 FAKE SPIES"
+  },
+  {
+   "say": "In nineteen forty four, he helped to convince Germany that D Day was only a trick.",
+   "show": [
+    "ship",
+    "thinking face"
+   ],
+   "big": "D-DAY"
+  },
+  {
+   "say": "Germany awarded him a medal. So did Britain.",
+   "show": [
+    "military medal",
+    "sports medal"
+   ],
+   "big": "2 MEDALS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

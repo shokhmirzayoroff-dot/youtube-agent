@@ -1,60 +1,73 @@
 {
  "date": "2027-03-08",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Chameleons Catch Bugs? 🦎 | Wonder Buddies #shorts",
- "description": "How do chameleons catch bugs? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Fish Can Learn Your Face. Then It Spits. 🐟 #shorts",
+ "description": "Scientists showed a fish 44 human faces. It answered by spitting.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "chameleons for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "archerfish",
+  "fish",
+  "science",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do chameleons catch bugs?",
+ "hook": "SPITTING FISH",
  "scenes": [
   {
-   "say": "Hi buddies! How do chameleons catch bugs?",
+   "say": "This fish can learn your face. And it answers by spitting.",
    "show": [
-    "lizard"
+    "fish",
+    "sweat droplets"
    ]
   },
   {
-   "say": "A chameleon shoots out its long, sticky tongue super fast!",
+   "say": "The archerfish hunts insects above the water. It shoots them down with a jet of water.",
    "show": [
-    "lizard",
-    "tongue"
+    "fish",
+    "fly"
    ],
-   "big": "ZAP!"
+   "big": "DIRECT HIT"
   },
   {
-   "say": "Each of its eyes can look in a different direction at the same time.",
+   "say": "It can hit a bug more than a metre away.",
    "show": [
-    "lizard",
-    "eye"
+    "bullseye",
+    "fly"
+   ],
+   "big": "SNIPER"
+  },
+  {
+   "say": "So scientists showed it human faces on a screen, and gave it food for spitting at the right one.",
+   "show": [
+    "television",
+    "scientist"
    ]
   },
   {
-   "say": "Chameleons change color to show how they feel or when it's hot or cold.",
+   "say": "It learned one face, and then picked it out from forty four others. Most of the time it was right.",
    "show": [
-    "lizard",
-    "artist palette"
+    "bullseye",
+    "fish"
+   ],
+   "big": "44 FACES"
+  },
+  {
+   "say": "A fish does not have the part of the brain that we use for faces. It just knows you. And it aims.",
+   "show": [
+    "brain",
+    "eyes"
    ]
   },
   {
-   "say": "Their feet grip branches like little hands.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "lizard",
-    "deciduous tree"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

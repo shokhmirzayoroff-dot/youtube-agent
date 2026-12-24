@@ -1,60 +1,72 @@
 {
  "date": "2027-02-16",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Does Popcorn Pop? 🍿 | Wonder Buddies #shorts",
- "description": "Why does popcorn pop? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "One Morning, a Whole Country Changed Sides 🚗 #shorts",
+ "description": "Sweden, 1967. Everybody moved over at five in the morning.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why does popcorn pop",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "sweden",
+  "dagen h",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why does popcorn pop?",
+ "hook": "WRONG SIDE",
  "scenes": [
   {
-   "say": "Hi buddies! Why does popcorn pop?",
+   "say": "One morning in nineteen sixty seven, all of Sweden began to drive on the other side of the road.",
    "show": [
-    "popcorn"
+    "automobile",
+    "left-right arrow"
    ]
   },
   {
-   "say": "Each popcorn kernel has a tiny drop of water inside.",
+   "say": "Years before, there had been a vote. Eighty three percent said no. It happened anyway.",
    "show": [
-    "popcorn",
-    "droplet"
-   ]
-  },
-  {
-   "say": "When it gets hot, the water turns into steam.",
-   "show": [
-    "fire",
-    "dashing away"
-   ]
-  },
-  {
-   "say": "The steam pushes and pushes until the shell bursts open. Pop!",
-   "show": [
-    "popcorn",
-    "collision"
+    "ballot box with ballot",
+    "thumbs down"
    ],
-   "big": "POP!"
+   "big": "83% SAID NO"
   },
   {
-   "say": "The soft inside puffs out into fluffy popcorn!",
+   "say": "To help people remember, the logo was printed on milk cartons, and even on underwear.",
    "show": [
-    "popcorn",
-    "sparkles"
+    "glass of milk",
+    "briefs"
+   ],
+   "big": "ON UNDERWEAR"
+  },
+  {
+   "say": "There was also a song contest about driving on the right.",
+   "show": [
+    "microphone",
+    "musical note"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "At five in the morning, the cars stopped, moved carefully to the other side, and waited.",
    "show": [
-    "glowing star",
-    "red heart"
+    "alarm clock",
+    "stop sign"
+   ],
+   "big": "5:00 AM"
+  },
+  {
+   "say": "Everyone was so afraid of crashing that accidents went down. For a while.",
+   "show": [
+    "chart decreasing",
+    "person shrugging"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

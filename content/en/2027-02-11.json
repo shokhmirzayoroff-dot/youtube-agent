@@ -1,60 +1,74 @@
 {
  "date": "2027-02-11",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Blink? 👀 | Wonder Buddies #shorts",
- "description": "Why do we blink? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Your Brain Will Adopt a Rubber Hand 🖐️ #shorts",
+ "description": "Two brushes, one fake hand, and a hammer.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "why do we blink",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "brain",
+  "illusion",
+  "psychology",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we blink?",
+ "hook": "RUBBER HAND",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we blink?",
+   "say": "Give a scientist two minutes, and your brain will believe that a rubber hand is yours.",
    "show": [
-    "eye"
+    "gloves",
+    "brain"
    ]
   },
   {
-   "say": "Blinking spreads tears over your eyes to keep them wet and clean.",
+   "say": "Your real hand is hidden behind a screen. A fake hand lies on the table in front of you.",
    "show": [
-    "eye",
-    "droplet"
-   ]
-  },
-  {
-   "say": "It also helps keep dust out.",
-   "show": [
-    "eye",
-    "shield"
-   ]
-  },
-  {
-   "say": "You blink many times every minute without even noticing!",
-   "show": [
-    "eye",
-    "stopwatch"
+    "raised hand",
+    "gloves"
    ],
-   "big": "BLINK BLINK!"
+   "big": "FAKE HAND"
   },
   {
-   "say": "Your eyes are amazing cameras that help you see the world.",
+   "say": "Someone strokes both hands with a brush, at exactly the same time.",
    "show": [
-    "eye",
-    "camera"
+    "paintbrush",
+    "raised hand"
+   ],
+   "big": "SAME TIME"
+  },
+  {
+   "say": "After a while, many people feel the touch in the rubber hand.",
+   "show": [
+    "gloves",
+    "exploding head"
+   ],
+   "big": "WAIT, WHAT?"
+  },
+  {
+   "say": "Then somebody swings a hammer at it. People jump, although their own hand is safe.",
+   "show": [
+    "hammer",
+    "face screaming in fear"
+   ],
+   "big": "OUCH?"
+  },
+  {
+   "say": "Your brain trusts your eyes so much that it will swap your own arm for a toy.",
+   "show": [
+    "eyes",
+    "teddy bear"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

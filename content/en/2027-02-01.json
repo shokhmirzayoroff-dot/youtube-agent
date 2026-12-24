@@ -1,60 +1,73 @@
 {
  "date": "2027-02-01",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Frogs Drink Water? 🐸 | Wonder Buddies #shorts",
- "description": "How do frogs drink water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Shrimp Has a Gun 🦐 #shorts",
+ "description": "One claw, one bubble, and a moment almost as hot as the Sun.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "frogs for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "shrimp",
+  "ocean",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do frogs drink water?",
+ "hook": "SHRIMP GUN",
  "scenes": [
   {
-   "say": "Hi buddies! How do frogs drink water?",
+   "say": "There is a shrimp that hunts with a gun. The gun is its own hand.",
    "show": [
-    "frog"
+    "shrimp",
+    "water pistol"
    ]
   },
   {
-   "say": "Frogs don't drink with their mouths. They soak up water through their skin!",
+   "say": "The pistol shrimp is about as long as your finger, and one claw is far too big for it.",
    "show": [
-    "frog",
-    "droplet"
-   ]
-  },
-  {
-   "say": "Baby frogs are called tadpoles, and they live in water with a tail.",
-   "show": [
-    "frog",
-    "water wave"
-   ]
-  },
-  {
-   "say": "As they grow, they get legs, and their tail disappears.",
-   "show": [
-    "frog",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Some frogs can jump more than twenty times their own body length!",
-   "show": [
-    "frog",
-    "up arrow"
+    "shrimp",
+    "index pointing up"
    ],
-   "big": "BIG JUMP!"
+   "big": "ONE BIG CLAW"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "It snaps that claw so fast that a bubble shoots out.",
    "show": [
-    "glowing star",
-    "red heart"
+    "bubbles",
+    "dashing away"
+   ],
+   "big": "SNAP!"
+  },
+  {
+   "say": "When the bubble collapses, for a tiny moment it is nearly as hot as the surface of the Sun.",
+   "show": [
+    "sun",
+    "bubbles"
+   ],
+   "big": "SUN HOT"
+  },
+  {
+   "say": "In World War Two, crowds of these shrimp were so loud that submarines could hide in the noise.",
+   "show": [
+    "speaker high volume",
+    "ship"
+   ]
+  },
+  {
+   "say": "The fish it was aiming at usually has no comment.",
+   "show": [
+    "fish",
+    "zipper-mouth face"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

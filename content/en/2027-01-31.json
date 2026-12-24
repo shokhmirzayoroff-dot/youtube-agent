@@ -1,60 +1,75 @@
 {
  "date": "2027-01-31",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Astronauts Float? 👩‍🚀 | Wonder Buddies #shorts",
- "description": "Why do astronauts float in space? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Australia Fined NASA for Littering 🛰️ #shorts",
+ "description": "Skylab fell from the sky. The ticket was 400 dollars.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "astronauts for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "skylab",
+  "nasa",
+  "australia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do astronauts float in space?",
+ "hook": "SPACE LITTER",
  "scenes": [
   {
-   "say": "Hi buddies! Why do astronauts float in space?",
+   "say": "In nineteen seventy nine, a town in Australia gave NASA a fine. For littering.",
    "show": [
-    "astronaut"
+    "no littering",
+    "satellite"
    ]
   },
   {
-   "say": "The space station is zooming around Earth super fast.",
+   "say": "An old American space station called Skylab was falling back to Earth.",
    "show": [
-    "rocket",
-    "globe showing europe-africa"
-   ]
-  },
-  {
-   "say": "It's falling around Earth all the time, and the astronauts fall with it!",
-   "show": [
-    "astronaut",
-    "repeat button"
-   ]
-  },
-  {
-   "say": "Because everything falls together, they float!",
-   "show": [
-    "astronaut",
-    "sparkles"
+    "satellite",
+    "fire"
    ],
-   "big": "FLOAT!"
+   "big": "77 TONNES"
   },
   {
-   "say": "Astronauts even sleep in sleeping bags tied to the wall!",
+   "say": "It was supposed to land in the ocean. Some of it did. The rest landed in Western Australia.",
    "show": [
-    "sleeping face",
-    "astronaut"
-   ]
+    "water wave",
+    "kangaroo"
+   ],
+   "big": "MISSED"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Nobody was hurt. So the town of Esperance wrote a ticket for four hundred dollars.",
    "show": [
-    "glowing star",
-    "red heart"
+    "receipt",
+    "police officer"
+   ],
+   "big": "$400"
+  },
+  {
+   "say": "NASA never paid it.",
+   "show": [
+    "money bag",
+    "zipper-mouth face"
+   ],
+   "big": "NO REPLY"
+  },
+  {
+   "say": "Thirty years later, an American radio host collected the money from his listeners, and paid it for them.",
+   "show": [
+    "radio",
+    "handshake"
+   ],
+   "big": "PAID!"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

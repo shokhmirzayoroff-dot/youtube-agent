@@ -1,60 +1,74 @@
 {
  "date": "2027-01-28",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Sweat? 💦 | Wonder Buddies #shorts",
- "description": "Why do we sweat? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Half of People Missed the Gorilla 🦍 #shorts",
+ "description": "One of the most famous experiments about attention, explained.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "why do we sweat",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "psychology",
+  "attention",
+  "brain",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we sweat?",
+ "hook": "WHAT GORILLA?",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we sweat?",
+   "say": "Scientists put a gorilla in a basketball video. Half of the viewers did not notice.",
    "show": [
-    "sweat droplets"
+    "gorilla",
+    "basketball"
    ]
   },
   {
-   "say": "When you run and play, your body gets hot.",
+   "say": "The task was simple. Count how often the white team passes the ball.",
    "show": [
-    "person running",
-    "fire"
-   ]
-  },
-  {
-   "say": "Your skin makes tiny drops of water called sweat.",
-   "show": [
-    "sweat droplets",
-    "droplet"
-   ]
-  },
-  {
-   "say": "When the sweat dries, it takes heat away and cools you down!",
-   "show": [
-    "wind face",
-    "snowflake"
+    "television",
+    "input numbers"
    ],
-   "big": "COOL DOWN!"
+   "big": "COUNT PASSES"
   },
   {
-   "say": "So drink water after playing to fill back up.",
+   "say": "In the middle of the video, a person in a gorilla suit walks in.",
    "show": [
-    "droplet",
-    "cup with straw"
+    "gorilla",
+    "footprints"
+   ],
+   "big": "HELLO"
+  },
+  {
+   "say": "It stops, looks at you, beats its chest, and walks out. That takes nine seconds.",
+   "show": [
+    "gorilla",
+    "stopwatch"
+   ],
+   "big": "9 SECONDS"
+  },
+  {
+   "say": "About half of the people saw nothing. Some did not believe it, and asked to see the video again.",
+   "show": [
+    "see-no-evil monkey",
+    "videocassette"
+   ],
+   "big": "HALF MISSED IT"
+  },
+  {
+   "say": "Your eyes see almost everything. Your brain only shows you what you asked for.",
+   "show": [
+    "eyes",
+    "brain"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

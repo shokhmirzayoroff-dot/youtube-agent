@@ -1,61 +1,74 @@
 {
  "date": "2027-01-21",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Baby Teeth Fall Out? 🦷 | Wonder Buddies #shorts",
- "description": "Why do baby teeth fall out? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Why Your Stomach Does Not Eat Itself 🧪 #shorts",
+ "description": "Strong acid, a wall of slime, and constant repairs.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "teeth for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "stomach",
+  "human body",
+  "biology",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do baby teeth fall out?",
+ "hook": "SELF EATING?",
  "scenes": [
   {
-   "say": "Hi buddies! Why do baby teeth fall out?",
+   "say": "Your stomach is full of strong acid. Your stomach is also basically meat. You see the problem.",
    "show": [
-    "tooth"
+    "test tube",
+    "cut of meat"
    ]
   },
   {
-   "say": "Kids have twenty baby teeth.",
+   "say": "That acid breaks down steak without any trouble.",
    "show": [
-    "tooth",
-    "child"
+    "fork and knife",
+    "cut of meat"
    ],
-   "big": "20 TEETH"
+   "big": "NO MERCY"
   },
   {
-   "say": "As you grow, your mouth gets bigger, and bigger grown-up teeth get ready underneath.",
+   "say": "So why does it not break down you? Slime.",
    "show": [
-    "tooth",
-    "up arrow"
-   ]
-  },
-  {
-   "say": "They push the baby teeth out, wiggle, wiggle!",
-   "show": [
-    "tooth",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Grown-ups have thirty-two teeth. Brush them twice a day!",
-   "show": [
-    "toothbrush",
-    "tooth"
+    "red question mark",
+    "droplet"
    ],
-   "big": "32 TEETH"
+   "big": "SLIME!"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "A thick layer of mucus covers the walls and keeps the acid away.",
    "show": [
-    "glowing star",
-    "red heart"
+    "shield",
+    "droplet"
+   ],
+   "big": "THE SHIELD"
+  },
+  {
+   "say": "Some acid still gets through. So your body builds a new lining every few days.",
+   "show": [
+    "recycling symbol",
+    "calendar"
+   ],
+   "big": "NEW LINING"
+  },
+  {
+   "say": "That means you rebuilt your stomach this week. And you say you got nothing done.",
+   "show": [
+    "flexed biceps",
+    "trophy"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

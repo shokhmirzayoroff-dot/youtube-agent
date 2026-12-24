@@ -1,60 +1,74 @@
 {
  "date": "2027-03-14",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Is Pluto a Dwarf Planet? 🪐 | Wonder Buddies #shorts",
- "description": "Why is Pluto called a dwarf planet? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Indiana Almost Changed Pi by Law 🥧 #shorts",
+ "description": "1897: the vote was 67 to 0. Then a professor walked in.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "pluto for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "pi day",
+  "maths",
+  "indiana",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why is Pluto called a dwarf planet?",
+ "hook": "PI = 3.2?",
  "scenes": [
   {
-   "say": "Hi buddies! Why is Pluto called a dwarf planet?",
+   "say": "Happy Pi Day. In eighteen ninety seven, the state of Indiana almost changed pi by law.",
    "show": [
-    "ringed planet"
+    "pie",
+    "classical building"
    ]
   },
   {
-   "say": "Pluto is very small, even smaller than our moon!",
+   "say": "A doctor thought he had solved an ancient maths problem. He offered his discovery to the state for free.",
    "show": [
-    "full moon",
-    "magnifying glass tilted left"
+    "scroll",
+    "health worker"
    ],
-   "big": "TINY!"
+   "big": "GREAT OFFER"
   },
   {
-   "say": "It lives far away, with many other icy objects around it.",
+   "say": "There was one detail. In his version, pi came out as three point two.",
    "show": [
-    "ice",
-    "rock"
+    "input numbers",
+    "cross mark"
+   ],
+   "big": "PI = 3.2"
+  },
+  {
+   "say": "The politicians did not understand it, so they voted yes. Sixty seven to zero.",
+   "show": [
+    "raised hand",
+    "ballot box with ballot"
+   ],
+   "big": "67 TO 0"
+  },
+  {
+   "say": "By pure luck, a maths professor was in the building that day, for something else.",
+   "show": [
+    "teacher",
+    "door"
+   ],
+   "big": "WAIT, WHAT?"
+  },
+  {
+   "say": "He explained the problem to the senators, and they put the bill away. Officially, it was only postponed.",
+   "show": [
+    "judge",
+    "hourglass not done"
    ]
   },
   {
-   "say": "In two thousand and six, scientists decided to call it a dwarf planet.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "scientist",
-    "calendar"
-   ]
-  },
-  {
-   "say": "Pluto is still super cool, and it even has a heart shape on it!",
-   "show": [
-    "red heart",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

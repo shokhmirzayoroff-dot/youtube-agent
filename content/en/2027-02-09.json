@@ -1,60 +1,73 @@
 {
  "date": "2027-02-09",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Have Shadows? 👤 | Wonder Buddies #shorts",
- "description": "Why do we have shadows? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "America Sent an Army of Balloons to War 🎈 #shorts",
+ "description": "The Ghost Army: inflatable tanks, fake noise and very strong soldiers.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "shadows for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "ghost army",
+  "ww2",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we have shadows?",
+ "hook": "BALLOON ARMY",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we have shadows?",
+   "say": "In World War Two, America sent an army of balloons to Europe. It worked.",
    "show": [
-    "sun"
+    "balloon",
+    "military helmet"
    ]
   },
   {
-   "say": "Light travels in straight lines.",
+   "say": "It was called the Ghost Army. About eleven hundred men, and many of them were artists.",
    "show": [
-    "sun",
-    "straight ruler"
-   ]
-  },
-  {
-   "say": "When your body blocks the light, a dark shape appears behind you. That's your shadow!",
-   "show": [
-    "person standing",
-    "black circle"
+    "ghost",
+    "artist"
    ],
-   "big": "SHADOW!"
+   "big": "GHOST ARMY"
   },
   {
-   "say": "In the morning and evening, when the sun is low, shadows get really long.",
+   "say": "They had inflatable tanks, inflatable trucks and inflatable planes.",
    "show": [
-    "sunrise",
-    "straight ruler"
+    "balloon",
+    "airplane"
+   ],
+   "big": "ALL FAKE"
+  },
+  {
+   "say": "Giant speakers played the sound of a huge army. You could hear it from kilometres away.",
+   "show": [
+    "loudspeaker",
+    "speaker high volume"
    ]
   },
   {
-   "say": "At noon, when the sun is high, shadows are short.",
+   "say": "They also sat in cafes and talked too loudly about plans that did not exist.",
    "show": [
-    "sun",
-    "down arrow"
-   ]
+    "hot beverage",
+    "speech balloon"
+   ],
+   "big": "OOPS, SECRET"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "One day two Frenchmen saw four soldiers pick up a tank. The answer: Americans are very strong.",
    "show": [
-    "glowing star",
-    "red heart"
+    "flexed biceps",
+    "astonished face"
+   ],
+   "big": "VERY STRONG"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

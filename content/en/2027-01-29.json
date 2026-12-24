@@ -1,60 +1,74 @@
 {
  "date": "2027-01-29",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Strong Are Ants? 🐜 | Wonder Buddies #shorts",
- "description": "How strong is a tiny ant? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Bird Can Do a Camera, an Alarm and a Chainsaw 🎤 #shorts",
+ "description": "The lyrebird copies everything it hears. Including babies.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "ants for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "lyrebird",
+  "birds",
+  "australia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How strong is a tiny ant?",
+ "hook": "COPY BIRD",
  "scenes": [
   {
-   "say": "Hi buddies! How strong is a tiny ant?",
+   "say": "This bird can sound like a camera, an alarm and a chainsaw.",
    "show": [
-    "ant"
+    "bird",
+    "camera"
    ]
   },
   {
-   "say": "An ant can carry things many times heavier than its own body!",
+   "say": "It is the lyrebird, and it lives in the forests of Australia.",
    "show": [
-    "ant",
-    "flexed biceps"
+    "evergreen tree",
+    "bird"
    ],
-   "big": "SUPER STRONG"
+   "big": "LYREBIRD"
   },
   {
-   "say": "Ants talk to each other using smells.",
+   "say": "The male sings to impress females, and he adds whatever he has heard.",
    "show": [
-    "ant",
-    "nose"
-   ]
-  },
-  {
-   "say": "They work as a team. Some find food, some build, and some look after the babies.",
-   "show": [
-    "ant",
-    "house"
-   ]
-  },
-  {
-   "say": "Together, ants can build huge homes under the ground!",
-   "show": [
-    "ant",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
+    "microphone",
     "red heart"
+   ],
+   "big": "HIS PLAYLIST"
+  },
+  {
+   "say": "Mostly he copies other birds. He is so good that sometimes even those birds are fooled.",
+   "show": [
+    "blackbird",
+    "confused face"
+   ],
+   "big": "PERFECT COPY"
+  },
+  {
+   "say": "But some lyrebirds near people picked up new material. Drills. Hammers. Camera clicks.",
+   "show": [
+    "hammer",
+    "camera"
+   ]
+  },
+  {
+   "say": "In a zoo in Sydney, one learned to cry like a human baby. It was very convincing.",
+   "show": [
+    "baby",
+    "loudly crying face"
+   ],
+   "big": "WAAAH!"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

@@ -1,60 +1,74 @@
 {
  "date": "2027-03-11",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "No Two Fingerprints Are the Same! 🖐️ | Wonder Buddies #shorts",
- "description": "Did you know your fingerprints are one of a kind? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "How to Delete a Song From Your Head 🎵 #shorts",
+ "description": "Scientists found a cure for earworms. It costs almost nothing.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "fingerprints for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "music",
+  "earworm",
+  "brain",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Did you know your fingerprints are one of a kind?",
+ "hook": "STUCK SONG",
  "scenes": [
   {
-   "say": "Hi buddies! Did you know your fingerprints are one of a kind?",
+   "say": "There is a song stuck in your head. Science has a cure, and it is very cheap.",
    "show": [
-    "hand with fingers splayed"
+    "musical notes",
+    "brain"
    ]
   },
   {
-   "say": "Look at your fingertips. Those little swirly lines are your fingerprints!",
+   "say": "It is called an earworm, and most people get one every week.",
    "show": [
-    "hand with fingers splayed",
-    "magnifying glass tilted left"
-   ]
-  },
-  {
-   "say": "Nobody else in the whole world has the same ones.",
-   "show": [
-    "globe showing europe-africa",
-    "sparkles"
+    "worm",
+    "ear"
    ],
-   "big": "ONLY YOU!"
+   "big": "EARWORM"
   },
   {
-   "say": "Not even twins!",
+   "say": "Researchers in England played people a very catchy song, and told them not to think about it.",
    "show": [
-    "people hugging",
-    "cross mark"
+    "headphone",
+    "musical note"
+   ],
+   "big": "DON'T THINK"
+  },
+  {
+   "say": "Some of them got chewing gum. The song came back less often.",
+   "show": [
+    "candy",
+    "mouth"
+   ],
+   "big": "CHEW GUM"
+  },
+  {
+   "say": "The idea is that your brain uses the same system to chew and to imagine a voice.",
+   "show": [
+    "brain",
+    "gear"
+   ],
+   "big": "BUSY BRAIN"
+  },
+  {
+   "say": "Some people also listen to the whole song once, to the end. Or you wait until you get a worse one.",
+   "show": [
+    "radio",
+    "person shrugging"
    ]
   },
   {
-   "say": "Fingerprints help your fingers grip things.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "hand with fingers splayed",
-    "green apple"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

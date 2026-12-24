@@ -1,60 +1,73 @@
 {
  "date": "2027-03-15",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "A Dog's Nose Is Like a Fingerprint! 🐶 | Wonder Buddies #shorts",
- "description": "Did you know every dog's nose is different? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Ants Were Farming Long Before Humans Existed 🐜 #shorts",
+ "description": "Gardens, weeding, pest control. All underground, for tens of millions of years.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "dogs for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "ants",
+  "farming",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Did you know every dog's nose is different?",
+ "hook": "ANT FARMERS",
  "scenes": [
   {
-   "say": "Hi buddies! Did you know every dog's nose is different?",
+   "say": "Humans did not invent farming. Ants did it tens of millions of years earlier.",
    "show": [
-    "dog face"
+    "ant",
+    "farmer"
    ]
   },
   {
-   "say": "Every dog has its own nose pattern, just like your fingerprint!",
+   "say": "Leafcutter ants cut leaves and carry them home, like a parade of little green umbrellas.",
    "show": [
-    "dog face",
-    "magnifying glass tilted left"
-   ]
-  },
-  {
-   "say": "Dogs can smell much, much better than people.",
-   "show": [
-    "dog face",
-    "nose"
+    "leafy green",
+    "ant"
    ],
-   "big": "SUPER SNIFFER"
+   "big": "LEAF PARADE"
   },
   {
-   "say": "That's why dogs help find lost people and things.",
+   "say": "But they do not eat the leaves. They use them to feed a garden of fungus underground.",
    "show": [
-    "dog face",
-    "magnifying glass tilted left"
+    "mushroom",
+    "seedling"
+   ],
+   "big": "SECRET GARDEN"
+  },
+  {
+   "say": "They weed it, clean it and fight off pests, every single day.",
+   "show": [
+    "broom",
+    "ant"
    ]
   },
   {
-   "say": "Dogs cool down by panting with their tongues out!",
+   "say": "That garden feeds the whole city, and a city can have millions of ants.",
    "show": [
-    "dog face",
-    "tongue"
+    "cityscape",
+    "ant"
+   ],
+   "big": "MILLIONS"
+  },
+  {
+   "say": "Meanwhile, most of us cannot keep one houseplant alive.",
+   "show": [
+    "potted plant",
+    "wilted flower"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

@@ -1,60 +1,74 @@
 {
  "date": "2027-03-04",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Need Water? 💧 | Wonder Buddies #shorts",
- "description": "Why do we need to drink water? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Try Not to Yawn Before This Ends 🥱 #shorts",
+ "description": "Yawning is contagious. Even dogs can catch it from you.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "water for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "yawning",
+  "brain",
+  "challenge",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we need to drink water?",
+ "hook": "DON'T YAWN",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we need to drink water?",
+   "say": "I can make you yawn without touching you. Let us see how long you last.",
    "show": [
-    "droplet"
+    "yawning face",
+    "stopwatch"
    ]
   },
   {
-   "say": "More than half of your body is water!",
+   "say": "Yawning is contagious. Seeing it, hearing it, or just thinking about it can be enough.",
    "show": [
-    "droplet",
-    "person standing"
+    "yawning face",
+    "ear"
    ],
-   "big": "MORE THAN HALF"
+   "big": "CONTAGIOUS"
   },
   {
-   "say": "Water helps your body stay cool and carry food to every part.",
+   "say": "In experiments, about half of the people who watch a yawn will yawn too.",
    "show": [
-    "droplet",
-    "anatomical heart"
+    "busts in silhouette",
+    "yawning face"
+   ],
+   "big": "1 IN 2"
+  },
+  {
+   "say": "It even works on other species. Dogs can catch a yawn from humans.",
+   "show": [
+    "dog",
+    "yawning face"
+   ],
+   "big": "DOGS TOO"
+  },
+  {
+   "say": "Very small children usually do not catch it. That starts at around four or five.",
+   "show": [
+    "baby",
+    "calendar"
    ]
   },
   {
-   "say": "You lose water when you sweat and breathe.",
+   "say": "Nobody knows for certain why we yawn at all. Did you do it yet? I saw that.",
    "show": [
-    "sweat droplets",
-    "wind face"
-   ]
+    "person shrugging",
+    "eyes"
+   ],
+   "big": "I SAW THAT"
   },
   {
-   "say": "So drink water every day to stay healthy!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "cup with straw",
-    "thumbs up"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

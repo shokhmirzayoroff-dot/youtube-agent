@@ -1,60 +1,74 @@
 {
  "date": "2027-02-04",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Your Amazing Brain! 🧠 | Wonder Buddies #shorts",
- "description": "What does your brain do? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "You Can Always See Your Nose 👃 #shorts",
+ "description": "Your brain hides it from you. Sorry in advance.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "brain for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "brain",
+  "vision",
+  "eyes",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What does your brain do?",
+ "hook": "LOOK DOWN",
  "scenes": [
   {
-   "say": "Hi buddies! What does your brain do?",
+   "say": "You can see your own nose. All the time. Your brain just hides it from you.",
    "show": [
+    "nose",
     "brain"
    ]
   },
   {
-   "say": "Your brain is like the boss of your body.",
+   "say": "Close one eye and look. There it is. It has been there your whole life.",
    "show": [
-    "brain",
-    "crown"
-   ]
-  },
-  {
-   "say": "It helps you think, remember, and dream.",
-   "show": [
-    "brain",
-    "thought balloon"
-   ]
-  },
-  {
-   "say": "It tells your muscles how to move, even when you don't think about it.",
-   "show": [
-    "brain",
-    "person running"
-   ]
-  },
-  {
-   "say": "Your brain sends messages super fast, in a tiny part of a second!",
-   "show": [
-    "brain",
-    "high voltage"
+    "winking face",
+    "nose"
    ],
-   "big": "SUPER FAST!"
+   "big": "TRY IT"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Your brain decided that your nose is boring, and removed it from the picture.",
    "show": [
-    "glowing star",
-    "red heart"
+    "brain",
+    "wastebasket"
+   ],
+   "big": "DELETED"
+  },
+  {
+   "say": "It hides something else too. Each eye has a blind spot, where you see nothing at all.",
+   "show": [
+    "eye",
+    "black circle"
+   ],
+   "big": "BLIND SPOT"
+  },
+  {
+   "say": "You never notice the hole, because your brain fills it in with a guess.",
+   "show": [
+    "puzzle piece",
+    "paintbrush"
+   ],
+   "big": "JUST A GUESS"
+  },
+  {
+   "say": "So you are always looking at an edited picture. And now you cannot stop seeing your nose. Sorry.",
+   "show": [
+    "nose",
+    "face with peeking eye"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

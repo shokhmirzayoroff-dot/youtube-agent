@@ -1,60 +1,74 @@
 {
  "date": "2027-02-12",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "The Biggest Animal Ever! 🐋 | Wonder Buddies #shorts",
- "description": "What is the biggest animal ever? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Dolphins Call Each Other by Name 🐬 #shorts",
+ "description": "Every dolphin has its own whistle, and friends remember it.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "whales for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "dolphins",
+  "ocean",
+  "science",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is the biggest animal ever?",
+ "hook": "HELLO, STEVE",
  "scenes": [
   {
-   "say": "Hi buddies! What is the biggest animal ever?",
+   "say": "Dolphins have something like names. And they answer when they are called.",
    "show": [
-    "spouting whale"
+    "dolphin",
+    "name badge"
    ]
   },
   {
-   "say": "It's the blue whale! It's even bigger than the biggest dinosaurs.",
+   "say": "Every bottlenose dolphin invents its own whistle when it is young.",
    "show": [
-    "spouting whale",
-    "sauropod"
+    "musical note",
+    "dolphin"
    ],
-   "big": "BIGGEST EVER"
+   "big": "OWN WHISTLE"
   },
   {
-   "say": "Its heart is about as heavy as a big motorbike.",
+   "say": "When others want to find that dolphin, they copy its whistle.",
    "show": [
-    "anatomical heart",
-    "motorcycle"
+    "dolphin",
+    "speech balloon"
    ]
   },
   {
-   "say": "But blue whales eat tiny little animals called krill.",
+   "say": "Scientists played these whistles to wild dolphins in Scotland. They mostly ignored the names of others.",
    "show": [
-    "shrimp",
-    "spouting whale"
-   ]
+    "loudspeaker",
+    "dolphin"
+   ],
+   "big": "NOT ME"
   },
   {
-   "say": "Their songs can travel very far under the sea!",
+   "say": "But when a dolphin heard its own whistle, it called back. Yes, I am here.",
    "show": [
-    "spouting whale",
-    "musical note"
-   ]
+    "waving hand",
+    "dolphin"
+   ],
+   "big": "THAT'S ME!"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "In another test, a dolphin knew an old friend's whistle after twenty years. You forgot a name yesterday.",
    "show": [
-    "glowing star",
-    "red heart"
+    "calendar",
+    "see-no-evil monkey"
+   ],
+   "big": "20 YEARS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

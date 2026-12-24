@@ -1,60 +1,73 @@
 {
  "date": "2027-03-01",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Parrots Talk? 🦜 | Wonder Buddies #shorts",
- "description": "How can parrots copy our words? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Penguins Steal From Their Neighbours 🐧 #shorts",
+ "description": "In Antarctica, crime is real, and it is about pebbles.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "parrots for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "penguins",
+  "antarctica",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can parrots copy our words?",
+ "hook": "PENGUIN CRIME",
  "scenes": [
   {
-   "say": "Hi buddies! How can parrots copy our words?",
+   "say": "Penguins are thieves. And the thing they steal is rocks.",
    "show": [
-    "parrot"
+    "penguin",
+    "rock"
    ]
   },
   {
-   "say": "Parrots are great at copying sounds they hear again and again.",
+   "say": "Adelie penguins build their nests from small stones, so the eggs stay dry when the snow melts.",
    "show": [
-    "parrot",
-    "speech balloon"
-   ]
-  },
-  {
-   "say": "They use their tongue and throat to make words, not lips like us.",
-   "show": [
-    "parrot",
-    "tongue"
-   ]
-  },
-  {
-   "say": "Parrots use their feet like hands to hold their food.",
-   "show": [
-    "parrot",
-    "green apple"
-   ]
-  },
-  {
-   "say": "Some big parrots can live for more than fifty years!",
-   "show": [
-    "parrot",
-    "birthday cake"
+    "egg",
+    "snowflake"
    ],
-   "big": "50+ YEARS"
+   "big": "STONE NEST"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Good stones are hard to find in Antarctica. But the neighbour has a whole pile.",
    "show": [
-    "glowing star",
-    "red heart"
+    "eyes",
+    "nest with eggs"
+   ]
+  },
+  {
+   "say": "So some penguins wait until the neighbour looks away, take one, and walk off as if nothing happened.",
+   "show": [
+    "penguin",
+    "footprints"
+   ],
+   "big": "VERY CALM"
+  },
+  {
+   "say": "A film crew once caught one doing it again and again, while the victim kept fetching new stones.",
+   "show": [
+    "movie camera",
+    "penguin"
+   ],
+   "big": "CAUGHT!"
+  },
+  {
+   "say": "One penguin does the work. The other gets the better house. It feels strangely familiar.",
+   "show": [
+    "houses",
+    "person shrugging"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

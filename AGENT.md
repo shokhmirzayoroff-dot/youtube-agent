@@ -8,7 +8,7 @@ script into a video at 16:00 Tashkent and YouTube publishes it at 18:00 Tashkent
 
 1. Work in this repository on `main` (pull first).
 2. Find the dates: the 7 days after the newest file in `content/uz/` (and the same for `content/en/`). Scripts are written months ahead, so this extends the buffer; that is expected.
-   Never overwrite an existing file (exception: old kids-format English scripts, see below). If today's or tomorrow's file is missing, write those first.
+   Never overwrite an existing file. If today's or tomorrow's file is missing, write those first.
 3. Read `content/topics.md` and pick topics that are **not** in it.
 4. Write one JSON file per channel per day, following the calendar and rules below.
 5. Run `python scripts/validate.py --all`. Fix every FAIL.
@@ -21,10 +21,9 @@ You do not render or upload anything; GitHub Actions does that.
 ## English channel: general audience since 2026-12-24
 
 The user moved the English channel (still named Wonder Buddies until they rename it) from kids to everyone.
-Scripts from 2026-12-24 to 2027-01-10 are in the new format. Older files after that are still the old kids format
-("Hi buddies!", `madeForKids: true`, Ana voice) and must keep that flag for as long as they exist.
-**Until none are left, the weekly run does this for English instead of adding new dates:** overwrite the next 14
-old kids-format files (earliest dates first) with new general-audience scripts. This is the one case where existing files are replaced.
+All scripts dated 2026-12-24 and later are in the new format (the 69 old children's scripts for 2027-01-11 to 2027-03-20
+were replaced on 2026-12-24). Do not write children's scripts for this channel any more. The videos published before
+2026-12-24 keep their made-for-kids flag.
 
 ## Calendar (by weekday of the publish date)
 

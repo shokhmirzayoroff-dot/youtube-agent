@@ -1,60 +1,73 @@
 {
  "date": "2027-01-18",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What's Inside a Camel's Hump? 🐫 | Wonder Buddies #shorts",
- "description": "What is inside a camel's hump? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Crows Remember Your Face. And They Tell Others. 🐦‍⬛ #shorts",
+ "description": "Scientists wore a mask for one day. The crows were angry for years.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "camels for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "crows",
+  "birds",
+  "memory",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is inside a camel's hump?",
+ "hook": "CROW GRUDGE",
  "scenes": [
   {
-   "say": "Hi buddies! What is inside a camel's hump?",
+   "say": "If you annoy a crow, it may remember your face for years.",
    "show": [
-    "camel"
+    "blackbird",
+    "eyes"
    ]
   },
   {
-   "say": "Many people think it's water. But it's actually fat!",
+   "say": "Scientists in Seattle tested this. They caught a few crows while wearing a caveman mask.",
    "show": [
-    "camel",
-    "cross mark"
+    "scientist",
+    "ogre"
    ],
-   "big": "FAT, NOT WATER"
+   "big": "MASK ON"
   },
   {
-   "say": "Camels use that fat for energy when food is hard to find.",
+   "say": "They let the birds go. The birds did not let it go.",
    "show": [
-    "camel",
-    "battery"
+    "blackbird",
+    "angry face"
    ]
   },
   {
-   "say": "A thirsty camel can drink a huge amount of water very quickly.",
+   "say": "For years, anyone who walked past in that mask was shouted at and chased by crows.",
    "show": [
-    "camel",
-    "droplet"
+    "person running",
+    "blackbird"
+   ],
+   "big": "FOR YEARS"
+  },
+  {
+   "say": "Even crows that had never been caught joined in. They had learned it from the others.",
+   "show": [
+    "speech balloon",
+    "blackbird"
+   ],
+   "big": "WORD SPREAD"
+  },
+  {
+   "say": "With a different mask, the same people walked by in peace. So be nice to crows.",
+   "show": [
+    "performing arts",
+    "handshake"
    ]
   },
   {
-   "say": "Long eyelashes help keep sand out of their eyes in the desert.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "camel",
-    "eye"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

@@ -1,60 +1,74 @@
 {
  "date": "2027-02-02",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Onions Make Us Cry? 🧅 | Wonder Buddies #shorts",
- "description": "Why do onions make us cry? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Famous Weather Expert Is Usually Wrong 🌤️ #shorts",
+ "description": "Groundhog Day, explained with numbers. He will not like it.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why do onions make us cry",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "groundhog day",
+  "weather",
+  "holidays",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do onions make us cry?",
+ "hook": "WRONG AGAIN",
  "scenes": [
   {
-   "say": "Hi buddies! Why do onions make us cry?",
+   "say": "Today, America asks an animal about the weather. He is usually wrong.",
    "show": [
-    "onion"
+    "beaver",
+    "sun behind cloud"
    ]
   },
   {
-   "say": "When you cut an onion, it lets out a special gas into the air.",
+   "say": "He is a groundhog called Phil. Every second of February, men in top hats hold him up in front of a crowd.",
    "show": [
-    "onion",
-    "kitchen knife"
-   ]
-  },
-  {
-   "say": "The gas floats up and tickles your eyes.",
-   "show": [
-    "onion",
-    "eye"
-   ]
-  },
-  {
-   "say": "Your eyes make tears to wash the gas away!",
-   "show": [
-    "crying face",
-    "droplet"
+    "top hat",
+    "calendar"
    ],
-   "big": "TEARS!"
+   "big": "EVERY YEAR"
   },
   {
-   "say": "Tip: a grown-up can chill the onion first to make fewer tears.",
+   "say": "If he sees his shadow, six more weeks of winter. If not, early spring.",
    "show": [
-    "onion",
-    "snowflake"
+    "snowflake",
+    "tulip"
+   ],
+   "big": "6 MORE WEEKS"
+  },
+  {
+   "say": "The American weather agency checked ten years of his work. He was right about thirty percent of the time.",
+   "show": [
+    "chart decreasing",
+    "cross mark"
+   ],
+   "big": "30 PERCENT"
+  },
+  {
+   "say": "A coin would beat him. Easily.",
+   "show": [
+    "coin",
+    "trophy"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "His fan club says he is never wrong, and that he has been the same groundhog since the eighteen eighties.",
    "show": [
-    "glowing star",
-    "red heart"
+    "birthday cake",
+    "beaver"
+   ],
+   "big": "SAME GUY"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

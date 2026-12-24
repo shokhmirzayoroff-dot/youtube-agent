@@ -1,60 +1,74 @@
 {
  "date": "2027-01-24",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Are Stars? ⭐ | Wonder Buddies #shorts",
- "description": "What are stars? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Moon Smells Like Gunpowder 🌕 #shorts",
+ "description": "The astronauts sniffed it. One of them was allergic.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "stars for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "moon",
+  "apollo",
+  "nasa",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What are stars?",
+ "hook": "MOON SMELL",
  "scenes": [
   {
-   "say": "Hi buddies! What are stars?",
+   "say": "Twelve people have walked on the Moon. They came back and said that it smells.",
    "show": [
-    "star"
+    "astronaut",
+    "nose"
    ]
   },
   {
-   "say": "Stars are giant, glowing balls of super hot gas, just like our sun!",
+   "say": "Outside you cannot smell anything. There is no air, and you are wearing a helmet.",
    "show": [
-    "star",
-    "sun"
-   ]
-  },
-  {
-   "say": "They look tiny because they're very, very far away.",
-   "show": [
-    "star",
-    "telescope"
-   ]
-  },
-  {
-   "say": "Our sun is the closest star to Earth.",
-   "show": [
-    "sun",
-    "globe showing europe-africa"
+    "full moon",
+    "no entry"
    ],
-   "big": "CLOSEST STAR"
+   "big": "NO AIR"
   },
   {
-   "say": "There are more stars in space than anyone can count!",
+   "say": "But the dust stuck to their suits, and they carried it back inside.",
    "show": [
-    "milky way",
-    "sparkles"
+    "footprints",
+    "astronaut"
+   ],
+   "big": "MOON DUST"
+  },
+  {
+   "say": "They took off their helmets and sniffed. It was like burnt gunpowder.",
+   "show": [
+    "firecracker",
+    "nose"
+   ],
+   "big": "GUNPOWDER"
+  },
+  {
+   "say": "Harrison Schmitt even started sneezing. He had hay fever, from the Moon.",
+   "show": [
+    "sneezing face",
+    "full moon"
+   ],
+   "big": "MOON ALLERGY"
+  },
+  {
+   "say": "Back on Earth, the dust does not smell of anything. Nobody is completely sure why.",
+   "show": [
+    "test tube",
+    "person shrugging"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

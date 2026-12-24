@@ -1,60 +1,73 @@
 {
  "date": "2027-02-15",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Hummingbirds Can Fly Backwards! 🐦 | Wonder Buddies #shorts",
- "description": "Which bird can fly backwards? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Bird Builds a House Just to Get a Date 💙 #shorts",
+ "description": "Two walls of sticks, a lot of blue things, and some light theft.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "hummingbird for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "bowerbird",
+  "birds",
+  "australia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Which bird can fly backwards?",
+ "hook": "BIRD HOUSE",
  "scenes": [
   {
-   "say": "Hi buddies! Which bird can fly backwards?",
+   "say": "This bird builds a house, decorates it, and never lives in it. It is only for dates.",
    "show": [
-    "bird"
+    "blackbird",
+    "house"
    ]
   },
   {
-   "say": "Hummingbirds can! They can fly forwards, backwards, and even hover in one spot.",
+   "say": "He is the satin bowerbird from Australia, and he starts with two walls of sticks.",
    "show": [
-    "bird",
-    "left arrow"
+    "wood",
+    "blackbird"
    ],
-   "big": "BACKWARDS!"
+   "big": "STEP 1: STICKS"
   },
   {
-   "say": "Their wings flap so fast that they make a humming sound.",
+   "say": "Then he decorates, and he is very serious about one colour. Blue.",
    "show": [
-    "bird",
-    "musical note"
+    "blue circle",
+    "blue heart"
+   ],
+   "big": "STEP 2: BLUE"
+  },
+  {
+   "say": "Feathers, berries, bottle caps, pens. If it is blue, he wants it.",
+   "show": [
+    "pen",
+    "blueberries"
    ]
   },
   {
-   "say": "They drink sweet nectar from flowers with their long beaks.",
+   "say": "If a neighbour has nicer things, he steals them. Sometimes he wrecks the other house too.",
+   "show": [
+    "detective",
+    "derelict house"
+   ],
+   "big": "STEP 3: STEAL"
+  },
+  {
+   "say": "Then a female comes to inspect the work. If she does not like it, she simply leaves.",
    "show": [
     "bird",
-    "hibiscus"
+    "cross mark"
    ]
   },
   {
-   "say": "Some hummingbirds are tiny, about as light as a coin!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "bird",
-    "coin"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

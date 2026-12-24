@@ -1,60 +1,73 @@
 {
  "date": "2027-02-17",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Is a Rainforest? 🌳 | Wonder Buddies #shorts",
- "description": "What is a rainforest? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "He Solved the Impossible Because He Was Late ✏️ #shorts",
+ "description": "George Dantzig thought it was homework. It was not homework.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "rainforest for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "maths",
+  "george dantzig",
+  "student",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is a rainforest?",
+ "hook": "JUST HOMEWORK",
  "scenes": [
   {
-   "say": "Hi buddies! What is a rainforest?",
+   "say": "A student came late to class, copied the homework, and solved two problems nobody had ever solved.",
    "show": [
-    "deciduous tree"
+    "student",
+    "alarm clock"
    ]
   },
   {
-   "say": "A rainforest is a forest where it rains a lot, almost every day.",
+   "say": "It was nineteen thirty nine, in California. His name was George Dantzig.",
    "show": [
-    "cloud with rain",
-    "deciduous tree"
-   ]
-  },
-  {
-   "say": "The trees grow super tall and make a green roof.",
-   "show": [
-    "deciduous tree",
-    "up arrow"
-   ]
-  },
-  {
-   "say": "More than half of all the kinds of plants and animals live in rainforests!",
-   "show": [
-    "parrot",
-    "frog"
+    "school",
+    "pencil"
    ],
-   "big": "SO MANY!"
+   "big": "1939"
   },
   {
-   "say": "Rainforests help clean the air we breathe.",
+   "say": "There were two problems on the board. He thought they were homework.",
    "show": [
-    "wind face",
-    "sparkles"
+    "teacher",
+    "memo"
+   ],
+   "big": "HOMEWORK?"
+  },
+  {
+   "say": "They seemed a little harder than usual. A few days later he handed them in, and said sorry for the delay.",
+   "show": [
+    "page facing up",
+    "calendar"
+   ],
+   "big": "SORRY, LATE"
+  },
+  {
+   "say": "They were famous unsolved problems in statistics.",
+   "show": [
+    "bar chart",
+    "exploding head"
+   ],
+   "big": "UNSOLVED"
+  },
+  {
+   "say": "Weeks later, early on a Sunday, his excited professor was banging on the door. He wanted to publish them.",
+   "show": [
+    "door",
+    "newspaper"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

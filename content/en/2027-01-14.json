@@ -1,60 +1,73 @@
 {
  "date": "2027-01-14",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Need Sleep? 😴 | Wonder Buddies #shorts",
- "description": "Why do we need to sleep? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "He Stayed Awake for 11 Days. For Homework. 😵‍💫 #shorts",
+ "description": "Randy Gardner, 17, and the worst school project ever.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "sleep for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "sleep",
+  "randy gardner",
+  "brain",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we need to sleep?",
+ "hook": "11 DAYS AWAKE",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we need to sleep?",
+   "say": "At the end of nineteen sixty three, a teenager stayed awake for eleven days. It was a school project.",
    "show": [
-    "sleeping face"
+    "eyes",
+    "school"
    ]
   },
   {
-   "say": "When you sleep, your body rests and grows.",
+   "say": "Randy Gardner was seventeen, and he wanted to win a science fair.",
    "show": [
-    "sleeping face",
-    "up arrow"
-   ]
-  },
-  {
-   "say": "Your brain sorts out everything you learned that day.",
-   "show": [
-    "brain",
-    "books"
-   ]
-  },
-  {
-   "say": "That's why a good sleep helps you think and play better!",
-   "show": [
-    "light bulb",
-    "star-struck"
-   ]
-  },
-  {
-   "say": "Kids need lots of sleep, around ten hours or more every night.",
-   "show": [
-    "bed",
-    "crescent moon"
+    "student",
+    "test tube"
    ],
-   "big": "LOTS OF SLEEP"
+   "big": "AGE: 17"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "His friends kept him awake with loud music, and basketball in the middle of the night.",
    "show": [
-    "glowing star",
-    "red heart"
+    "basketball",
+    "crescent moon"
+   ]
+  },
+  {
+   "say": "By day four, he thought he was a famous football player.",
+   "show": [
+    "american football",
+    "face with spiral eyes"
+   ],
+   "big": "DAY 4"
+  },
+  {
+   "say": "By the end, he forgot what he was counting while he was counting it.",
+   "show": [
+    "input numbers",
+    "confused face"
+   ],
+   "big": "264 HOURS"
+  },
+  {
+   "say": "Then he slept for about fourteen hours. Guinness does not accept this record any more. Please go to bed.",
+   "show": [
+    "person in bed",
+    "prohibited"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

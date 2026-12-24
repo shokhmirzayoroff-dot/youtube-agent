@@ -1,60 +1,74 @@
 {
  "date": "2027-02-24",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Deep Is the Ocean? 🌊 | Wonder Buddies #shorts",
- "description": "How deep is the ocean? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Fake Doctor Who Did Real Operations 🩺 #shorts",
+ "description": "The ship had an excellent surgeon. He was not a surgeon.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "ocean for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "ferdinand demara",
+  "impostor",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How deep is the ocean?",
+ "hook": "FAKE DOCTOR",
  "scenes": [
   {
-   "say": "Hi buddies! How deep is the ocean?",
+   "say": "In the Korean War, a Canadian ship had a surgeon everyone liked. He was not a surgeon.",
    "show": [
-    "water wave"
+    "ship",
+    "stethoscope"
    ]
   },
   {
-   "say": "Oceans cover most of our planet.",
+   "say": "Ferdinand Demara was using the name and the papers of a real doctor.",
    "show": [
-    "globe showing americas",
-    "water wave"
-   ]
-  },
-  {
-   "say": "The deepest place is so deep that the tallest mountain could fit inside it!",
-   "show": [
-    "mountain",
-    "down arrow"
+    "identification card",
+    "disguised face"
    ],
-   "big": "SO DEEP!"
+   "big": "NOT HIS NAME"
   },
   {
-   "say": "Deep down, it's very dark and cold.",
+   "say": "Then wounded soldiers came on board, and everybody looked at him.",
    "show": [
-    "new moon",
-    "cold face"
-   ]
+    "health worker",
+    "worried face"
+   ],
+   "big": "UH OH"
   },
   {
-   "say": "Some deep sea fish make their own light to see!",
+   "say": "As the story goes, he took a medical book to his cabin, read very fast, came back and operated.",
    "show": [
-    "fish",
-    "light bulb"
-   ]
+    "open book",
+    "stopwatch"
+   ],
+   "big": "READ FAST"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "By most accounts, his patients survived. The newspapers loved him.",
    "show": [
-    "glowing star",
-    "red heart"
+    "adhesive bandage",
+    "newspaper"
+   ],
+   "big": "A HERO"
+  },
+  {
+   "say": "Then the real doctor's mother read a newspaper. Right name. Wrong son.",
+   "show": [
+    "newspaper",
+    "face with raised eyebrow"
+   ],
+   "big": "BUSTED"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

@@ -1,60 +1,75 @@
 {
  "date": "2027-02-26",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Is a Spider an Insect? 🕷️ | Wonder Buddies #shorts",
- "description": "Is a spider an insect? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Penguin Is a Major General 🐧 #shorts",
+ "description": "Nils Olav of Edinburgh Zoo outranks most soldiers in Norway.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "spiders for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "penguin",
+  "norway",
+  "edinburgh",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Is a spider an insect?",
+ "hook": "GENERAL PENGUIN",
  "scenes": [
   {
-   "say": "Hi buddies! Is a spider an insect?",
+   "say": "A penguin in Scotland became a major general in Norway. There was a ceremony.",
    "show": [
-    "spider"
+    "penguin",
+    "military medal"
    ]
   },
   {
-   "say": "No! Insects have six legs, but spiders have eight.",
+   "say": "It began in nineteen seventy two. Norwegian royal guards visited Edinburgh Zoo, and liked the penguins.",
    "show": [
-    "spider",
-    "bug"
+    "guard",
+    "penguin"
    ],
-   "big": "8 LEGS"
+   "big": "1972"
   },
   {
-   "say": "Most spiders have eight eyes too!",
+   "say": "They adopted one, and named him Nils Olav.",
    "show": [
-    "spider",
-    "eye"
-   ]
+    "identification card",
+    "penguin"
+   ],
+   "big": "NILS OLAV"
   },
   {
-   "say": "Spider silk is very, very strong for how thin it is.",
+   "say": "Whenever the guards came back, the penguin was promoted.",
    "show": [
-    "spider web",
-    "flexed biceps"
-   ]
+    "chart increasing",
+    "saluting face"
+   ],
+   "big": "PROMOTED"
   },
   {
-   "say": "Many spiders help us by eating pesky flies and mosquitoes.",
+   "say": "In two thousand eight, he became a knight.",
    "show": [
-    "spider",
-    "mosquito"
-   ]
+    "crown",
+    "penguin"
+   ],
+   "big": "SIR PENGUIN"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "In twenty twenty three, a later Nils Olav became major general. He inspected his soldiers. Slowly.",
    "show": [
-    "glowing star",
-    "red heart"
+    "guard",
+    "penguin"
+   ],
+   "big": "MAJOR GENERAL"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

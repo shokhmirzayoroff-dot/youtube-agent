@@ -1,60 +1,74 @@
 {
  "date": "2027-01-23",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Big Ships Float? 🚢 | Wonder Buddies #shorts",
- "description": "How can a huge ship float? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Bubble Wrap Was a Terrible Wallpaper 🫧 #shorts",
+ "description": "It failed twice before anyone thought of parcels.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how do ships float",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "bubble wrap",
+  "inventions",
+  "design",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can a huge ship float?",
+ "hook": "BAD WALLPAPER",
  "scenes": [
   {
-   "say": "Hi buddies! How can a huge ship float?",
+   "say": "Bubble wrap was invented as wallpaper. It was a terrible wallpaper.",
    "show": [
-    "ship"
+    "bubbles",
+    "house"
    ]
   },
   {
-   "say": "When a ship sits in water, it pushes water out of the way.",
+   "say": "In nineteen fifty seven, two engineers sealed two shower curtains together, with air inside.",
    "show": [
-    "ship",
-    "water wave"
-   ]
-  },
-  {
-   "say": "The water pushes back up on the ship.",
-   "show": [
-    "water wave",
-    "up arrow"
+    "shower",
+    "wind face"
    ],
-   "big": "PUSH UP!"
+   "big": "1957"
   },
   {
-   "say": "Ships are full of air inside, and that helps them float.",
+   "say": "They thought people would love it on their walls. People did not.",
    "show": [
-    "ship",
-    "balloon"
-   ]
+    "thumbs down",
+    "house"
+   ],
+   "big": "NOPE"
   },
   {
-   "say": "Try it in the bath: a flat foil boat floats, but a scrunched ball sinks!",
+   "say": "Next idea. Insulation for greenhouses. Also no.",
    "show": [
-    "bathtub",
-    "sailboat"
-   ]
+    "seedling",
+    "cross mark"
+   ],
+   "big": "ALSO NOPE"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Then IBM needed to send expensive computers without breaking them.",
    "show": [
-    "glowing star",
-    "red heart"
+    "desktop computer",
+    "package"
+   ],
+   "big": "FINALLY"
+  },
+  {
+   "say": "Today it protects parcels everywhere. Until you find it, and pop every single bubble.",
+   "show": [
+    "package",
+    "bubbles"
+   ],
+   "big": "POP POP POP"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

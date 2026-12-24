@@ -1,61 +1,75 @@
 {
  "date": "2027-02-19",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Can a Turtle Leave Its Shell? 🐢 | Wonder Buddies #shorts",
- "description": "Can a turtle take off its shell? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Scientists Thought This Animal Was a Prank 🦆 #shorts",
+ "description": "They looked for the stitches. There were none.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "turtles for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "platypus",
+  "australia",
+  "history",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Can a turtle take off its shell?",
+ "hook": "IS IT REAL?",
  "scenes": [
   {
-   "say": "Hi buddies! Can a turtle take off its shell?",
+   "say": "When a British scientist first saw a platypus, he looked for the stitches.",
    "show": [
-    "turtle"
+    "duck",
+    "scissors"
    ]
   },
   {
-   "say": "No! A turtle's shell is part of its body, connected to its bones.",
+   "say": "It was seventeen ninety nine. The skin had arrived by ship from Australia.",
    "show": [
-    "turtle",
-    "bone"
+    "ship",
+    "package"
    ],
-   "big": "NO WAY!"
+   "big": "FROM AUSTRALIA"
   },
   {
-   "say": "The shell is like a strong house the turtle always carries.",
+   "say": "The beak of a duck, the tail of a beaver, and fur. It looked like a joke.",
    "show": [
-    "turtle",
-    "house"
-   ]
-  },
-  {
-   "say": "Sea turtles swim back to the same beach where they hatched to lay eggs.",
-   "show": [
-    "turtle",
-    "water wave"
-   ]
-  },
-  {
-   "say": "Some tortoises can live for more than one hundred years!",
-   "show": [
-    "turtle",
-    "birthday cake"
+    "beaver",
+    "face with raised eyebrow"
    ],
-   "big": "100+ YEARS"
+   "big": "NICE TRY"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "But it was real, and it got stranger. It lays eggs, but it feeds its babies milk.",
    "show": [
-    "glowing star",
-    "red heart"
+    "egg",
+    "glass of milk"
+   ],
+   "big": "EGGS + MILK"
+  },
+  {
+   "say": "The male has venom in his back legs. Of course he does.",
+   "show": [
+    "foot",
+    "warning"
+   ],
+   "big": "ALSO VENOM"
+  },
+  {
+   "say": "In twenty twenty, we learned that its fur glows under ultraviolet light. At this point it is showing off.",
+   "show": [
+    "sparkles",
+    "light bulb"
+   ],
+   "big": "IT GLOWS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

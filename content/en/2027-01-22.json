@@ -1,60 +1,74 @@
 {
  "date": "2027-01-22",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Bats See in the Dark? 🦇 | Wonder Buddies #shorts",
- "description": "How do bats find their way in the dark? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Bear Who Joined the Army 🐻 #shorts",
+ "description": "Wojtek had a rank, papers and a favourite drink.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "bats for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "wojtek",
+  "ww2",
+  "bear",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do bats find their way in the dark?",
+ "hook": "PRIVATE BEAR",
  "scenes": [
   {
-   "say": "Hi buddies! How do bats find their way in the dark?",
+   "say": "In World War Two, the Polish army had a soldier who was a bear. He had a rank.",
    "show": [
-    "bat"
+    "bear",
+    "military helmet"
    ]
   },
   {
-   "say": "Bats make tiny squeaky sounds as they fly.",
+   "say": "Soldiers got him as a cub in Iran, and raised him with milk from a bottle.",
    "show": [
-    "bat",
-    "speaker high volume"
-   ]
-  },
-  {
-   "say": "The sounds bounce off things and come back as echoes.",
-   "show": [
-    "bat",
-    "repeat button"
+    "baby bottle",
+    "bear"
    ],
-   "big": "ECHO!"
+   "big": "LITTLE CUB"
   },
   {
-   "say": "Bats listen to the echoes to find bugs and fly around trees.",
+   "say": "He rode in trucks, wrestled with the men, and liked beer.",
    "show": [
-    "bat",
-    "ear"
+    "delivery truck",
+    "beer mug"
+   ],
+   "big": "ONE OF US"
+  },
+  {
+   "say": "When the unit sailed to Italy, pets were not allowed on the ship. So they made him a private.",
+   "show": [
+    "ship",
+    "identification card"
+   ],
+   "big": "PRIVATE WOJTEK"
+  },
+  {
+   "say": "In the battle of Monte Cassino, soldiers said, he carried heavy boxes of shells.",
+   "show": [
+    "package",
+    "bear"
+   ],
+   "big": "HARD WORKER"
+  },
+  {
+   "say": "The unit put him on its badge. After the war, he retired to Edinburgh Zoo.",
+   "show": [
+    "military medal",
+    "bear"
    ]
   },
   {
-   "say": "Bats are the only mammals that can really fly!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "bat",
-    "1st place medal"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

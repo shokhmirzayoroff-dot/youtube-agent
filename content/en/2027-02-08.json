@@ -1,59 +1,73 @@
 {
  "date": "2027-02-08",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Are Sloths So Slow? 🦥 | Wonder Buddies #shorts",
- "description": "Why are sloths so slow? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Hippos Make Their Own Sunscreen. It Is Red. 🦛 #shorts",
+ "description": "It looks like blood. It is actually very good skincare.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "sloths for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "hippo",
+  "africa",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why are sloths so slow?",
+ "hook": "RED SWEAT",
  "scenes": [
   {
-   "say": "Hi buddies! Why are sloths so slow?",
+   "say": "Hippos sweat red. It looks terrible. It is actually skincare.",
    "show": [
-    "sloth"
+    "hippopotamus",
+    "droplet"
    ]
   },
   {
-   "say": "Sloths eat leaves, which don't give them much energy. So they move slowly to save it.",
+   "say": "For a long time, people believed that hippos were sweating blood.",
    "show": [
-    "sloth",
-    "leaf fluttering in wind"
+    "face screaming in fear",
+    "hippopotamus"
+   ],
+   "big": "NOT BLOOD"
+  },
+  {
+   "say": "It is not blood, and not even real sweat. It is an oily liquid from the skin.",
+   "show": [
+    "lotion bottle",
+    "hippopotamus"
    ]
   },
   {
-   "say": "Sloths sleep for many hours every day.",
+   "say": "At first it is clear. Within minutes it turns red, and later brown.",
    "show": [
-    "sloth",
-    "sleeping face"
+    "red circle",
+    "brown circle"
+   ],
+   "big": "COLOUR CHANGE"
+  },
+  {
+   "say": "It blocks sunlight, and it also slows down bacteria. Two products in one.",
+   "show": [
+    "sun",
+    "shield"
+   ],
+   "big": "2 IN 1"
+  },
+  {
+   "say": "So an animal that lies in mud all day has a better skincare routine than most of us.",
+   "show": [
+    "bathtub",
+    "sparkles"
    ]
   },
   {
-   "say": "Tiny green plants called algae can grow in their fur. It helps them hide in the trees!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "sloth",
-    "seedling"
-   ]
-  },
-  {
-   "say": "And surprise! Sloths are good swimmers.",
-   "show": [
-    "sloth",
-    "water wave"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

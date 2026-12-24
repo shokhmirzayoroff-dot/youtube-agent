@@ -1,60 +1,74 @@
 {
  "date": "2027-03-07",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Is the Milky Way? 🌌 | Wonder Buddies #shorts",
- "description": "What is the Milky Way? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "On Mars, the Sunset Is Blue 🔵 #shorts",
+ "description": "Red planet, blue evening, one lonely robot.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "milky way for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "mars",
+  "nasa",
+  "sunset",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is the Milky Way?",
+ "hook": "BLUE SUNSET",
  "scenes": [
   {
-   "say": "Hi buddies! What is the Milky Way?",
+   "say": "On Earth, the sky is blue and the sunset is red. On Mars, it is the other way round.",
    "show": [
-    "milky way"
+    "sunset",
+    "blue circle"
    ]
   },
   {
-   "say": "The Milky Way is our galaxy, a giant family of stars.",
+   "say": "By day, the sky on Mars is a dusty yellow brown, because the air is full of very fine dust.",
    "show": [
-    "milky way",
-    "star"
-   ]
-  },
-  {
-   "say": "It has billions and billions of stars!",
-   "show": [
-    "sparkles",
-    "star"
+    "desert",
+    "wind face"
    ],
-   "big": "BILLIONS!"
+   "big": "DUSTY SKY"
   },
   {
-   "say": "Our sun and Earth are inside it.",
+   "say": "That dust is just the right size to let blue light through, close to the Sun.",
    "show": [
     "sun",
-    "globe showing europe-africa"
+    "blue circle"
+   ],
+   "big": "BLUE LIGHT"
+  },
+  {
+   "say": "So in the evening, there is a cold blue glow around the Sun.",
+   "show": [
+    "blue heart",
+    "sunset"
+   ],
+   "big": "BLUE SUNSET"
+  },
+  {
+   "say": "In twenty fifteen, a robot called Curiosity took pictures of it. Alone, at the end of a working day.",
+   "show": [
+    "robot",
+    "camera"
+   ],
+   "big": "ONE ROBOT"
+  },
+  {
+   "say": "The Sun also looks smaller there. It is romantic, but bring a jacket.",
+   "show": [
+    "coat",
+    "cold face"
    ]
   },
   {
-   "say": "On a dark night, far from city lights, you can see it as a cloudy band in the sky.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "milky way",
-    "crescent moon"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

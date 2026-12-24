@@ -1,60 +1,73 @@
 {
  "date": "2027-03-06",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Solar Panels Work? ☀️ | Wonder Buddies #shorts",
- "description": "How can sunlight make electricity? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Failed Glue That Is on Your Desk 🟨 #shorts",
+ "description": "How a weak glue and a church choir gave us sticky notes.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "solar panels for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "post it",
+  "inventions",
+  "office",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can sunlight make electricity?",
+ "hook": "BAD GLUE",
  "scenes": [
   {
-   "say": "Hi buddies! How can sunlight make electricity?",
+   "say": "A scientist wanted to make a very strong glue. He made a very weak one.",
    "show": [
-    "sun"
+    "test tube",
+    "scientist"
    ]
   },
   {
-   "say": "Solar panels are special flat panels that catch sunlight.",
+   "say": "It was nineteen sixty eight. The glue stuck to things, and then came off again.",
    "show": [
-    "sun",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "When sunlight hits them, they make electricity!",
-   "show": [
-    "high voltage",
-    "sun"
+    "lotion bottle",
+    "thumbs down"
    ],
-   "big": "SUN POWER!"
+   "big": "WEAK GLUE"
   },
   {
-   "say": "That electricity can light up houses and charge cars.",
+   "say": "For years he asked his colleagues what it could be good for. Nobody knew.",
    "show": [
-    "house",
-    "light bulb"
+    "person raising hand",
+    "person shrugging"
+   ],
+   "big": "ANY IDEAS?"
+  },
+  {
+   "say": "Then a man who sang in a church choir got annoyed. His paper bookmarks kept falling out.",
+   "show": [
+    "church",
+    "bookmark"
+   ],
+   "big": "ANNOYED"
+  },
+  {
+   "say": "Weak glue. Paper bookmark. Wait a moment.",
+   "show": [
+    "light bulb",
+    "memo"
+   ],
+   "big": "STICKY NOTE!"
+  },
+  {
+   "say": "They were yellow because the lab next door had some yellow paper left. That is the whole design story.",
+   "show": [
+    "yellow square",
+    "person shrugging"
    ]
   },
   {
-   "say": "Sunlight is free, clean, and helps our planet.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "globe showing europe-africa",
-    "green heart"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

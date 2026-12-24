@@ -1,60 +1,73 @@
 {
  "date": "2027-02-13",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Camera Take a Picture? 📷 | Wonder Buddies #shorts",
- "description": "How does a camera take a picture? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Almost a Whole Town Lives in One Building 🏢 #shorts",
+ "description": "Whittier, Alaska: fourteen floors, one tunnel, no secrets.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how does a camera work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "whittier",
+  "alaska",
+  "places",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a camera take a picture?",
+ "hook": "ONE BUILDING",
  "scenes": [
   {
-   "say": "Hi buddies! How does a camera take a picture?",
+   "say": "In one small town in Alaska, most people live in the same building.",
    "show": [
-    "camera"
+    "office building",
+    "snow-capped mountain"
    ]
   },
   {
-   "say": "A camera has a little window called a lens.",
+   "say": "It is called Whittier. A few hundred people, and one tower with fourteen floors.",
    "show": [
-    "camera",
-    "eye"
-   ]
-  },
-  {
-   "say": "When you click, light comes in through the lens.",
-   "show": [
-    "sun",
-    "camera"
-   ]
-  },
-  {
-   "say": "Inside, a special part catches the light and saves it as a picture.",
-   "show": [
-    "camera",
-    "framed picture"
+    "elevator",
+    "office building"
    ],
-   "big": "CLICK!"
+   "big": "14 FLOORS"
   },
   {
-   "say": "Your eyes work a lot like a camera!",
+   "say": "There is a little shop inside, and a laundry too.",
    "show": [
-    "eye",
-    "sparkles"
+    "convenience store",
+    "t-shirt"
+   ],
+   "big": "ALL INSIDE"
+  },
+  {
+   "say": "The school is across the street. The children can get there through a tunnel.",
+   "show": [
+    "school",
+    "student"
+   ],
+   "big": "NO COAT NEEDED"
+  },
+  {
+   "say": "The road into town goes through a mountain, one direction at a time. At night they close it.",
+   "show": [
+    "mountain",
+    "locked"
+   ],
+   "big": "CLOSED"
+  },
+  {
+   "say": "So if you do not like your neighbours in Whittier, I have bad news.",
+   "show": [
+    "door",
+    "grimacing face"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

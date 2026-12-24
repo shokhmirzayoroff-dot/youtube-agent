@@ -1,59 +1,73 @@
 {
  "date": "2027-01-15",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Caterpillar Become a Butterfly? 🦋 | Wonder Buddies #shorts",
- "description": "How does a caterpillar turn into a butterfly? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Animal Went to Space Without a Suit 🚀 #shorts",
+ "description": "Ten days outside a satellite. Then it woke up.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "butterflies for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "tardigrade",
+  "space",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a caterpillar turn into a butterfly?",
+ "hook": "NO SPACESUIT",
  "scenes": [
   {
-   "say": "Hi buddies! How does a caterpillar turn into a butterfly?",
+   "say": "In two thousand seven, an animal went into open space without a spacesuit. And it survived.",
    "show": [
-    "butterfly"
+    "astronaut",
+    "microscope"
    ]
   },
   {
-   "say": "First, a butterfly lays a tiny egg on a leaf.",
+   "say": "It is called a tardigrade, or water bear, and it is about half a millimetre long.",
    "show": [
-    "egg",
-    "leaf fluttering in wind"
+    "bear",
+    "droplet"
+   ],
+   "big": "WATER BEAR"
+  },
+  {
+   "say": "When life gets bad, it dries out, pulls in its eight legs, and switches itself off.",
+   "show": [
+    "desert",
+    "zzz"
+   ],
+   "big": "SWITCHED OFF"
+  },
+  {
+   "say": "Like this, it can survive extreme cold, strong radiation and years without water.",
+   "show": [
+    "cold face",
+    "radioactive"
    ]
   },
   {
-   "say": "A hungry caterpillar hatches and eats and eats and grows!",
+   "say": "So scientists put some on the outside of a satellite for ten days. No air. No water.",
    "show": [
-    "bug",
-    "leaf fluttering in wind"
+    "satellite",
+    "milky way"
+   ],
+   "big": "10 DAYS"
+  },
+  {
+   "say": "Many of them woke up again. One probably lives in the moss near your house, doing nothing special.",
+   "show": [
+    "herb",
+    "house"
    ]
   },
   {
-   "say": "Then it makes a hard case called a chrysalis and changes inside.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "bug",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Finally, out comes a beautiful butterfly! And butterflies taste with their feet!",
-   "show": [
-    "butterfly",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

@@ -1,60 +1,74 @@
 {
  "date": "2027-02-05",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "A Baby Kangaroo Is as Small as a Jelly Bean! 🦘 | Wonder Buddies #shorts",
- "description": "How big is a baby kangaroo? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Jellyfish Gets Old, Then Young Again 🪼 #shorts",
+ "description": "In theory it can restart its life again and again.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "kangaroo for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "immortal jellyfish",
+  "ocean",
+  "biology",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How big is a baby kangaroo?",
+ "hook": "RESTART",
  "scenes": [
   {
-   "say": "Hi buddies! How big is a baby kangaroo?",
+   "say": "This animal can get old, change its mind, and become young again.",
    "show": [
-    "kangaroo"
+    "jellyfish",
+    "hourglass done"
    ]
   },
   {
-   "say": "A newborn kangaroo, called a joey, is about the size of a jelly bean!",
+   "say": "It is a jellyfish, smaller than your fingernail.",
    "show": [
-    "kangaroo",
-    "candy"
+    "jellyfish",
+    "index pointing up"
    ],
-   "big": "TINY!"
+   "big": "VERY SMALL"
   },
   {
-   "say": "The joey crawls into its mom's pouch and stays there for months.",
+   "say": "When it is hurt, starving or old, it sinks to the bottom and turns into a blob.",
    "show": [
-    "kangaroo",
-    "red heart"
+    "down arrow",
+    "jellyfish"
+   ],
+   "big": "BLOB MODE"
+  },
+  {
+   "say": "The blob then grows back into its baby stage, and life starts again.",
+   "show": [
+    "baby",
+    "seedling"
+   ],
+   "big": "RESTART"
+  },
+  {
+   "say": "Imagine a butterfly that gets tired of everything, and goes back to being a caterpillar.",
+   "show": [
+    "butterfly",
+    "bug"
    ]
   },
   {
-   "say": "Kangaroos hop on their strong back legs.",
+   "say": "In theory it can do this forever. In practice, something usually eats it first.",
    "show": [
-    "kangaroo",
-    "up arrow"
-   ]
+    "fish",
+    "person shrugging"
+   ],
+   "big": "IN THEORY"
   },
   {
-   "say": "They use their big tail to help them balance.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "kangaroo",
-    "balance scale"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

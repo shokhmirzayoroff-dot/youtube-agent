@@ -1,60 +1,73 @@
 {
  "date": "2027-02-20",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Trains Stay on the Track? 🚆 | Wonder Buddies #shorts",
- "description": "How do trains stay on the tracks? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Town Has a Population of One 🏚️ #shorts",
+ "description": "She was the mayor, the clerk, the bartender and the public.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how do trains work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "monowi",
+  "nebraska",
+  "places",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do trains stay on the tracks?",
+ "hook": "POPULATION: 1",
  "scenes": [
   {
-   "say": "Hi buddies! How do trains stay on the tracks?",
+   "say": "For years, one town in America had a population of one. She was also the mayor.",
    "show": [
-    "train"
+    "old woman",
+    "house"
    ]
   },
   {
-   "say": "Train wheels have a special lip on the inside edge.",
+   "say": "It is Monowi, in Nebraska. In the twenty ten census, the whole town was Elsie Eiler.",
    "show": [
-    "train",
-    "gear"
-   ]
-  },
-  {
-   "say": "The lip keeps the wheels sitting right on the rails.",
-   "show": [
-    "railway track",
-    "train"
-   ]
-  },
-  {
-   "say": "Many trains use electric motors to zoom along.",
-   "show": [
-    "high voltage",
-    "train"
-   ]
-  },
-  {
-   "say": "Some fast trains can go much faster than cars!",
-   "show": [
-    "train",
-    "dashing away"
+    "index pointing up",
+    "clipboard"
    ],
-   "big": "ZOOM!"
+   "big": "POPULATION: 1"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "She collected the taxes. From herself.",
    "show": [
-    "glowing star",
-    "red heart"
+    "money bag",
+    "old woman"
+   ],
+   "big": "THANKS, ME"
+  },
+  {
+   "say": "She ran the bar, so she needed a permit from the mayor. She asked herself, and she said yes.",
+   "show": [
+    "beer mug",
+    "writing hand"
+   ],
+   "big": "APPROVED"
+  },
+  {
+   "say": "She was also the clerk, the treasurer and the librarian. Meetings were quick.",
+   "show": [
+    "books",
+    "hourglass done"
+   ],
+   "big": "QUICK MEETING"
+  },
+  {
+   "say": "And there was never any trouble with the neighbours.",
+   "show": [
+    "houses",
+    "person shrugging"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

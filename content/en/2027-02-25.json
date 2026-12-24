@@ -1,60 +1,74 @@
 {
  "date": "2027-02-25",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does Your Tongue Taste? 👅 | Wonder Buddies #shorts",
- "description": "How does your tongue taste food? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Why Your Fingers Wrinkle in the Bath 🛁 #shorts",
+ "description": "It is not the water. It is your nerves, and they have a reason.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "taste for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "human body",
+  "skin",
+  "biology",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does your tongue taste food?",
+ "hook": "BATH FINGERS",
  "scenes": [
   {
-   "say": "Hi buddies! How does your tongue taste food?",
+   "say": "Your fingers do not wrinkle because they are full of water. Your body does it on purpose.",
    "show": [
-    "tongue"
+    "bathtub",
+    "hand with fingers splayed"
    ]
   },
   {
-   "say": "Your tongue is covered with thousands of tiny taste buds.",
+   "say": "Doctors noticed something odd. If the nerve in a finger is damaged, that finger stays smooth.",
    "show": [
-    "tongue",
-    "magnifying glass tilted left"
+    "health worker",
+    "index pointing up"
    ],
-   "big": "TASTE BUDS"
+   "big": "NO WRINKLES"
   },
   {
-   "say": "They can taste sweet, salty, sour, and bitter.",
+   "say": "So it is a signal. Tiny blood vessels shrink, and the skin folds in.",
    "show": [
-    "candy",
-    "lemon"
+    "droplet",
+    "down arrow"
+   ],
+   "big": "ON PURPOSE"
+  },
+  {
+   "say": "Why? In one test, people moved wet marbles. With wrinkled fingers, they were faster.",
+   "show": [
+    "blue circle",
+    "stopwatch"
+   ],
+   "big": "BETTER GRIP"
+  },
+  {
+   "say": "It may work like the pattern on a car tyre in the rain.",
+   "show": [
+    "wheel",
+    "cloud with rain"
    ]
   },
   {
-   "say": "Your nose helps too! That's why food tastes funny when you have a cold.",
+   "say": "So those are not old hands. Those are rain tyres.",
    "show": [
-    "nose",
-    "face with thermometer"
-   ]
+    "racing car",
+    "raised hand"
+   ],
+   "big": "RAIN TYRES"
   },
   {
-   "say": "What's your favorite taste?",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "tongue",
-    "thinking face"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

@@ -1,60 +1,73 @@
 {
  "date": "2027-02-27",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Microwave Heat Food? 🍲 | Wonder Buddies #shorts",
- "description": "How does a microwave heat food? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Mistake That Saved the Tower of Pisa 🏛️ #shorts",
+ "description": "Bad ground bent it. Bad ground also protects it.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how does a microwave work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "pisa",
+  "italy",
+  "engineering",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a microwave heat food?",
+ "hook": "LUCKY MISTAKE",
  "scenes": [
   {
-   "say": "Hi buddies! How does a microwave heat food?",
+   "say": "The Tower of Pisa leans because of a mistake. The same mistake helps to keep it standing.",
    "show": [
-    "pot of food"
+    "classical building",
+    "warning"
    ]
   },
   {
-   "say": "A microwave makes invisible waves inside the box.",
+   "say": "It began to lean in the twelfth century, when only a few floors were finished.",
    "show": [
-    "sparkles",
-    "pot of food"
-   ]
-  },
-  {
-   "say": "The waves make the tiny bits of water in food wiggle super fast.",
-   "show": [
-    "droplet",
-    "dashing away"
+    "construction worker",
+    "down-right arrow"
    ],
-   "big": "WIGGLE!"
+   "big": "OOPS"
   },
   {
-   "say": "All that wiggling makes heat, and your food gets warm!",
+   "say": "The ground on one side was too soft. Building stopped for almost a hundred years.",
    "show": [
-    "fire",
-    "pot of food"
+    "stop sign",
+    "calendar"
+   ],
+   "big": "100 YEAR BREAK"
+  },
+  {
+   "say": "Since then, at least four strong earthquakes have hit the area. The tower stayed up.",
+   "show": [
+    "shaking face",
+    "house"
+   ],
+   "big": "4 EARTHQUAKES"
+  },
+  {
+   "say": "In twenty eighteen, engineers explained why. In soft soil, the tower does not shake together with the ground.",
+   "show": [
+    "scientist",
+    "shield"
+   ],
+   "big": "SOFT SOIL"
+  },
+  {
+   "say": "So the ground that bent it also protects it. Never fix a mistake too quickly.",
+   "show": [
+    "light bulb",
+    "trophy"
    ]
   },
   {
-   "say": "Always ask a grown-up before using the microwave.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "thumbs up",
-    "red heart"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

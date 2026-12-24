@@ -1,60 +1,74 @@
 {
  "date": "2027-03-18",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "You Have More Than 600 Muscles! 💪 | Wonder Buddies #shorts",
- "description": "How many muscles do you have? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Fake Pill Works Even If You Know It's Fake 💊 #shorts",
+ "description": "The bottle said placebo. People still felt better.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "muscles for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "placebo",
+  "medicine",
+  "brain",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How many muscles do you have?",
+ "hook": "FAKE PILL",
  "scenes": [
   {
-   "say": "Hi buddies! How many muscles do you have?",
+   "say": "Doctors gave patients fake pills, and told them the pills were fake. Many still felt better.",
    "show": [
-    "flexed biceps"
+    "pill",
+    "face with raised eyebrow"
    ]
   },
   {
-   "say": "You have more than six hundred muscles in your body!",
+   "say": "It was a study in two thousand ten, with people who had stomach problems.",
    "show": [
-    "flexed biceps",
-    "person standing"
+    "health worker",
+    "clipboard"
    ],
-   "big": "600+"
+   "big": "REAL STUDY"
   },
   {
-   "say": "Muscles pull on your bones to help you move.",
+   "say": "The bottle really said placebo. There was no medicine inside, and everybody knew.",
    "show": [
-    "bone",
-    "person running"
-   ]
+    "label",
+    "pill"
+   ],
+   "big": "PLACEBO"
   },
   {
-   "say": "Your heart is a muscle too, and it never stops working.",
+   "say": "One group took the fake pills twice a day. The other group got no pills.",
    "show": [
-    "anatomical heart",
-    "flexed biceps"
-   ]
+    "pill",
+    "calendar"
+   ],
+   "big": "2x A DAY"
   },
   {
-   "say": "Even smiling uses muscles in your face. Let's smile!",
+   "say": "With fake pills, fifty nine percent said they felt enough relief. Without them, only thirty five.",
    "show": [
-    "smiling face with smiling eyes",
-    "sparkles"
-   ]
+    "bar chart",
+    "smiling face"
+   ],
+   "big": "59% vs 35%"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "It will not fix a broken leg. But your brain seems to like it when someone takes care of you.",
    "show": [
-    "glowing star",
+    "leg",
     "red heart"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

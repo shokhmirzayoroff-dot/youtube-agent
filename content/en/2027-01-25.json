@@ -1,60 +1,73 @@
 {
  "date": "2027-01-25",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Polar Bears Have Black Skin! 🐻‍❄️ | Wonder Buddies #shorts",
- "description": "Did you know polar bears have black skin? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Sea Otters Have a Pocket and a Favourite Rock 🦦 #shorts",
+ "description": "A built-in pocket, a personal hammer, and paws to hold while sleeping.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "polar bears for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "otter",
+  "ocean",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Did you know polar bears have black skin?",
+ "hook": "OTTER POCKETS",
  "scenes": [
   {
-   "say": "Hi buddies! Did you know polar bears have black skin?",
+   "say": "Sea otters have pockets. Real ones, made of loose skin, under their arms.",
    "show": [
-    "polar bear"
+    "otter",
+    "jeans"
    ]
   },
   {
-   "say": "Under all that fluffy fur, a polar bear's skin is black!",
+   "say": "They dive, collect snacks, and store them there on the way back up.",
    "show": [
-    "polar bear",
-    "black circle"
+    "crab",
+    "otter"
    ],
-   "big": "BLACK SKIN"
+   "big": "SNACK STORAGE"
   },
   {
-   "say": "Their fur isn't really white. Each hair is see-through, and it looks white in the light.",
+   "say": "Some of them also carry a rock. It is their tool for breaking shells.",
    "show": [
-    "polar bear",
-    "sparkles"
+    "rock",
+    "oyster"
+   ],
+   "big": "HAMMER TIME"
+  },
+  {
+   "say": "The otter floats on its back, puts the rock on its chest, and bangs a clam on it.",
+   "show": [
+    "hammer",
+    "spiral shell"
    ]
   },
   {
-   "say": "Polar bears are great swimmers and can swim for a long time.",
+   "say": "And if the rock is a good one, the otter may keep it and use it again.",
    "show": [
-    "polar bear",
-    "water wave"
-   ]
-  },
-  {
-   "say": "Their big paws work like snowshoes on the ice!",
-   "show": [
-    "polar bear",
-    "snowflake"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
+    "rock",
     "red heart"
+   ],
+   "big": "GOOD ROCK"
+  },
+  {
+   "say": "When they sleep, some have been seen holding paws, so nobody drifts away.",
+   "show": [
+    "zzz",
+    "handshake"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

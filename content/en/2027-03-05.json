@@ -1,60 +1,74 @@
 {
  "date": "2027-03-05",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "A Starfish Is Not a Fish! ⭐ | Wonder Buddies #shorts",
- "description": "Is a starfish really a fish? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Horse Who Could Do Maths. Sort Of. 🐴 #shorts",
+ "description": "Clever Hans fooled the experts without trying.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "sea stars for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "clever hans",
+  "horse",
+  "psychology",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Is a starfish really a fish?",
+ "hook": "MATHS HORSE",
  "scenes": [
   {
-   "say": "Hi buddies! Is a starfish really a fish?",
+   "say": "Around nineteen oh four, a horse in Berlin could do maths. He tapped the answers with his foot.",
    "show": [
-    "star"
+    "horse",
+    "input numbers"
    ]
   },
   {
-   "say": "No! Starfish are called sea stars, and they're not fish at all.",
+   "say": "Adding. Fractions. Dates. His name was Clever Hans, and experts found no trick.",
    "show": [
-    "star",
-    "cross mark"
+    "abacus",
+    "horse face"
    ],
-   "big": "NOT A FISH"
+   "big": "CLEVER HANS"
   },
   {
-   "say": "A sea star can grow back a lost arm!",
+   "say": "Then a scientist noticed something. When people did not know the answer themselves, neither did the horse.",
    "show": [
-    "star",
+    "scientist",
+    "thinking face"
+   ],
+   "big": "HMM..."
+  },
+  {
+   "say": "Hans was watching people. At the right number they relaxed a tiny bit. So he stopped tapping.",
+   "show": [
+    "eyes",
+    "horse"
+   ],
+   "big": "HE SAW IT"
+  },
+  {
+   "say": "Nobody knew they were doing it. Not even his owner.",
+   "show": [
+    "zipper-mouth face",
+    "man shrugging"
+   ]
+  },
+  {
+   "say": "So he could not do maths. He could read humans better than the experts. Still a very good horse.",
+   "show": [
+    "trophy",
+    "horse"
+   ],
+   "big": "GOOD HORSE"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
     "sparkles"
-   ]
-  },
-  {
-   "say": "It doesn't have a brain, but it has a tiny eye at the end of each arm.",
-   "show": [
-    "star",
-    "eye"
-   ]
-  },
-  {
-   "say": "Sea stars move using hundreds of tiny tube feet.",
-   "show": [
-    "star",
-    "water wave"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
    ]
   }
  ]

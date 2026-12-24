@@ -1,60 +1,74 @@
 {
  "date": "2027-01-30",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Rockets Fly to Space? 🚀 | Wonder Buddies #shorts",
- "description": "How do rockets fly to space? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "A Melted Snack Gave Us the Microwave 🍫 #shorts",
+ "description": "Percy Spencer, a warm pocket, and one exploding egg.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how do rockets work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "microwave",
+  "inventions",
+  "food",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do rockets fly to space?",
+ "hook": "WARM POCKET",
  "scenes": [
   {
-   "say": "Hi buddies! How do rockets fly to space?",
+   "say": "The microwave oven exists because a man had a snack in his pocket.",
    "show": [
-    "rocket"
+    "chocolate bar",
+    "jeans"
    ]
   },
   {
-   "say": "Rockets burn fuel to make lots of hot gas.",
+   "say": "In nineteen forty five, Percy Spencer was working next to a machine for radar.",
    "show": [
-    "rocket",
-    "fire"
-   ]
-  },
-  {
-   "say": "The gas blasts down out of the bottom super fast.",
-   "show": [
-    "fire",
-    "down arrow"
-   ]
-  },
-  {
-   "say": "Pushing gas down makes the rocket go up!",
-   "show": [
-    "rocket",
-    "up arrow"
+    "satellite antenna",
+    "man mechanic"
    ],
-   "big": "LIFTOFF!"
+   "big": "1945"
   },
   {
-   "say": "It's like letting go of a balloon. Air rushes out, and the balloon zooms away!",
+   "say": "Then he noticed something. The bar in his pocket had melted.",
    "show": [
-    "balloon",
-    "dashing away"
-   ]
+    "melting face",
+    "chocolate bar"
+   ],
+   "big": "MELTED"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Other people would have changed their trousers. He went to get popcorn.",
    "show": [
-    "glowing star",
-    "red heart"
+    "popcorn",
+    "light bulb"
+   ],
+   "big": "POPCORN!"
+  },
+  {
+   "say": "Next he tried an egg. The story says it exploded in a colleague's face.",
+   "show": [
+    "egg",
+    "collision"
+   ],
+   "big": "BOOM"
+  },
+  {
+   "say": "The first microwave oven was as tall as a man and weighed about three hundred and forty kilos. Perfect for soup.",
+   "show": [
+    "balance scale",
+    "bowl with spoon"
+   ],
+   "big": "340 KILOS"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

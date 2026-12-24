@@ -1,60 +1,73 @@
 {
  "date": "2027-03-13",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does an Elevator Go Up? 🛗 | Wonder Buddies #shorts",
- "description": "How does an elevator go up and down? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "In This Hotel You Sleep in Two Countries 🛏️ #shorts",
+ "description": "Head in Switzerland, feet in France.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how do elevators work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "hotel arbez",
+  "switzerland",
+  "france",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does an elevator go up and down?",
+ "hook": "2 COUNTRIES",
  "scenes": [
   {
-   "say": "Hi buddies! How does an elevator go up and down?",
+   "say": "In this hotel, your head can sleep in Switzerland while your feet are in France.",
    "show": [
-    "elevator"
+    "bed",
+    "crossed flags"
    ]
   },
   {
-   "say": "An elevator hangs from strong steel ropes.",
+   "say": "The border runs straight through the building, and through some of the beds.",
    "show": [
-    "up arrow",
-    "link"
-   ]
-  },
-  {
-   "say": "A motor at the top pulls the ropes to lift the elevator.",
-   "show": [
-    "gear",
-    "up arrow"
+    "hotel",
+    "left-right arrow"
    ],
-   "big": "UP WE GO!"
+   "big": "2 COUNTRIES"
   },
   {
-   "say": "A heavy weight on the other side helps balance it, so the motor works less.",
+   "say": "In the eighteen sixties, the two countries agreed to move the border.",
    "show": [
-    "balance scale",
-    "down arrow"
+    "scroll",
+    "handshake"
+   ],
+   "big": "NEW BORDER"
+  },
+  {
+   "say": "As the story goes, a local man heard about it, and quickly built a house exactly on the new line.",
+   "show": [
+    "construction worker",
+    "hammer"
+   ],
+   "big": "QUICK!"
+  },
+  {
+   "say": "He got a shop on one side, and a bar on the other. Later it became a hotel.",
+   "show": [
+    "convenience store",
+    "beer mug"
+   ],
+   "big": "CLEVER"
+  },
+  {
+   "say": "If you snore there, you snore internationally.",
+   "show": [
+    "zzz",
+    "globe with meridians"
    ]
   },
   {
-   "say": "Elevators have safety brakes to keep everyone safe!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "shield",
-    "thumbs up"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "bell",
+    "sparkles"
    ]
   }
  ]

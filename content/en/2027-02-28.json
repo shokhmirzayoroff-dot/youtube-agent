@@ -1,60 +1,75 @@
 {
  "date": "2027-02-28",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Is a Comet? ☄️ | Wonder Buddies #shorts",
- "description": "What is a comet? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "An Astronaut Smuggled a Sandwich Into Space 🥪 #shorts",
+ "description": "Gemini 3, 1965. Politicians held a meeting about it.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "comets for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "gemini 3",
+  "nasa",
+  "sandwich",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is a comet?",
+ "hook": "SECRET LUNCH",
  "scenes": [
   {
-   "say": "Hi buddies! What is a comet?",
+   "say": "In nineteen sixty five, an astronaut smuggled a sandwich into space.",
    "show": [
-    "comet"
+    "sandwich",
+    "rocket"
    ]
   },
   {
-   "say": "A comet is like a giant dirty snowball in space.",
+   "say": "On the menu was official space food. Mostly powder, cubes and tubes.",
    "show": [
-    "comet",
-    "snowflake"
+    "astronaut",
+    "lotion bottle"
    ],
-   "big": "SPACE SNOWBALL"
+   "big": "SPACE FOOD"
   },
   {
-   "say": "It's made of ice, dust, and rock.",
+   "say": "John Young had a better idea. He hid a corned beef sandwich in his spacesuit.",
    "show": [
-    "ice",
-    "rock"
-   ]
+    "sandwich",
+    "shushing face"
+   ],
+   "big": "HIDDEN"
   },
   {
-   "say": "When it gets close to the sun, it warms up and grows a long glowing tail.",
+   "say": "About two hours after launch, he took it out and offered it to his commander.",
    "show": [
-    "comet",
-    "sun"
-   ]
+    "sandwich",
+    "palm up hand"
+   ],
+   "big": "LUNCH?"
   },
   {
-   "say": "The tail always points away from the sun!",
+   "say": "It began to fall apart. Crumbs could float into the electronics, so they quickly put it away.",
    "show": [
-    "comet",
-    "right arrow"
-   ]
+    "bread",
+    "control knobs"
+   ],
+   "big": "CRUMBS!"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Politicians in Washington really discussed it in a meeting. The sandwich had been out for seconds.",
    "show": [
-    "glowing star",
-    "red heart"
+    "classical building",
+    "clipboard"
+   ],
+   "big": "REAL MEETING"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

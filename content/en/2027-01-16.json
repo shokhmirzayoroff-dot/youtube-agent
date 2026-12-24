@@ -1,60 +1,73 @@
 {
  "date": "2027-01-16",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Phones Carry Your Voice? 📱 | Wonder Buddies #shorts",
- "description": "How can phones carry your voice far away? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Land That No Country Wants 🏜️ #shorts",
+ "description": "Bir Tawil: two borders, two countries, zero interest.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how do phones work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "bir tawil",
+  "geography",
+  "africa",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can phones carry your voice far away?",
+ "hook": "FREE LAND",
  "scenes": [
   {
-   "say": "Hi buddies! How can phones carry your voice far away?",
+   "say": "There is a piece of land on Earth that no country wants.",
    "show": [
-    "mobile phone"
+    "world map",
+    "person shrugging"
    ]
   },
   {
-   "say": "When you talk, the phone turns your voice into a special signal.",
+   "say": "It is called Bir Tawil. About two thousand square kilometres of desert, between Egypt and Sudan.",
    "show": [
-    "speech balloon",
-    "mobile phone"
-   ]
-  },
-  {
-   "say": "The signal flies through the air as invisible radio waves.",
-   "show": [
-    "satellite antenna",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Towers pass the signal along to the other phone.",
-   "show": [
-    "satellite antenna",
-    "dashing away"
-   ]
-  },
-  {
-   "say": "The other phone turns it back into your voice. Hello!",
-   "show": [
-    "mobile phone",
-    "waving hand"
+    "desert",
+    "globe showing europe-africa"
    ],
-   "big": "HELLO!"
+   "big": "BIR TAWIL"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The British once drew two different borders there, and never cleaned it up.",
    "show": [
-    "glowing star",
-    "red heart"
+    "straight ruler",
+    "pencil"
+   ],
+   "big": "2 BORDERS"
+  },
+  {
+   "say": "Each country prefers the line that gives it a better area by the sea. That line hands Bir Tawil to the other one.",
+   "show": [
+    "beach with umbrella",
+    "left-right arrow"
+   ],
+   "big": "YOU TAKE IT"
+  },
+  {
+   "say": "So both of them say: not ours.",
+   "show": [
+    "man gesturing no",
+    "cross mark"
+   ],
+   "big": "NOT OURS"
+  },
+  {
+   "say": "In twenty fourteen, an American went there with a flag, so his daughter could be a princess. No country agreed.",
+   "show": [
+    "triangular flag",
+    "princess"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

@@ -1,60 +1,73 @@
 {
  "date": "2027-02-10",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Are All Deserts Hot? 🏜️ | Wonder Buddies #shorts",
- "description": "Are all deserts hot? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "He Won Olympic Gold by Being Last 🥇 #shorts",
+ "description": "Steven Bradbury's plan was simple: stay behind and wait.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "deserts for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "olympics",
+  "steven bradbury",
+  "sport",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Are all deserts hot?",
+ "hook": "LAST = FIRST",
  "scenes": [
   {
-   "say": "Hi buddies! Are all deserts hot?",
+   "say": "At the two thousand two Winter Olympics, Steven Bradbury was last. Seconds later he had won gold.",
    "show": [
-    "desert"
+    "ice skate",
+    "1st place medal"
    ]
   },
   {
-   "say": "A desert is a place that gets very, very little rain.",
+   "say": "He was a speed skater from Australia, a country not famous for ice.",
    "show": [
-    "desert",
-    "cloud"
-   ]
-  },
-  {
-   "say": "Many deserts are hot and sandy in the day, but they can get cold at night!",
-   "show": [
-    "sun",
-    "crescent moon"
-   ]
-  },
-  {
-   "say": "Some deserts are icy cold. Antarctica is the biggest desert of all!",
-   "show": [
-    "snowflake",
-    "penguin"
+    "kangaroo",
+    "ice"
    ],
-   "big": "ICY DESERT!"
+   "big": "AUSTRALIA"
   },
   {
-   "say": "Cactus plants store water to live in dry deserts.",
+   "say": "In the semi final, skaters in front of him crashed. So he reached the final.",
    "show": [
-    "cactus",
-    "droplet"
+    "collision",
+    "ice skate"
+   ],
+   "big": "LUCKY ONCE"
+  },
+  {
+   "say": "He knew the others were faster. His plan was to stay behind them, just in case.",
+   "show": [
+    "snail",
+    "light bulb"
+   ],
+   "big": "THE PLAN"
+  },
+  {
+   "say": "On the very last corner, all four skaters in front of him fell down.",
+   "show": [
+    "collision",
+    "face with open mouth"
+   ],
+   "big": "ALL FOUR"
+  },
+  {
+   "say": "He glided past with his arms in the air. In Australia, doing a Bradbury is now an expression.",
+   "show": [
+    "1st place medal",
+    "speech balloon"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

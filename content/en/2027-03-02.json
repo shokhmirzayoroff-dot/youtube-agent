@@ -1,60 +1,73 @@
 {
  "date": "2027-03-02",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do Balloons Float? 🎈 | Wonder Buddies #shorts",
- "description": "Why do some balloons float up? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "30,000 Pizzas Got Their Own Funeral 🍕 #shorts",
+ "description": "Michigan, 1973. The governor came. The pizza was innocent.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why do balloons float",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "pizza",
+  "michigan",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do some balloons float up?",
+ "hook": "PIZZA FUNERAL",
  "scenes": [
   {
-   "say": "Hi buddies! Why do some balloons float up?",
+   "say": "In nineteen seventy three, a man in Michigan held a funeral. For almost thirty thousand pizzas.",
    "show": [
-    "balloon"
+    "pizza",
+    "headstone"
    ]
   },
   {
-   "say": "Floating balloons are filled with a gas called helium.",
+   "say": "Mario Fabbrini made frozen pizza. Then he got a call. The mushrooms might be dangerous.",
    "show": [
-    "balloon",
-    "bubbles"
-   ]
-  },
-  {
-   "say": "Helium is lighter than the air around us.",
-   "show": [
-    "balloon",
-    "balance scale"
+    "telephone receiver",
+    "mushroom"
    ],
-   "big": "LIGHTER!"
+   "big": "BAD NEWS"
   },
   {
-   "say": "So the heavier air pushes the balloon up, up, up!",
+   "say": "Lab mice had eaten his pizza, and they did not survive.",
    "show": [
-    "balloon",
-    "up arrow"
+    "mouse",
+    "test tube"
    ]
   },
   {
-   "say": "Balloons you blow up with your mouth don't float, because your breath isn't lighter than air.",
+   "say": "So he dug a hole more than five metres deep, and trucks tipped in all the pizzas.",
    "show": [
-    "balloon",
+    "hole",
+    "delivery truck"
+   ],
+   "big": "29,188 PIZZAS"
+  },
+  {
+   "say": "The governor came. There were flowers. And afterwards everyone got fresh pizza.",
+   "show": [
+    "rose",
+    "pizza"
+   ],
+   "big": "FREE PIZZA"
+  },
+  {
+   "say": "Then came the news. The mice had been ill with something else. The pizza was fine.",
+   "show": [
+    "newspaper",
     "face with open mouth"
-   ]
+   ],
+   "big": "IT WAS FINE"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

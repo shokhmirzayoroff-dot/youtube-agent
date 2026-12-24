@@ -1,67 +1,74 @@
 {
  "date": "2027-02-07",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Are Shooting Stars? 🌠 | Wonder Buddies #shorts",
- "description": "What are shooting stars? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Lightning Hit This Moon Rocket Twice ⚡ #shorts",
+ "description": "Apollo 12, one strange command, and a switch.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "shooting stars for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "apollo 12",
+  "nasa",
+  "moon",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What are shooting stars?",
+ "hook": "HIT TWICE",
  "scenes": [
   {
-   "say": "Hi buddies! What are shooting stars?",
+   "say": "In nineteen sixty nine, a rocket to the Moon was hit by lightning. Twice. In the first minute.",
    "show": [
-    "shooting star"
+    "rocket",
+    "high voltage"
    ]
   },
   {
-   "say": "Shooting stars aren't really stars!",
+   "say": "It was Apollo twelve, with three astronauts on board.",
    "show": [
-    "shooting star",
-    "cross mark"
+    "astronaut",
+    "cloud with lightning and rain"
    ],
-   "big": "NOT STARS!"
+   "big": "APOLLO 12"
   },
   {
-   "say": "They're little space rocks zooming into our air.",
+   "say": "Warning lights came on everywhere, and the data on the ground turned into nonsense.",
    "show": [
-    "rock",
-    "dashing away"
+    "warning",
+    "desktop computer"
+   ],
+   "big": "ALL THE LIGHTS"
+  },
+  {
+   "say": "Then a young flight controller called John Aaron said: try S C E to aux.",
+   "show": [
+    "headphone",
+    "speaking head"
+   ],
+   "big": "SCE TO AUX"
+  },
+  {
+   "say": "Almost nobody knew what that meant. Luckily, one astronaut remembered the switch.",
+   "show": [
+    "red question mark",
+    "control knobs"
+   ],
+   "big": "THAT SWITCH"
+  },
+  {
+   "say": "It worked. They laughed all the way into orbit, and then they landed on the Moon.",
+   "show": [
+    "full moon",
+    "rolling on the floor laughing"
    ]
   },
   {
-   "say": "They go so fast that they heat up and glow.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "fire",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "Most are smaller than a pebble, and they burn up high in the sky.",
-   "show": [
-    "rock",
-    "magnifying glass tilted left"
-   ]
-  },
-  {
-   "say": "On some nights, called meteor showers, you can see lots of them. Make a wish!",
-   "show": [
-    "shooting star",
-    "crescent moon"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

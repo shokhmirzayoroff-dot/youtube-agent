@@ -1,60 +1,74 @@
 {
  "date": "2027-02-14",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Is a Black Hole? 🕳️ | Wonder Buddies #shorts",
- "description": "What is a black hole? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "A Love Letter Is Flying Through Space 💌 #shorts",
+ "description": "The Voyager golden record carries a heartbeat in love.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "black holes for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "voyager",
+  "valentines day",
+  "nasa",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is a black hole?",
+ "hook": "SPACE LOVE",
  "scenes": [
   {
-   "say": "Hi buddies! What is a black hole?",
+   "say": "Right now, the heartbeat of a woman in love is flying away from the Sun.",
    "show": [
-    "hole"
+    "beating heart",
+    "satellite"
    ]
   },
   {
-   "say": "A black hole is a place in space with super strong pull.",
+   "say": "In nineteen seventy seven, NASA put golden records on two spacecraft, as a message to aliens.",
    "show": [
-    "hole",
-    "magnet"
-   ]
-  },
-  {
-   "say": "Its pull is so strong that not even light can escape!",
-   "show": [
-    "light bulb",
-    "cross mark"
+    "optical disk",
+    "alien"
    ],
-   "big": "NO ESCAPE!"
+   "big": "GOLDEN RECORD"
   },
   {
-   "say": "That's why it looks black.",
+   "say": "Ann Druyan was looking for the music. The project was led by Carl Sagan.",
    "show": [
-    "black circle",
+    "musical notes",
+    "woman"
+   ]
+  },
+  {
+   "say": "One day they spoke on the phone about a song. By the end of the call, they had decided to get married.",
+   "show": [
+    "telephone receiver",
+    "ring"
+   ],
+   "big": "ONE CALL"
+  },
+  {
+   "say": "Days later, they recorded the sounds of her heart and brain for the record. She was thinking about love.",
+   "show": [
+    "brain",
+    "growing heart"
+   ],
+   "big": "IN LOVE"
+  },
+  {
+   "say": "It is the most distant love letter ever sent. Happy Valentine's Day.",
+   "show": [
+    "love letter",
     "milky way"
-   ]
+   ],
+   "big": "BILLIONS OF KM"
   },
   {
-   "say": "Don't worry! The closest black hole is very, very far from Earth.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "globe showing europe-africa",
-    "thumbs up"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

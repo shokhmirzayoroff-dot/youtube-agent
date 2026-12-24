@@ -1,60 +1,74 @@
 {
  "date": "2027-02-06",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Does a Compass Work? 🧭 | Wonder Buddies #shorts",
- "description": "How does a compass know where north is? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "An 11-Year-Old Invented This by Accident 🍡 #shorts",
+ "description": "One cup, one stick, one cold night.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "how does a compass work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "popsicle",
+  "inventions",
+  "food",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How does a compass know where north is?",
+ "hook": "FORGOTTEN CUP",
  "scenes": [
   {
-   "say": "Hi buddies! How does a compass know where north is?",
+   "say": "The ice pop was invented by a boy who forgot his drink outside.",
    "show": [
-    "compass"
+    "boy",
+    "cup with straw"
    ]
   },
   {
-   "say": "Our whole Earth is like a giant magnet!",
+   "say": "In nineteen oh five, Frank Epperson was eleven. He was mixing soda powder and water with a stick.",
    "show": [
-    "globe showing europe-africa",
-    "magnet"
+    "cup with straw",
+    "wood"
    ],
-   "big": "GIANT MAGNET"
+   "big": "AGE: 11"
   },
   {
-   "say": "A compass has a tiny magnet needle inside.",
+   "say": "He left the cup outside, and the night was very cold.",
    "show": [
-    "compass",
-    "magnet"
-   ]
+    "crescent moon",
+    "snowflake"
+   ],
+   "big": "OOPS"
   },
   {
-   "say": "The Earth's magnet pulls the needle, so it always points north.",
+   "say": "In the morning, the drink was frozen around the stick. So he did the scientific thing. He licked it.",
    "show": [
-    "compass",
-    "up arrow"
-   ]
+    "tongue",
+    "ice"
+   ],
+   "big": "SCIENCE!"
   },
   {
-   "say": "Explorers used compasses to find their way across seas and mountains.",
+   "say": "Then he waited eighteen years before he tried to sell it.",
    "show": [
-    "sailboat",
-    "mountain"
-   ]
+    "hourglass not done",
+    "calendar"
+   ],
+   "big": "18 YEARS"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "He wanted to call it the Epsicle. His children called it Pop's sicle. The children won.",
    "show": [
-    "glowing star",
-    "red heart"
+    "trophy",
+    "ice"
+   ],
+   "big": "POPSICLE"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

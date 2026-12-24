@@ -1,60 +1,74 @@
 {
  "date": "2027-03-20",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Batteries Work? 🔋 | Wonder Buddies #shorts",
- "description": "How do batteries make power? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The First Vending Machine Is 2,000 Years Old 🪙 #shorts",
+ "description": "It took coins and gave holy water.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "how do batteries work",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "vending machine",
+  "inventions",
+  "ancient history",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do batteries make power?",
+ "hook": "ANCIENT TECH",
  "scenes": [
   {
-   "say": "Hi buddies! How do batteries make power?",
+   "say": "The first vending machine is about two thousand years old. It sold holy water.",
    "show": [
-    "battery"
+    "coin",
+    "droplet"
    ]
   },
   {
-   "say": "A battery stores energy inside, like a tiny lunch box of power.",
+   "say": "It was described by Hero of Alexandria, an inventor in Egypt.",
    "show": [
-    "battery",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "When you connect it, the energy flows out as electricity.",
-   "show": [
-    "high voltage",
-    "battery"
-   ]
-  },
-  {
-   "say": "That's what makes toys, flashlights, and remotes work!",
-   "show": [
-    "teddy bear",
-    "flashlight"
+    "scroll",
+    "man beard"
    ],
-   "big": "POWER!"
+   "big": "HERO"
   },
   {
-   "say": "When it's empty, some batteries can be charged again.",
+   "say": "You dropped in a coin. It landed on a small plate, and pushed it down.",
    "show": [
-    "battery",
-    "repeat button"
+    "coin",
+    "down arrow"
+   ],
+   "big": "CLINK"
+  },
+  {
+   "say": "That opened a valve, and some water came out. When the coin slid off, it closed again.",
+   "show": [
+    "droplet",
+    "locked"
+   ],
+   "big": "CLEVER"
+  },
+  {
+   "say": "So nobody could take more holy water than they had paid for.",
+   "show": [
+    "detective",
+    "droplet"
+   ],
+   "big": "NO CHEATING"
+  },
+  {
+   "say": "He also described automatic temple doors, and a small steam engine. The world needed another seventeen centuries.",
+   "show": [
+    "door",
+    "hourglass done"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

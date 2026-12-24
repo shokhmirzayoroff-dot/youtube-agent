@@ -1,60 +1,74 @@
 {
  "date": "2027-02-18",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Your Lungs Work? 🫁 | Wonder Buddies #shorts",
- "description": "How do you breathe? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "You Glow in the Dark. Really. ✨ #shorts",
+ "description": "Scientists in Japan photographed it in 2009.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
  "tags": [
-  "lungs for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "science",
+  "human body",
+  "light",
+  "japan",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do you breathe?",
+ "hook": "YOU GLOW",
  "scenes": [
   {
-   "say": "Hi buddies! How do you breathe?",
+   "say": "You glow in the dark. Right now. It is just very, very weak.",
    "show": [
-    "lungs"
-   ]
-  },
-  {
-   "say": "When you breathe in, your lungs fill up with air, like two balloons.",
-   "show": [
-    "lungs",
-    "balloon"
-   ]
-  },
-  {
-   "say": "Your body takes oxygen from the air. It needs oxygen to work.",
-   "show": [
-    "lungs",
+    "person standing",
     "sparkles"
    ]
   },
   {
-   "say": "When you breathe out, you push out air your body doesn't need.",
+   "say": "In two thousand nine, scientists in Japan put people in a dark room with an extremely sensitive camera.",
    "show": [
-    "wind face",
-    "dashing away"
+    "camera",
+    "new moon"
+   ],
+   "big": "TOTAL DARKNESS"
+  },
+  {
+   "say": "The pictures showed light coming from their bodies.",
+   "show": [
+    "light bulb",
+    "person"
+   ],
+   "big": "REAL LIGHT"
+  },
+  {
+   "say": "It is about a thousand times weaker than anything your eyes can see.",
+   "show": [
+    "eyes",
+    "candle"
+   ],
+   "big": "1,000x WEAKER"
+  },
+  {
+   "say": "The face glows the most, and the glow was strongest at around four in the afternoon.",
+   "show": [
+    "four oclock",
+    "smiling face"
+   ],
+   "big": "4 PM"
+  },
+  {
+   "say": "So when you feel tired and dull at four o'clock, remember. Scientifically, that is when you shine.",
+   "show": [
+    "yawning face",
+    "glowing star"
    ]
   },
   {
-   "say": "Take a big breath in, and out. Great job!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "lungs",
-    "thumbs up"
-   ],
-   "big": "BREATHE!"
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

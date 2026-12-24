@@ -1,60 +1,73 @@
 {
  "date": "2027-03-09",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Get Goosebumps? 🥶 | Wonder Buddies #shorts",
- "description": "Why do we get goosebumps? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The CIA Tried to Turn a Cat Into a Spy 🐈 #shorts",
+ "description": "A real secret project with one obvious weak point.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "goosebumps for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "cia",
+  "cats",
+  "cold war",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we get goosebumps?",
+ "hook": "AGENT CAT",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we get goosebumps?",
+   "say": "In the nineteen sixties, the CIA tried to turn a cat into a spy.",
    "show": [
-    "cold face"
+    "cat",
+    "detective"
    ]
   },
   {
-   "say": "Each little hair on your skin has a tiny muscle.",
+   "say": "The idea was good. Nobody suspects a cat, so it could sit next to people and listen.",
    "show": [
-    "magnifying glass tilted left",
-    "flexed biceps"
-   ]
-  },
-  {
-   "say": "When you're cold, those muscles pull the hairs up.",
-   "show": [
-    "cold face",
-    "up arrow"
-   ]
-  },
-  {
-   "say": "That makes little bumps on your skin. Goosebumps!",
-   "show": [
-    "cold face",
-    "sparkles"
+    "cat",
+    "ear"
    ],
-   "big": "GOOSEBUMPS!"
+   "big": "PERFECT SPY"
   },
   {
-   "say": "You can also get them when you hear exciting music!",
+   "say": "They gave it a microphone and an antenna, and tried to train it to go where they wanted.",
    "show": [
-    "musical note",
-    "star-struck"
+    "microphone",
+    "satellite antenna"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The plan had one weak point. It was a cat.",
    "show": [
-    "glowing star",
-    "red heart"
+    "cat",
+    "person facepalming"
+   ],
+   "big": "IT'S A CAT"
+  },
+  {
+   "say": "After years of work, a secret report said that cats can indeed be trained to move short distances.",
+   "show": [
+    "file folder",
+    "paw prints"
+   ],
+   "big": "TOP SECRET"
+  },
+  {
+   "say": "But in real life, it said, this would not be practical. Any cat owner could have told them for free.",
+   "show": [
+    "cat with wry smile",
+    "money with wings"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

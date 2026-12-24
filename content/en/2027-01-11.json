@@ -1,60 +1,74 @@
 {
  "date": "2027-01-11",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Dolphins Sleep? 🐬 | Wonder Buddies #shorts",
- "description": "How do dolphins sleep in the ocean? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Frog Freezes Solid Every Winter 🐸 #shorts",
+ "description": "Heart off, breathing off. In spring it simply gets up again.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "dolphins for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "frog",
+  "winter",
+  "nature",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do dolphins sleep in the ocean?",
+ "hook": "FROZEN FROG",
  "scenes": [
   {
-   "say": "Hi buddies! How do dolphins sleep in the ocean?",
+   "say": "Every winter, this frog freezes solid. And every spring, it gets up and leaves.",
    "show": [
-    "dolphin"
+    "frog",
+    "ice"
    ]
   },
   {
-   "say": "Dolphins sleep with only half of their brain at a time!",
+   "say": "The wood frog lives in North America, as far north as Alaska.",
    "show": [
-    "dolphin",
-    "brain"
+    "evergreen tree",
+    "frog"
    ],
-   "big": "HALF ASLEEP"
+   "big": "WOOD FROG"
   },
   {
-   "say": "The other half stays awake, so they can swim up and breathe air.",
+   "say": "When the cold comes, it does not dig deep. It just lies down under some leaves.",
    "show": [
-    "dolphin",
-    "water wave"
+    "fallen leaf",
+    "frog"
    ]
   },
   {
-   "say": "Each dolphin has its own special whistle, a bit like a name.",
+   "say": "Ice fills its body. The heart stops. The breathing stops. It looks like the end.",
    "show": [
-    "dolphin",
-    "musical note"
-   ]
+    "snowflake",
+    "anatomical heart"
+   ],
+   "big": "HEART: OFF"
   },
   {
-   "say": "Dolphins use echoes to find fish, even in dark water!",
+   "say": "But its cells are packed with sugar, and that works like antifreeze.",
    "show": [
-    "dolphin",
-    "fish"
-   ]
+    "candy",
+    "shield"
+   ],
+   "big": "SUGAR TRICK"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "In spring it thaws, the heart starts again, and it hops off to find a girlfriend.",
    "show": [
-    "glowing star",
-    "red heart"
+    "sun",
+    "beating heart"
+   ],
+   "big": "HEART: ON"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

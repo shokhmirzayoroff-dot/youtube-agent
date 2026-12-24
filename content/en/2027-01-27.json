@@ -1,60 +1,73 @@
 {
  "date": "2027-01-27",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Does It Rain? 🌧️ | Wonder Buddies #shorts",
- "description": "Why does it rain? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Farmer Who Beat Professional Runners at 61 🥔 #shorts",
+ "description": "875 kilometres, one slow shuffle, and very little sleep.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "why does it rain",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "cliff young",
+  "running",
+  "australia",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why does it rain?",
+ "hook": "SLOW WINNER",
  "scenes": [
   {
-   "say": "Hi buddies! Why does it rain?",
+   "say": "In nineteen eighty three, a potato farmer aged sixty one entered one of the hardest races on Earth.",
    "show": [
-    "cloud with rain"
+    "farmer",
+    "potato"
    ]
   },
   {
-   "say": "Clouds are full of tiny drops of water.",
+   "say": "Eight hundred and seventy five kilometres, from Sydney to Melbourne, against professional runners.",
    "show": [
-    "cloud",
-    "droplet"
-   ]
-  },
-  {
-   "say": "The tiny drops bump into each other and join to make bigger drops.",
-   "show": [
-    "droplet",
-    "people hugging"
-   ]
-  },
-  {
-   "say": "When the drops get too heavy, they fall down as rain!",
-   "show": [
-    "cloud with rain",
-    "down arrow"
+    "running shoe",
+    "person running"
    ],
-   "big": "PLIP PLOP!"
+   "big": "875 KM"
   },
   {
-   "say": "The rain flows to rivers and oceans, and the water goes up again. It's the water cycle!",
+   "say": "Cliff Young said he had trained by chasing sheep around the farm. In rubber boots.",
    "show": [
-    "water wave",
-    "repeat button"
+    "ewe",
+    "hiking boot"
+   ],
+   "big": "SHEEP TRAINING"
+  },
+  {
+   "say": "On day one, everybody left him behind. He did not really run. He shuffled.",
+   "show": [
+    "snail",
+    "dashing away"
+   ],
+   "big": "THE SHUFFLE"
+  },
+  {
+   "say": "Then night came. The others slept for hours. He mostly kept going.",
+   "show": [
+    "zzz",
+    "crescent moon"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "He won by about ten hours, and beat the old record by almost two days.",
    "show": [
-    "glowing star",
-    "red heart"
+    "trophy",
+    "stopwatch"
+   ],
+   "big": "10 HOURS AHEAD"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

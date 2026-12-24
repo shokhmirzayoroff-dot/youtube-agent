@@ -1,60 +1,73 @@
 {
  "date": "2027-01-20",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Volcanoes Erupt? 🌋 | Wonder Buddies #shorts",
- "description": "How do volcanoes erupt? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "He Had the Hiccups for 68 Years 😮 #shorts",
+ "description": "It started with a pig in 1922. It ended in 1990.\n\nOne strange true story every day.\n\n#facts #facts #didyouknow #shorts",
  "tags": [
-  "volcanoes for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "hiccups",
+  "world record",
+  "records",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do volcanoes erupt?",
+ "hook": "68 YEARS",
  "scenes": [
   {
-   "say": "Hi buddies! How do volcanoes erupt?",
+   "say": "This man got the hiccups in nineteen twenty two. They stopped in nineteen ninety.",
    "show": [
-    "volcano"
+    "face with open mouth",
+    "calendar"
    ]
   },
   {
-   "say": "Deep under the ground, it's so hot that rocks melt. This is called magma.",
+   "say": "Charles Osborne was a farmer in America. It began while he was trying to weigh a pig.",
    "show": [
-    "fire",
-    "rock"
-   ]
-  },
-  {
-   "say": "Magma is lighter than the rocks around it, so it slowly pushes up.",
-   "show": [
-    "up arrow",
-    "volcano"
-   ]
-  },
-  {
-   "say": "When the pressure gets too big, the volcano erupts!",
-   "show": [
-    "volcano",
-    "collision"
+    "farmer",
+    "pig"
    ],
-   "big": "ERUPT!"
+   "big": "BLAME THE PIG"
   },
   {
-   "say": "When magma comes out of the ground, we call it lava.",
+   "say": "In the early years he hiccuped up to forty times a minute.",
    "show": [
-    "volcano",
-    "fire"
+    "stopwatch",
+    "shaking face"
+   ],
+   "big": "40 PER MINUTE"
+  },
+  {
+   "say": "Add it all up, and you get an estimated four hundred and thirty million hiccups.",
+   "show": [
+    "abacus",
+    "astonished face"
+   ],
+   "big": "430 MILLION"
+  },
+  {
+   "say": "He still worked, got married twice, and had eight children.",
+   "show": [
+    "wedding",
+    "baby"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Then, after sixty eight years, they simply stopped. Nobody knows why.",
    "show": [
-    "glowing star",
-    "red heart"
+    "person shrugging",
+    "bell with slash"
+   ],
+   "big": "SILENCE"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

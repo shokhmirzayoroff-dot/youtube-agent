@@ -4,7 +4,7 @@ word captions, sound effects and music. Everything is chosen from the script its
   python scripts/cartoon.py content/uz/2026-12-25.json out/        full video
   python scripts/cartoon.py content/uz/2026-12-25.json out/ --plan  voice + plan only (writes page data, no render)
 """
-import asyncio, base64, functools, hashlib, http.server, json, os, random, re, shutil, subprocess, sys, threading, time, urllib.parse, urllib.request
+import asyncio, base64, functools, hashlib, http.server, json, os, random, re, shutil, subprocess, sys, threading, time, urllib.parse, urllib.request, colorsys
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -114,7 +114,18 @@ def svg_uri(name):
             except Exception as e:
                 if k == 3: print("no picture", name, e, flush=True); return None
                 time.sleep(2 * k + 1)
-    return "data:image/svg+xml;base64," + base64.b64encode(f.read_bytes()).decode()
+    return "data:image/svg+xml;base64," + base64.b64encode(natural(f.read_text(encoding="utf8"), key).encode()).decode()
+
+RECOLOUR = {"bird": (28, .42, .82)}   # name: hue, saturation, lightness factor (the set draws it hot pink)
+def natural(svg, name):
+    """The Fluent set uses neon pinks and magentas. Turn them into natural reds and soft pinks (standing colour rule)."""
+    def fix(m):
+        h = m[1]; r, g, b = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]; H, L, S = colorsys.rgb_to_hls(r, g, b); H *= 360
+        if S < .5 or not 280 <= H <= 352: return m[0]
+        if name in RECOLOUR: H, S, L = RECOLOUR[name][0], RECOLOUR[name][1], L * RECOLOUR[name][2]
+        else: H, S = 356 + (H - 356) * .3, S * (.78 if L < .62 else .7)
+        return "#" + "".join(f"{round(v * 255):02X}" for v in colorsys.hls_to_rgb((H % 360) / 360, L, S))
+    return re.sub(r"#([0-9A-Fa-f]{6})\b", fix, svg)
 
 # ---------------------------------------------------------------- voice + plan
 def plan(script, work):

@@ -1,60 +1,74 @@
 {
  "date": "2027-01-13",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Where Does Wind Come From? 🌬️ | Wonder Buddies #shorts",
- "description": "Where does wind come from? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Poet Who Took a Bear to University 🐻 #shorts",
+ "description": "Dogs were not allowed. Nobody had written anything about bears.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "wind for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "lord byron",
+  "cambridge",
+  "bear",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Where does wind come from?",
+ "hook": "STUDENT BEAR",
  "scenes": [
   {
-   "say": "Hi buddies! Where does wind come from?",
+   "say": "Dogs were not allowed at his college in Cambridge. So the poet Lord Byron brought a bear.",
    "show": [
-    "wind face"
+    "bear",
+    "graduation cap"
    ]
   },
   {
-   "say": "The sun warms the ground, and the ground warms the air.",
+   "say": "It was eighteen oh seven. Byron loved his dog, but the rules were clear.",
    "show": [
-    "sun",
-    "fire"
-   ]
-  },
-  {
-   "say": "Warm air is light, so it rises up.",
-   "show": [
-    "up arrow",
-    "balloon"
-   ]
-  },
-  {
-   "say": "Cooler air rushes in to take its place.",
-   "show": [
-    "wind face",
-    "dashing away"
-   ]
-  },
-  {
-   "say": "That moving air is the wind!",
-   "show": [
-    "wind face",
-    "kite"
+    "dog",
+    "prohibited"
    ],
-   "big": "WHOOSH!"
+   "big": "NO DOGS"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The rules said nothing about bears.",
    "show": [
-    "glowing star",
-    "red heart"
+    "scroll",
+    "magnifying glass tilted left"
+   ],
+   "big": "BEARS: ?"
+  },
+  {
+   "say": "So he bought a tame one, and took it for walks.",
+   "show": [
+    "bear",
+    "footprints"
+   ],
+   "big": "GOOD BOY"
+  },
+  {
+   "say": "People asked what he was going to do with it. He said the bear should apply for a job at the college.",
+   "show": [
+    "bear",
+    "student"
+   ],
+   "big": "PROFESSOR BEAR"
+  },
+  {
+   "say": "Later in life he also kept monkeys, peacocks and a fox. The college got off lightly.",
+   "show": [
+    "monkey",
+    "peacock"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

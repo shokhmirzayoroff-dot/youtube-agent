@@ -1,60 +1,74 @@
 {
  "date": "2027-03-03",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Old Is a Tree? 🌳 | Wonder Buddies #shorts",
- "description": "How can we tell how old a tree is? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "An Olympic Champion Nobody Can Name 🚣 #shorts",
+ "description": "Paris, 1900. He won, joined the photo, and disappeared.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "trees for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "olympics",
+  "paris 1900",
+  "mystery",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How can we tell how old a tree is?",
+ "hook": "WHO IS HE?",
  "scenes": [
   {
-   "say": "Hi buddies! How can we tell how old a tree is?",
+   "say": "Somebody won at the Olympics, and then walked away. We still do not know who he was.",
    "show": [
-    "deciduous tree"
+    "1st place medal",
+    "red question mark"
    ]
   },
   {
-   "say": "Inside a tree trunk are circles called rings.",
+   "say": "Paris, nineteen hundred. Two Dutch rowers lost their first race. The man steering their boat was too heavy.",
    "show": [
-    "wood",
-    "magnifying glass tilted left"
-   ]
-  },
-  {
-   "say": "A tree grows one new ring every year.",
-   "show": [
-    "wood",
-    "calendar"
+    "man rowing boat",
+    "balance scale"
    ],
-   "big": "1 RING = 1 YEAR"
+   "big": "TOO HEAVY"
   },
   {
-   "say": "So if you count the rings, you know how old the tree is!",
+   "say": "So for the final they left him on land, and picked a small local boy.",
    "show": [
-    "wood",
-    "sparkles"
+    "boy",
+    "index pointing at the viewer"
+   ],
+   "big": "YOU THERE!"
+  },
+  {
+   "say": "They won.",
+   "show": [
+    "trophy",
+    "man rowing boat"
+   ],
+   "big": "THEY WON"
+  },
+  {
+   "say": "The boy stood in the photo with the winners, and then he disappeared.",
+   "show": [
+    "camera",
+    "dotted line face"
+   ],
+   "big": "GONE"
+  },
+  {
+   "say": "He may be the youngest Olympic champion ever. Some say eight, some say twelve. Nobody wrote down his name.",
+   "show": [
+    "birthday cake",
+    "person shrugging"
    ]
   },
   {
-   "say": "Trees give us fresh air, shade, and homes for birds.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "deciduous tree",
-    "bird"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

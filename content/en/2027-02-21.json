@@ -1,61 +1,75 @@
 {
  "date": "2027-02-21",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Do We Have Day and Night? 🌞🌙 | Wonder Buddies #shorts",
- "description": "Why do we have day and night? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Middle of Our Galaxy Tastes Like Raspberries 🌌 #shorts",
+ "description": "And it smells of rum. Please do not visit.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "day and night for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "galaxy",
+  "astronomy",
+  "chemistry",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why do we have day and night?",
+ "hook": "TASTY SPACE",
  "scenes": [
   {
-   "say": "Hi buddies! Why do we have day and night?",
+   "say": "Near the middle of our galaxy, there is a cloud that would taste a little like raspberries.",
    "show": [
-    "sun"
+    "milky way",
+    "tongue"
    ]
   },
   {
-   "say": "Our Earth spins around like a top.",
+   "say": "Astronomers were studying a giant cloud of gas and dust called Sagittarius B two.",
    "show": [
-    "globe showing americas",
-    "repeat button"
-   ]
-  },
-  {
-   "say": "When your side faces the sun, it's daytime!",
-   "show": [
-    "sun",
-    "sunrise"
+    "telescope",
+    "cloud"
    ],
-   "big": "DAY!"
+   "big": "GIANT CLOUD"
   },
   {
-   "say": "When your side turns away from the sun, it's night.",
+   "say": "In it they found a substance called ethyl formate.",
    "show": [
-    "crescent moon",
-    "star"
+    "test tube",
+    "scientist"
    ],
-   "big": "NIGHT!"
+   "big": "ETHYL FORMATE"
   },
   {
-   "say": "One full spin takes about twenty-four hours, one whole day!",
+   "say": "On Earth, it helps to give raspberries their flavour. It also smells like rum.",
    "show": [
-    "stopwatch",
-    "globe showing europe-africa"
-   ]
+    "cherries",
+    "tumbler glass"
+   ],
+   "big": "RUM + BERRIES"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The cloud holds a lot of alcohol too. Far more than all the drinks ever made on Earth.",
    "show": [
-    "glowing star",
-    "red heart"
+    "wine glass",
+    "milky way"
+   ],
+   "big": "SPACE BAR"
+  },
+  {
+   "say": "Before you pack: it is about twenty six thousand light years away, and it also contains poison.",
+   "show": [
+    "rocket",
+    "skull and crossbones"
+   ],
+   "big": "MAYBE NOT"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "bell",
+    "sparkles"
    ]
   }
  ]

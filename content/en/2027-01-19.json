@@ -1,60 +1,72 @@
 {
  "date": "2027-01-19",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Is Snow White? ❄️ | Wonder Buddies #shorts",
- "description": "Why is snow white? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Day It Rained Meat in Kentucky 🥩 #shorts",
+ "description": "1876, a clear blue sky, and two men who decided to taste it.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why is snow white",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "kentucky meat shower",
+  "weird",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why is snow white?",
+ "hook": "MEAT RAIN",
  "scenes": [
   {
-   "say": "Hi buddies! Why is snow white?",
+   "say": "In eighteen seventy six, it rained in Kentucky. It rained meat.",
    "show": [
-    "snowflake"
+    "cloud with rain",
+    "cut of meat"
    ]
   },
   {
-   "say": "Snow is made of tiny ice crystals with lots of little sides.",
+   "say": "A farmer's wife was making soap outside, under a clear sky, when fresh meat began to fall.",
    "show": [
-    "snowflake",
-    "magnifying glass tilted left"
-   ]
-  },
-  {
-   "say": "When sunlight hits them, the light bounces all around.",
-   "show": [
-    "sun",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "All the colors of light bounce back together, and that makes white!",
-   "show": [
-    "rainbow",
-    "white circle"
+    "soap",
+    "sun"
    ],
-   "big": "WHITE!"
+   "big": "CLEAR SKY"
   },
   {
-   "say": "Every snowflake has six sides!",
+   "say": "The pieces covered an area about as long as a football field.",
    "show": [
-    "snowflake"
+    "meat on bone",
+    "american football"
+   ]
+  },
+  {
+   "say": "Two men came to investigate. They did this by eating some. Their verdict: mutton, or maybe venison.",
+   "show": [
+    "fork and knife",
+    "ewe"
    ],
-   "big": "6 SIDES"
+   "big": "TASTE TEST"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Scientists looked at it too, and found pieces of lung, muscle and cartilage.",
    "show": [
-    "glowing star",
-    "red heart"
+    "microscope",
+    "scientist"
+   ]
+  },
+  {
+   "say": "The best theory is vultures. They sometimes throw up while flying. Now think about those two men again.",
+   "show": [
+    "eagle",
+    "nauseated face"
+   ],
+   "big": "OH NO"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

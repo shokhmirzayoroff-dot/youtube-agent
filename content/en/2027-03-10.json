@@ -1,60 +1,73 @@
 {
  "date": "2027-03-10",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Is Fog? 🌫️ | Wonder Buddies #shorts",
- "description": "What is fog? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "The Emperor of the United States 👑 #shorts",
+ "description": "He appointed himself in 1859. San Francisco simply played along.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "fog for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "emperor norton",
+  "san francisco",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What is fog?",
+ "hook": "THE EMPEROR",
  "scenes": [
   {
-   "say": "Hi buddies! What is fog?",
+   "say": "America once had an emperor. He appointed himself, and people simply played along.",
    "show": [
-    "fog"
+    "crown",
+    "statue of liberty"
    ]
   },
   {
-   "say": "Fog is a cloud that's down low, right near the ground!",
+   "say": "In eighteen fifty nine, Joshua Norton, who had lost his fortune, sent a letter to a San Francisco newspaper.",
    "show": [
-    "fog",
-    "cloud"
+    "envelope",
+    "newspaper"
    ],
-   "big": "GROUND CLOUD"
+   "big": "ONE LETTER"
   },
   {
-   "say": "It happens when the air near the ground gets cool and wet.",
+   "say": "It said that he was now Emperor of the United States. The paper printed it.",
    "show": [
-    "droplet",
-    "cold face"
+    "crown",
+    "rolled-up newspaper"
+   ],
+   "big": "I AM EMPEROR"
+  },
+  {
+   "say": "He walked around in a uniform and a hat with feathers. Police officers saluted him.",
+   "show": [
+    "saluting face",
+    "police officer"
    ]
   },
   {
-   "say": "The water in the air turns into tiny drops that float around.",
+   "say": "He printed his own money, and local restaurants accepted it.",
    "show": [
-    "droplet",
-    "sparkles"
-   ]
+    "dollar banknote",
+    "fork and knife with plate"
+   ],
+   "big": "OWN MONEY"
   },
   {
-   "say": "When the sun warms things up, the fog goes away.",
+   "say": "He also ordered a bridge across the bay. People laughed. Today there is one.",
    "show": [
-    "sun",
-    "fog"
-   ]
+    "bridge at night",
+    "trophy"
+   ],
+   "big": "HE WAS RIGHT"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]

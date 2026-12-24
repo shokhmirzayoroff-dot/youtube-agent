@@ -1,60 +1,72 @@
 {
  "date": "2027-01-26",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Why Does Bread Get Fluffy? 🍞 | Wonder Buddies #shorts",
- "description": "Why does bread get so soft and fluffy? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "London Smelled So Bad That Politicians Gave Up 🤢 #shorts",
+ "description": "The Great Stink of 1858, and the fastest decision in Parliament.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "why does bread rise",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "great stink",
+  "london",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "Why does bread get so soft and fluffy?",
+ "hook": "THE GREAT STINK",
  "scenes": [
   {
-   "say": "Hi buddies! Why does bread get so soft and fluffy?",
+   "say": "In eighteen fifty eight, London smelled so bad that the politicians wanted to leave.",
    "show": [
-    "bread"
+    "nose",
+    "classical building"
    ]
   },
   {
-   "say": "Bakers add tiny living helpers called yeast to the dough.",
+   "say": "The summer was very hot, and the toilets of the whole city ended up in one river.",
    "show": [
-    "bread",
-    "microscope"
-   ]
-  },
-  {
-   "say": "Yeast eats a little sugar and makes tiny gas bubbles.",
-   "show": [
-    "bubbles",
-    "candy"
-   ]
-  },
-  {
-   "say": "The bubbles puff up the dough, making it rise!",
-   "show": [
-    "bread",
-    "up arrow"
+    "toilet",
+    "water wave"
    ],
-   "big": "RISE!"
+   "big": "ONE RIVER"
   },
   {
-   "say": "When it bakes, the bubbles become the little holes in your bread.",
+   "say": "Parliament stands right next to that river.",
    "show": [
-    "bread",
-    "fire"
+    "classical building",
+    "face with peeking eye"
    ]
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "They soaked the curtains in chemicals to block the smell. It did not work.",
    "show": [
-    "glowing star",
-    "red heart"
+    "window",
+    "nauseated face"
+   ],
+   "big": "NICE TRY"
+  },
+  {
+   "say": "For years, sewers had been too expensive. Now a new law took eighteen days.",
+   "show": [
+    "money bag",
+    "calendar"
+   ],
+   "big": "18 DAYS"
+  },
+  {
+   "say": "London still uses those sewers today. Nothing fixes a problem like making politicians smell it.",
+   "show": [
+    "construction worker",
+    "trophy"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
    ]
   }
  ]

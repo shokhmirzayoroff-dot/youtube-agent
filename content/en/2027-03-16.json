@@ -1,60 +1,73 @@
 {
  "date": "2027-03-16",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "How Do Magnets Work? 🧲 | Wonder Buddies #shorts",
- "description": "How do magnets stick? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Carrots, Night Vision and a Very Good Lie 🥕 #shorts",
+ "description": "How a wartime cover story ended up on your plate.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
  "tags": [
-  "magnets for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "history",
+  "carrots",
+  "ww2",
+  "radar",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How do magnets stick?",
+ "hook": "CARROT LIE",
  "scenes": [
   {
-   "say": "Hi buddies! How do magnets stick?",
+   "say": "Carrots help you see in the dark? You can thank a cover story from World War Two.",
    "show": [
-    "magnet"
+    "carrot",
+    "eyes"
    ]
   },
   {
-   "say": "Magnets have an invisible pull called magnetism.",
+   "say": "In nineteen forty, British pilots suddenly became very good at finding German planes at night.",
    "show": [
-    "magnet",
-    "sparkles"
-   ]
-  },
-  {
-   "say": "They pull on things made of iron, like paper clips.",
-   "show": [
-    "magnet",
-    "paperclip"
-   ]
-  },
-  {
-   "say": "Every magnet has two ends, north and south.",
-   "show": [
-    "magnet",
-    "compass"
-   ]
-  },
-  {
-   "say": "Opposite ends pull together, and the same ends push apart!",
-   "show": [
-    "magnet",
-    "left-right arrow"
+    "airplane",
+    "crescent moon"
    ],
-   "big": "PULL & PUSH"
+   "big": "HOW?"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The real reason was a new radar, small enough to fit inside a plane. And it was secret.",
    "show": [
-    "glowing star",
-    "red heart"
+    "satellite antenna",
+    "shushing face"
+   ],
+   "big": "TOP SECRET"
+  },
+  {
+   "say": "So the newspapers wrote that the best pilots simply ate a lot of carrots.",
+   "show": [
+    "newspaper",
+    "carrot"
+   ],
+   "big": "JUST CARROTS"
+  },
+  {
+   "say": "People loved the story, and ate more carrots to see better in the dark streets.",
+   "show": [
+    "farmer",
+    "carrot"
+   ]
+  },
+  {
+   "say": "Your eyes do need the vitamin A in carrots. But no amount will turn you into a cat.",
+   "show": [
+    "glasses",
+    "cat"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
    ]
   }
  ]

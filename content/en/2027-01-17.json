@@ -1,60 +1,75 @@
 {
  "date": "2027-01-17",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "What Are Saturn's Rings Made Of? 🪐 | Wonder Buddies #shorts",
- "description": "What are Saturn's rings made of? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "NASA Lost a Spacecraft Because of Units 📏 #shorts",
+ "description": "Pounds, metric, and 125 million dollars.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
  "tags": [
-  "saturn for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "space",
+  "nasa",
+  "mars",
+  "maths",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "What are Saturn's rings made of?",
+ "hook": "WRONG UNITS",
  "scenes": [
   {
-   "say": "Hi buddies! What are Saturn's rings made of?",
+   "say": "In nineteen ninety nine, NASA lost a spacecraft, because two teams used different units.",
    "show": [
-    "ringed planet"
+    "satellite",
+    "straight ruler"
    ]
   },
   {
-   "say": "Saturn's rings are made of chunks of ice and rock.",
+   "say": "It was flying to Mars to study the weather. The trip took nine months.",
    "show": [
-    "ice",
-    "rock"
+    "rocket",
+    "red circle"
    ],
-   "big": "ICE & ROCK"
+   "big": "TO MARS!"
   },
   {
-   "say": "Some pieces are tiny like sand, and some are as big as a house!",
+   "say": "One team's software worked in pounds. The other team expected metric.",
    "show": [
-    "house",
-    "sparkles"
-   ]
+    "balance scale",
+    "cross mark"
+   ],
+   "big": "POUNDS?"
   },
   {
-   "say": "They all zoom around Saturn together.",
+   "say": "So every small correction on the way was a little bit wrong. Nobody caught it in time.",
    "show": [
-    "ringed planet",
-    "repeat button"
-   ]
+    "compass",
+    "worried face"
+   ],
+   "big": "A BIT WRONG"
   },
   {
-   "say": "Saturn is so light for its size that it would float in a giant bathtub!",
+   "say": "When it arrived, it came far too close to the planet, and was never heard from again.",
    "show": [
-    "bathtub",
-    "ringed planet"
-   ]
+    "red circle",
+    "bell with slash"
+   ],
+   "big": "SILENCE"
   },
   {
-   "say": "Now you know! Subscribe for a new wonder every day!",
+   "say": "The spacecraft cost a hundred and twenty five million dollars. A calculator costs five.",
    "show": [
-    "glowing star",
-    "red heart"
+    "money with wings",
+    "abacus"
+   ],
+   "big": "$125 MILLION"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
    ]
   }
  ]

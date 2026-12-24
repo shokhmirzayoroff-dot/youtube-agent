@@ -1,60 +1,74 @@
 {
  "date": "2027-02-22",
  "channel": "en",
- "voice": "en-US-AnaNeural",
- "rate": "+0%",
- "madeForKids": true,
- "title": "Snails Have Thousands of Teeth! 🐌 | Wonder Buddies #shorts",
- "description": "How many teeth does a snail have? Our curious buddy finds out!\n\nA new wonder every day. Subscribe and keep wondering! ✨\n\n#WonderBuddies #kidslearning #scienceforkids #shorts",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Rats Laugh When You Tickle Them 🐀 #shorts",
+ "description": "You just cannot hear it. Somebody tickled rats for science and found out.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
  "tags": [
-  "snails for kids",
-  "wonder buddies",
-  "science for kids",
-  "kids learning",
+  "animals",
+  "rats",
+  "science",
+  "laughter",
+  "facts",
+  "did you know",
+  "true stories",
   "shorts"
  ],
- "hook": "How many teeth does a snail have?",
+ "hook": "TICKLED RATS",
  "scenes": [
   {
-   "say": "Hi buddies! How many teeth does a snail have?",
+   "say": "Rats laugh when you tickle them. You just cannot hear it.",
    "show": [
-    "snail"
+    "rat",
+    "feather"
    ]
   },
   {
-   "say": "A snail has thousands of tiny teeth on its tongue!",
+   "say": "In the nineteen nineties, a brain scientist in Ohio started tickling rats. For science.",
    "show": [
-    "snail",
-    "tooth"
+    "scientist",
+    "rat"
    ],
-   "big": "THOUSANDS!"
+   "big": "REAL JOB"
   },
   {
-   "say": "Snails carry their homes on their backs.",
+   "say": "They made happy chirps, but the sound is far too high for human ears.",
    "show": [
-    "snail",
-    "house"
+    "musical note",
+    "ear"
+   ],
+   "big": "50 KILOHERTZ"
+  },
+  {
+   "say": "The rats liked it so much that they chased his hand and asked for more.",
+   "show": [
+    "rat",
+    "raised hand"
+   ],
+   "big": "MORE!"
+  },
+  {
+   "say": "Later, in Berlin, researchers taught rats to play hide and seek.",
+   "show": [
+    "rat",
+    "eyes"
+   ],
+   "big": "HIDE AND SEEK"
+  },
+  {
+   "say": "The prize was not food. It was more tickling. Some rats even jumped for joy.",
+   "show": [
+    "party popper",
+    "rat"
    ]
   },
   {
-   "say": "They make slippery slime that helps them glide along.",
+   "say": "Follow for one strange true story every day.",
    "show": [
-    "snail",
-    "droplet"
-   ]
-  },
-  {
-   "say": "When it's too dry, a snail hides inside its shell to rest.",
-   "show": [
-    "snail",
-    "sleeping face"
-   ]
-  },
-  {
-   "say": "Now you know! Subscribe for a new wonder every day!",
-   "show": [
-    "glowing star",
-    "red heart"
+    "star-struck",
+    "bell"
    ]
   }
  ]
