@@ -1,0 +1,39 @@
+{
+"cast": {
+"Narrator": "narrator",
+"Max": "boy",
+"Grandpa": "old_man",
+"Officer": "man",
+"Grandma": "old_woman"
+},
+"lines": [
+{
+"who": "Narrator",
+"text": "[deadpan] Grandpa bought a boat. We live four hundred miles from the sea."
+},
+{
+"who": "Max",
+"text": "[laughing hard] Ha-ha-ha! Grandpa, where are you going to park it?"
+},
+{
+"who": "Grandpa",
+"text": "[chuckling] In the bathtub, kid. We'll start small."
+},
+{
+"who": "Officer",
+"text": "[shouting angrily] Hey! You can't leave that ship on the highway!"
+},
+{
+"who": "Grandpa",
+"text": "[sobbing] But she's my dream... I waited forty years for her..."
+},
+{
+"who": "Grandma",
+"text": "[scolding] Forty years? You waited since Tuesday, Harold!"
+},
+{
+"who": "Max",
+"text": "[scared whisper] Grandpa... why is the boat moving?"
+}
+]
+}

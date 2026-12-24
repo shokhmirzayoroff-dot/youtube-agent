@@ -21,19 +21,24 @@ The first pair was approved on 2026-12-24.
 1. **Wednesday: write.** One story per channel, 4:30-6:00. Uzbek: comedy with characters (Afandi, So'roqbek, family life).
    English: one strange true story told deadpan; every stated fact checked on the web, sources noted in the `.md`.
    Never repeat a topic from the table above, from `content/topics.md` or from the daily scripts of the last month.
-2. **Voices: free, with emotion, no ElevenLabs** (user, 2026-12-24).
-   - Uzbek must sound like a native Uzbek (user, 2026-12-24: the first test "does not sound Uzbek"). Use the native voice Sardor, acted
-     phrase by phrase: `cd tts && python3 voice_sardor.py jobs.json`. Give every phrase its own rate, pitch, volume and pause; characters
-     (H narrator, A old man, D driver, S boy) differ by pitch and formants. `uz-UZ-MadinaNeural` only for women and girls.
-     Tried and rejected because they distort Uzbek sounds (letter errors 10-18 %, Sardor 0-3 % on the same lines): Navoiy TTS (CosyVoice2) and the
-     Uzbek fine-tune of Chatterbox, both also with native Uzbek reference clips.
-   - English: **Chatterbox Turbo** (MIT). `tts/vc/bin/python tts/voice_en.py jobs.json`; tags inside the text: [laugh] [gasp] [sigh]
-     [angry] [fear] [whispering] [sarcastic] [dramatic]... Use a tag only where the story asks for it. Every character keeps one
-     reference clip from `tts/ref/` for the whole film. The clips are synthetic (made with Kokoro, Apache-2.0); never use a recording
-     of a real person who has not agreed. About 3 s of work per second of speech on 4 cores: run it in the background.
-   - Check every line: `tts/v/bin/python tts/check.py jobs.json` (what the speech recogniser hears; it writes Uzbek in mixed alphabets, so
-     read the `??` lines yourself) and `tts/pitch.py`. Repeat a wrong line with another `seed`.
-   - If a model cannot be downloaded, use Kokoro for English. If a film really needs ElevenLabs, ask the user first and name the cost (AGENT.md).
+2. **Voices: Google Gemini, acted, one voice per character, no ElevenLabs** (user, 2026-12-24; both films).
+   - The user's rule: funny lines are really laughed, sad ones really sad, shouts really shouted; **every character has a voice of their
+     own that fits their age** (old character = older voice, child = young voice) and keeps it for the whole film. Boys and men get male
+     voices, girls and women female ones; So'roqbek and Max are `boy`.
+   - `cd tts && v/bin/python voice_google.py scene.json OUTDIR [take]`. `cast` gives each character a role (narrator, old_man, old_woman, man,
+     woman, young_man, boy, girl...; the list is `ROLE` in the file), `lines` are who + text. One request reads a whole scene (about two
+     minutes), so the characters react to each other; the tool cuts it into lines and keeps the loudness, so do not level the lines one by one.
+   - Start nearly every line with a strong acting tag of **one to three words**: `[laughing hard]`, `[sobbing]`, `[shouting angrily]`, `[scared whisper]`,
+     `[scolding]`, `[chuckling]`, `[screaming]`. Write the laugh too: "Ha-ha-ha!", "He-he-he!". Longer tags with commas and any instruction outside
+     a tag are sometimes read aloud (it happened in the English test). Two working scenes: `tts/examples/`.
+   - Free tier: users report about 10 requests a day and 3 a minute; the exact figure is on the Rate Limit page of the user's AI Studio. Requests are cached, a repeated run
+     costs nothing. Record on Wednesday so that Thursday is left for repeats. Never ask the user to turn on billing for this. The key is a network
+     secret of the environment "youtube-agent" (header `x-goog-api-key`); it is never in this repository.
+   - Check: the tool prints what was heard for every line. Read the `??` lines; a wrong, missing or added word means another take. Then `tts/pitch.py`.
+   - If Google refuses (limit, 429) also the next day: Uzbek with `voice_sardor.py` (native voice, acted phrase by phrase), English with Chatterbox Turbo
+     (`tts/vc/bin/python tts/voice_en.py jobs.json`, tags [laugh] [gasp] [sigh] [angry] [fear] [whispering], reference clips from `tts/ref/`, all synthetic; never a recording of a real person who has not agreed), and
+     say so to the user. Rejected because they distort Uzbek: Navoiy TTS and the Uzbek fine-tune of Chatterbox.
+     If a film really needs ElevenLabs, ask the user first and name the cost (AGENT.md).
 3. **Pictures.** Start from the sets of the first two films and the 18 daily places (`cartoon/src/dk_decor*.txt`), and add at least
    one new place per film. Every line has an action, every scene moves, no empty frame, natural colours, So'roqbek is not redesigned.
    Look at stills of every shot, fix, then render (`render_*.py` in chunks, `comp*.py`, `segs*.sh`).
