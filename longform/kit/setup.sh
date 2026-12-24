@@ -1,6 +1,8 @@
 #!/bin/bash
 # Rebuilds the long-film workspace from this repository alone:  bash longform/kit/setup.sh [folder]
-# Existing files in the workspace are kept (cp --update=none). Free voices: Kokoro (English), edge-tts (Uzbek).
+# Existing files in the workspace are kept (cp --update=none). Free voices: English with emotion = Chatterbox Turbo (tts/voice_en.py);
+# Uzbek = the native edge-tts voice acted phrase by phrase (tts/voice_sardor.py); plain English = Kokoro. NOVOICE=1 skips them.
+# About 10 GB of disk. huggingface.co and us.aws.cdn.hf.co must be allowed in the environment's network settings.
 set -e
 R=$(cd "$(dirname "$0")/../.." && pwd); W=${1:-/home/claude/nb}; L=$R/longform
 c() { cp -r --update=none "$@"; }
@@ -17,9 +19,16 @@ c $L/src/marathon/{audio_mix,audio_music,build,script}.py $L/src/marathon/{shots
 cd $W; [ -d node_modules/three ] || npm i three@0.170.0 postprocessing@6.39.6 esbuild@0.28.2 --silent
 python3 -c "import cv2,scipy,numpy,PIL,edge_tts" 2>/dev/null || pip install --break-system-packages -q opencv-python-headless scipy numpy pillow edge-tts
 if [ -z "$NOVOICE" ]; then
-  [ -x tts/v/bin/python ] || { python3 -m venv tts/v; tts/v/bin/pip install -q kokoro-onnx soundfile scipy; }
+  [ -x tts/v/bin/python ] || { python3 -m venv tts/v; tts/v/bin/pip install -q kokoro-onnx soundfile scipy sherpa-onnx; }
   B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1
   [ -s tts/kokoro.onnx ] || curl -fsSL -o tts/kokoro.onnx $B/kokoro-v1.0.onnx
   [ -s tts/voices.bin ] || curl -fsSL -o tts/voices.bin $B/voices-v1.0.bin
+  # speech recognition for the word check (tts/check.py)
+  if [ ! -d tts/omni ]; then mkdir -p tts/omni; N=sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12
+    curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$N.tar.bz2 | tar xj -C tts/omni; fi
+  # English with emotion
+  command -v uv >/dev/null || pip install --break-system-packages -q uv
+  [ -x tts/vc/bin/python ] || { uv venv -q --python 3.11 tts/vc; uv pip install -q --python tts/vc/bin/python -r tts/req_en.txt; }
+  bash tts/get_models.sh $W/tts/hf
 fi
 echo "workspace ready: $W   (serve it with: cd $W/out && python3 -m http.server 8766)"
