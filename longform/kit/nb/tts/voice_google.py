@@ -7,9 +7,10 @@ Requests are cached in cache/: a repeated run costs nothing; another [take] (2, 
 import sys,os,json,re,base64,hashlib,subprocess,glob,numpy as np,requests
 MODEL=os.environ.get('GTTS','gemini-3.8-flash-tts'); U=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"; SR=48000
 # role: voice, pitch factor (formants move with it, so the speaker gets younger or older). Boys and men only male voices, girls and women only female ones.
-ROLE={'narrator':('Charon',1),'old_man':('Algenib',.92),'old_man2':('Rasalgethi',.92),'old_woman':('Gacrux',1.08),'old_woman2':('Vindemiatrix',.95),
- 'man':('Fenrir',1),'man2':('Alnilam',.97),'man3':('Zubenelgenubi',1),'man4':('Orus',1),'young_man':('Achird',1.05),'young_man2':('Umbriel',1.05),
- 'woman':('Sulafat',1),'woman2':('Kore',1),'woman3':('Despina',.98),'young_woman':('Aoede',1.04),'boy':('Puck',1.28),'boy2':('Sadachbia',1.3),'girl':('Leda',1.16),'girl2':('Laomedeia',1.18)}
+# Never below 1: a lowered voice sounds strangely thick (user, 2026-12-24: the crying old man). Age comes from the voice and the acting tag.
+ROLE={'narrator':('Charon',1),'old_man':('Algenib',1),'old_man2':('Schedar',1),'old_woman':('Gacrux',1.08),'old_woman2':('Vindemiatrix',1),
+ 'man':('Fenrir',1),'man2':('Alnilam',1),'man3':('Zubenelgenubi',1),'man4':('Orus',1),'young_man':('Achird',1.05),'young_man2':('Umbriel',1.05),
+ 'woman':('Sulafat',1),'woman2':('Kore',1),'woman3':('Despina',1),'young_woman':('Aoede',1.04),'boy':('Puck',1.28),'boy2':('Sadachbia',1.3),'girl':('Leda',1.16),'girl2':('Laomedeia',1.18)}
 def request(lines,cast,out):
     names={w:f"S{i+1}" for i,w in enumerate(dict.fromkeys(l['who'] for l in lines))}
     b={"contents":[{"role":"user","parts":[{"text":l['text'],"speechMetadata":{"speaker":names[l['who']]}} for l in lines]}],"generationConfig":{"responseModalities":["AUDIO"],
@@ -21,6 +22,17 @@ def request(lines,cast,out):
     w=base64.b64decode(a[0]); raw=w[:4]!=b'RIFF'; print('request ok',d.get('usageMetadata',{}).get('candidatesTokenCount'),'audio tokens')
     subprocess.run(['ffmpeg','-v','error','-y']+(['-f','s16le','-ar','24000','-ac','1'] if raw else [])+['-i','-',out],input=w,check=True)
 def load(f,sr,af=None): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f]+(['-af',af] if af else [])+['-ar',str(sr),'-ac','1','-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
+def thick(y):
+    """share of the loud moments' energy below 350 Hz: about .5 is a natural voice, .7 sounds muffled and thick"""
+    n=2048; f=np.fft.rfftfreq(n,1/SR); W=[y[i:i+n]*np.hanning(n) for i in range(0,len(y)-n,960)]; g=np.sqrt(np.mean(y**2))
+    S=[np.abs(np.fft.rfft(w))**2 for w in W if np.sqrt(np.mean(w**2))>g*.25]
+    return float(np.mean([s[(f>60)&(f<350)].sum()/s[(f>60)&(f<7000)].sum() for s in S])) if S else 0
+def clear(y,goal=.52):
+    """take the thickness out of a line (crying and whispering close the voice): less bass, more presence, same loudness"""
+    a=b=thick(y); z=y; g=0
+    while b>goal and g<10:
+        g+=1; z=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f'highpass=f=80,bass=f=280:t=q:w=0.6:g={-g},equalizer=f=2800:t=q:w=0.8:g={g*.6:.1f}','-f','f32le','-'],input=y.astype(np.float32).tobytes(),capture_output=True).stdout,np.float32); b=thick(z)
+    z=z*np.sqrt(np.mean(y**2)/np.mean(z**2)); return z*min(1,.97/np.abs(z).max()),a,b
 def hear(x):
     """letters and the moment each one is heard; long audio is cut in pauses"""
     import sherpa_onnx
@@ -78,7 +90,7 @@ def main():
         if not os.path.exists(f): request(g,cast,f)
         for l,(a,b) in zip(g,split(load(f,16000),g)):
             p=ROLE[cast[l['who']]][1]; y=load(f,SR,f'atrim={a}:{b},asetpts=N/SR/TB'+(f',rubberband=pitch={p}:formant=shifted' if p!=1 else ''))
-            k=np.where(np.abs(y)>.008)[0]; y=y[max(0,k[0]-2400):k[-1]+6000]; y[:300]*=np.linspace(0,1,300); y[-2400:]*=np.linspace(1,0,2400)
+            k=np.where(np.abs(y)>.008)[0]; y=y[max(0,k[0]-2400):k[-1]+6000]; y,ta,tb=clear(y); print(f"   {len(out):03d} thickness {ta:.2f} -> {tb:.2f}"+('  still thick: record another take' if tb>.6 else '')); y[:300]*=np.linspace(0,1,300); y[-2400:]*=np.linspace(1,0,2400)
             o=f"{O}/{len(out):03d}.wav"; w=f"{O}/raw/{len(out):03d}.wav"; subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i',f,w])
             subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-',o],input=y.tobytes()); out.append(dict(out=o,raw=w,who=l['who'],text=l['text'])); X+=[y,np.zeros(int(.28*SR),np.float32)]
     json.dump(out,open(O+'/lines.json','w'),ensure_ascii=False,indent=1)

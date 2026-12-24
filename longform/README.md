@@ -31,7 +31,10 @@ The first pair was approved on 2026-12-24.
    - Start nearly every line with a strong acting tag of **one to three words**: `[laughing hard]`, `[sobbing]`, `[shouting angrily]`, `[scared whisper]`,
      `[scolding]`, `[chuckling]`, `[screaming]`. Write the laugh too: "Ha-ha-ha!", "He-he-he!". Longer tags with commas and any instruction outside
      a tag are sometimes read aloud (it happened in the English test). Two working scenes: `tts/examples/`.
-   - Free tier: users report about 10 requests a day and 3 a minute; the exact figure is on the Rate Limit page of the user's AI Studio. Requests are cached, a repeated run
+   - No strangely thick voice (user, 2026-12-24, about the crying old man in both tests). Never lower a voice to make it older. The tool measures the
+     thickness of every line and clears it (about 0.5 is natural); `still thick` means another take. Crying and whispering lines need it most.
+   - One language per scene file: English lines in the same request spoil the Uzbek pronunciation (letter errors 26-90 % instead of 2-10 %).
+   - Free tier: 10 requests a day for this model (Google's own message), new ones from 08:00 UTC = 13:00 Tashkent. Requests are cached, a repeated run
      costs nothing. Record on Wednesday so that Thursday is left for repeats. Never ask the user to turn on billing for this. The key is a network
      secret of the environment "youtube-agent" (header `x-goog-api-key`); it is never in this repository.
    - Check: the tool prints what was heard for every line. Read the `??` lines; a wrong, missing or added word means another take. Then `tts/pitch.py`.
