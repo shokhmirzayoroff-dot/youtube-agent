@@ -28,7 +28,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 100   # the 3D cartoon takes 25-50 minutes; the old template is the fallback
+    timeout-minutes: 150   # the 3D cartoon takes 25-70 minutes; the old template is the fallback
     strategy:
       fail-fast: false
       matrix:

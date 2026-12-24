@@ -8,7 +8,7 @@ import datetime, json, os, signal, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LIMIT = int(os.environ.get("CARTOON_LIMIT_MIN", "65"))   # minutes; GitHub needs about 0.8 minutes per second of video
+LIMIT = int(os.environ.get("CARTOON_LIMIT_MIN", "110"))   # minutes; GitHub needs 0.8 to 1.7 minutes per second of video, depending on the machine it gives
 PUBLISH_UTC = 13                                          # 18:00 Tashkent
 
 
