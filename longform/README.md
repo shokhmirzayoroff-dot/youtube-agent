@@ -31,6 +31,8 @@ The first pair was approved on 2026-12-24.
    - Start nearly every line with a strong acting tag of **one to three words**: `[laughing hard]`, `[sobbing]`, `[shouting angrily]`, `[scared whisper]`,
      `[scolding]`, `[chuckling]`, `[screaming]`. Write the laugh too: "Ha-ha-ha!", "He-he-he!". Longer tags with commas and any instruction outside
      a tag are sometimes read aloud (it happened in the English test). Two working scenes: `tts/examples/`.
+   - **Approved by the user on 2026-12-24** ("Yaxshi chiqdi"): the voices of `tts/examples/` with the thickness clearing. Keep these roles for the same
+     characters in every film: narrator = narrator, So'roqbek and Max = boy, Afandi and grandpas = old_man, grandmothers = old_woman, Lola = girl.
    - No strangely thick voice (user, 2026-12-24, about the crying old man in both tests). Never lower a voice to make it older. The tool measures the
      thickness of every line and clears it (about 0.5 is natural); `still thick` means another take. Crying and whispering lines need it most.
    - One language per scene file: English lines in the same request spoil the Uzbek pronunciation (letter errors 26-90 % instead of 2-10 %).
