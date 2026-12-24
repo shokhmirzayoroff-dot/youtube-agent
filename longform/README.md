@@ -3,10 +3,10 @@
 Two per channel were requested on 2026-12-23. The scripts and storyboards were approved the same day ("Boshla").
 Every finished video is shown to the user first and is uploaded only after they approve it.
 
-| Video | Channel | State (2026-12-23) |
+| Video | Channel | State (2026-12-24) |
 |---|---|---|
-| `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | finished, sent to the user, waiting for approval |
-| `en-01-worst-race-ever-run` | English channel | finished, sent to the user, waiting for approval |
+| `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | approved; uploaded as https://www.youtube.com/watch?v=8KsnmeVrrlw, public from 2026-12-24 20:00 Tashkent; cover not set (YouTube answered 403) |
+| `en-01-worst-race-ever-run` | English channel | approved; uploaded as https://www.youtube.com/watch?v=DHWzx0nzVXE, public from 2026-12-24 20:00 Tashkent; cover set |
 | Uzbek 2: the small wedding that grew to 500 guests | Qiziqarli Dunyo | idea only |
 | English 2: Victor Lustig, the man who sold the Eiffel Tower | English channel | idea only, facts not checked yet |
 
