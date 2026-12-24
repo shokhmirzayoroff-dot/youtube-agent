@@ -1,0 +1,32 @@
+name: Cartoon test build
+
+# Builds one cartoon Short and keeps it as a file. Never uploads anything to YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Script, e.g. content/uz/2026-12-25.json"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy scipy requests playwright
+          python -m playwright install --with-deps chromium
+      - name: Build
+        env:
+          FILE: ${{ github.event.inputs.file }}
+        run: python scripts/cartoon.py "$FILE" out
+      - uses: actions/upload-artifact@v5
+        with: { name: cartoon, path: "out/*.mp4", retention-days: 5 }

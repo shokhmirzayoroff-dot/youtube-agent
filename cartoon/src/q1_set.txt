@@ -1,0 +1,114 @@
+
+// ======================================================================
+// "Javobsiz qo'ng'iroq" sets: office (x=8000), choyxona (x=9000),
+// seasons for the mother's courtyard, phone props
+// ======================================================================
+W.PRETTY.ona = { hair: "scarf", scarf: "#f2ede2", hairCol: "#2a1a12", skin: "#ecc19b", top: "#7a3a4a", skirt: "#4a3a52", band: "#c9a06a" };
+W.PRETTY.ofw = { hair: "long", hairCol: "#2a1a12", skin: "#f3cba5", top: "#f2ede2", skirt: "#2e3442", clip: "#e8c46a" };
+W.PRETTY.ofm = { man: 1, hair: "short", hairCol: "#1a1210", skin: "#d8a47a", top: "#3f6f9a", pants: "#2e3442" };
+W.PRETTY.fr1 = { man: 1, hair: "short", hairCol: "#1a1210", skin: "#e2b088", top: "#c84a3a", pants: "#2e3442" };
+W.PRETTY.fr2 = { man: 1, hair: "doppi", hairCol: "#222", skin: "#c99168", top: "#2f7a5a", pants: "#2e3442", mustache: "#2a1a12" };
+const PO = (x: number, y: number, z: number) => [x + 8000, y, z] as [number, number, number];
+const PC = (x: number, y: number, z: number) => [x + 9000, y, z] as [number, number, number];
+// ---- phone screen (dynamic) ----
+type PhoneCv = { cv: HTMLCanvasElement; tex: THREE.CanvasTexture; key: string };
+function mkPhoneCv(): PhoneCv { const cv = document.createElement("canvas"); cv.width = 180; cv.height = 360; const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; return { cv, tex, key: "" }; }
+function drawPhone(p: PhoneCv, mode: string, name: string, pulse = 0) { const key = mode + name + Math.round(pulse * 4); if (p.key === key) return; p.key = key; const g = p.cv.getContext("2d")!;
+  if (mode === "off") { g.fillStyle = "#06070c"; g.fillRect(0, 0, 180, 360); p.tex.needsUpdate = true; return; }
+  const gr = g.createLinearGradient(0, 0, 0, 360); gr.addColorStop(0, mode === "ring" ? "#1f4a3a" : "#1a2a4a"); gr.addColorStop(1, "#0a0f1c"); g.fillStyle = gr; g.fillRect(0, 0, 180, 360);
+  g.fillStyle = "#fff"; g.textAlign = "center"; g.font = "700 15px Arial"; g.fillText(mode === "ring" ? "qo‘ng‘iroq qilmoqda" : "", 90, 52);
+  g.fillStyle = "#e8c4a8"; g.beginPath(); g.arc(90, 120, 40 + pulse * 6, 0, 7); g.fill(); g.fillStyle = "#c08a72"; g.beginPath(); g.arc(90, 112, 40, Math.PI * 1.05, Math.PI * 1.95); g.fill();
+  g.fillStyle = "#fff"; g.font = "900 26px Arial"; g.fillText(name, 90, 200); g.fillStyle = "#ff5a7a"; g.font = "900 22px Arial"; g.fillText("♥", 90, 228);
+  if (mode === "ring") { g.fillStyle = "#e8402e"; g.beginPath(); g.arc(46, 300, 22, 0, 7); g.fill(); g.fillStyle = "#2fbf5a"; g.beginPath(); g.arc(134, 300, 22, 0, 7); g.fill(); }
+  p.tex.needsUpdate = true; }
+function mkPhone(parent: THREE.Object3D): { g: THREE.Group; scr: PhoneCv } { const g = new THREE.Group(); const b = new Batch(); box(b, col("phB", "#15161c"), -0.04, 0, -0.08, 0.04, 0.009, 0.08); b.build(g); const scr = mkPhoneCv(); const m = new THREE.Mesh(new THREE.PlaneGeometry(0.072, 0.148).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: scr.tex })); m.position.y = 0.0095; m.layers.set(NOINK); g.add(m); parent.add(g); drawPhone(scr, "off", ""); return { g, scr }; }
+
+// ======================================================================
+// OFFICE (local, group at x=8000) — open-plan office, big windows
+// ======================================================================
+const OFZ = new THREE.Group(); OFZ.position.set(8000, 0, 0); scene.add(OFZ);
+const winWinter = ctex("winWinter", 512, 320, (g, r) => { const gr = g.createLinearGradient(0, 0, 0, 320); gr.addColorStop(0, "#c8d4e4"); gr.addColorStop(1, "#e8eef4"); g.fillStyle = gr; g.fillRect(0, 0, 512, 320);
+  for (let i = 0; i < 18; i++) { const x = i * 30 - 10 + r() * 10, h = 90 + r() * 140, w = 26 + r() * 26; g.fillStyle = ["#9aa4b4", "#a8b0bc", "#8a94a4"][i % 3]; g.fillRect(x, 320 - h, w, h); g.fillStyle = "#f8fbff"; g.fillRect(x - 2, 320 - h - 4, w + 4, 6); g.fillStyle = "rgba(255,240,210,0.5)"; for (let yy = 320 - h + 8; yy < 312; yy += 14) for (let xx = x + 4; xx < x + w - 6; xx += 9) if (r() > 0.5) g.fillRect(xx, yy, 5, 7); }
+  for (let i = 0; i < 300; i++) { g.fillStyle = "rgba(255,255,255,0.8)"; g.beginPath(); g.arc(r() * 512, r() * 320, 1 + r() * 2, 0, 7); g.fill(); } });
+const OFWIN: THREE.Mesh[] = []; const DESKPH = { g: new THREE.Group(), scr: mkPhoneCv() };
+{ const b = new Batch(); const r = rng(81);
+  const carpet = ctex("carpet", 256, 256, (g, rr) => { g.fillStyle = "#5a6478"; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 2500; i++) { g.fillStyle = rr() > 0.5 ? "rgba(255,255,255,0.05)" : "rgba(0,0,0,0.06)"; g.fillRect(rr() * 256, rr() * 256, 2, 2); } g.strokeStyle = "rgba(0,0,0,0.15)"; g.lineWidth = 2; g.strokeRect(0, 0, 256, 256); });
+  b.add(new THREE.PlaneGeometry(18, 14).rotateX(-Math.PI / 2).translate(0, 0, 0), tl("carpet", rep(carpet, 9, 7)));
+  b.add(new THREE.PlaneGeometry(18, 14).rotateX(Math.PI / 2).translate(0, 3.2, 0), col("ofCeil", "#f2f0ec"));
+  for (let i = -3; i <= 3; i++) for (const z of [-4, -1, 2, 5]) box(b, emis("#ffffff", 1.2), i * 2.4 - 0.6, 3.18, z - 0.3, i * 2.4 + 0.6, 3.2, z + 0.3);
+  // back wall = full glass with the city
+  box(b, col("ofWl", "#e8e4dc"), -9, 0, -6.1, 9, 0.5, -6.0); box(b, col("ofWl", "#e8e4dc"), -9, 2.95, -6.1, 9, 3.2, -6.0);
+  for (let k = -4; k <= 4; k++) box(b, col("mull", "#3a3e48"), k * 2.2 - 0.05, 0.5, -6.05, k * 2.2 + 0.05, 2.95, -5.95);
+  const wl = tl("ofSide", rep(plaster("ofSide", "#e8e4dc"), 2, 1)); box(b, wl, -9.1, 0, -6, -9, 3.2, 7); box(b, wl, 9, 0, -6, 9.1, 3.2, 7);
+  b.add(new THREE.PlaneGeometry(4.0, 1.6).rotateY(Math.PI / 2).translate(-8.98, 1.7, -2.0), sgnO("wb", 4, 1.6, (g) => { g.fillStyle = "#fbfbfa"; g.fillRect(0, 0, 512, 205); g.strokeStyle = "#2a6ad8"; g.lineWidth = 4; g.beginPath(); g.moveTo(30, 170); g.lineTo(120, 120); g.lineTo(200, 140); g.lineTo(300, 60); g.lineTo(420, 40); g.stroke(); g.fillStyle = "#2a2a30"; g.font = "700 22px Arial"; g.fillText("REJA: Q4", 30, 34); for (let k = 0; k < 6; k++) { g.fillStyle = ["#ffe24a", "#7ae0a0", "#ff9ab0"][k % 3]; g.fillRect(330 + (k % 3) * 56, 100 + Math.floor(k / 3) * 52, 46, 42); } }));
+  b.add(new THREE.PlaneGeometry(1.0, 1.4).rotateY(-Math.PI / 2).translate(8.98, 1.8, 1.0), sgnO("dl", 1, 1.4, (g) => { g.fillStyle = "#d8302a"; g.fillRect(0, 0, 128, 180); g.fillStyle = "#fff"; g.font = "900 24px Arial Black"; g.textAlign = "center"; g.fillText("DEADLINE", 64, 70); g.font = "900 30px Arial Black"; g.fillText("BUGUN!", 64, 120); }));
+  // desks: 3 rows x 4 with monitors, keyboards, mugs, papers, small plants, chairs
+  const deskTop = tl("dkT", rep(wood("dkT", "#e8dcc4"), 1, 1));
+  for (const z of [-3.6, -0.6, 2.4]) for (const x of [-6, -2, 2, 6]) { box(b, deskTop, x - 1.5, 0.72, z - 0.45, x + 1.5, 0.76, z + 0.45); for (const dx of [-1.45, 1.4]) box(b, col("dkL", "#3a3e48"), x + dx, 0, z - 0.4, x + dx + 0.05, 0.72, z + 0.4); box(b, col("dkScr", "#c8ccd4"), x - 1.5, 0.76, z - 0.47, x + 1.5, 1.15, z - 0.43);
+    for (const s of [-0.75, 0.75]) { const mx = x + s; box(b, col("mon", "#15161c"), mx - 0.32, 0.92, z - 0.35, mx + 0.32, 1.3, z - 0.31); cyl(b, col("monS", "#2a2a30"), mx, 0.76, z - 0.33, 0.03, 0.17); b.add(new THREE.PlaneGeometry(0.6, 0.34).translate(mx, 1.11, z - 0.305), unlit("scr" + ((Math.abs(x) + z + s) % 3 | 0), monT(((x * 7 + z * 3 + s * 5) % 3 + 3) % 3)));
+      box(b, col("kb", "#e8e8ec"), mx - 0.22, 0.76, z - 0.12, mx + 0.22, 0.78, z + 0.02); if (r() > 0.4) { cyl(b, col("mug" + (r() > 0.5 ? 1 : 0), r() > 0.5 ? "#c84a3a" : "#f2f2f2"), mx + 0.36, 0.76, z + 0.05, 0.04, 0.1); } if (r() > 0.5) for (let p = 0; p < 3; p++) box(b, col("pap", "#f8f6ee"), mx - 0.5 + p * 0.01, 0.76 + p * 0.004, z + 0.08, mx - 0.29 + p * 0.01, 0.763 + p * 0.004, z + 0.36);
+      if (r() > 0.6) { cyl(b, col("pot", "#c86a3a"), mx - 0.42, 0.76, z - 0.2, 0.06, 0.1); for (let k = 0; k < 4; k++) sph(b, col("lf" + (k % 3), ["#4f7a3a", "#6a8a42", "#3f6a32"][k % 3]), mx - 0.42 + Math.cos(k * 2) * 0.05, 0.92 + k * 0.03, z - 0.2 + Math.sin(k * 2) * 0.05, 0.06); }
+      const cz = z + 0.75; const hero = Math.abs(mx - 1.25) < 0.01 && Math.abs(z + 0.6) < 0.01; box(b, col("chair", "#2a2e3a"), mx - 0.25, 0.44, cz - 0.22, mx + 0.25, 0.5, cz + 0.22); if (!hero) box(b, col("chair", "#2a2e3a"), mx - 0.24, 0.5, cz + 0.18, mx + 0.24, 1.05, cz + 0.24); cyl(b, col("chP", "#4a4e58"), mx, 0.08, cz, 0.03, 0.36); for (let k = 0; k < 5; k++) { const a = k * 1.256; box(b, col("chP", "#4a4e58"), mx + Math.cos(a) * 0.05 - 0.02, 0.04, cz + Math.sin(a) * 0.05 - 0.02, mx + Math.cos(a) * 0.25 + 0.02, 0.08, cz + Math.sin(a) * 0.25 + 0.02); } } }
+  // water cooler, printer, plants, wall clock, coat stand
+  cyl(b, col("wc", "#e8ecf0"), 8.3, 0, -5.2, 0.2, 1.0); cyl(b, glassM("wcb", "#9ad6ff", 0.6), 8.3, 1.0, -5.2, 0.16, 0.45);
+  box(b, col("prn", "#e8e8ec"), -8.6, 0, 4.5, -7.8, 0.9, 5.3); box(b, col("prnT", "#2a2a30"), -8.55, 0.9, 4.6, -7.85, 1.0, 5.2);
+  for (const [x, z] of [[-8.4, -5.4], [8.4, 5.8], [-8.4, 6.2]]) { cyl(b, col("pot2", "#f2f2f2"), x, 0, z, 0.28, 0.5, 12, 0.32); for (let k = 0; k < 12; k++) sph(b, col("lf" + (k % 3), ["#4f7a3a", "#6a8a42", "#3f6a32"][k % 3]), x + Math.cos(k * 2.1) * 0.3, 0.8 + (k % 4) * 0.28, z + Math.sin(k * 2.1) * 0.3, 0.28, 1, 1.4, 1); }
+  b.build(OFZ);
+  const cityHi = (key: string, winter: boolean) => ctex(key, 3072, 420, (g, r) => { const gr = g.createLinearGradient(0, 0, 0, 420); if (winter) { gr.addColorStop(0, "#c8d4e4"); gr.addColorStop(1, "#eef2f6"); } else { gr.addColorStop(0, "#8ec4f0"); gr.addColorStop(0.7, "#cfe4f4"); gr.addColorStop(1, "#f4e8d8"); } g.fillStyle = gr; g.fillRect(0, 0, 3072, 420);
+    for (let layer = 0; layer < 2; layer++) for (let x = -20; x < 3072;) { const w = 60 + r() * 90, h = (layer ? 160 : 220) + r() * 170; const c0 = winter ? ["#9aa4b4", "#a8b0bc", "#8a94a4"] : layer ? ["#c8c0d0", "#d0c8c0", "#b8c0cc"] : ["#8a96aa", "#9a8a8a", "#7a8aa0", "#a89888"]; g.fillStyle = c0[Math.floor(r() * c0.length)]; g.fillRect(x, 420 - h, w, h); if (winter) { g.fillStyle = "#f8fbff"; g.fillRect(x - 2, 420 - h - 5, w + 4, 7); }
+      g.fillStyle = layer ? "rgba(255,255,255,0.35)" : "rgba(220,235,250,0.75)"; for (let yy = 420 - h + 10; yy < 410; yy += 16) for (let xx = x + 6; xx < x + w - 8; xx += 12) if (r() > 0.3) g.fillRect(xx, yy, 7, 9); x += w + (layer ? 10 : 4) + r() * 20; }
+    if (winter) for (let i = 0; i < 900; i++) { g.fillStyle = "rgba(255,255,255,0.85)"; g.beginPath(); g.arc(r() * 3072, r() * 420, 1 + r() * 2.5, 0, 7); g.fill(); } else { g.fillStyle = "rgba(255,255,255,0.8)"; for (let i = 0; i < 6; i++) { const cx = r() * 3072, cy = 30 + r() * 80; for (let k = 0; k < 5; k++) { g.beginPath(); g.ellipse(cx + k * 26, cy + (k % 2) * 8, 40, 18, 0, 0, 7); g.fill(); } } } });
+  for (const tex of [cityHi("cityHiD", false), cityHi("cityHiW", true)]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(18, 2.45), new THREE.MeshBasicMaterial({ map: tex, fog: false })); m.position.set(0, 1.725, -6.1); OFZ.add(m); OFWIN.push(m); }
+  const p = mkPhone(OFZ); DESKPH.g = p.g; DESKPH.scr = p.scr; p.g.position.set(1.95, 0.765, -0.45); p.g.rotation.y = 0.2; }
+function sgnO(key: string, w: number, h: number, draw: (g: CanvasRenderingContext2D) => void) { return unlit("so" + key, ctex("so" + key, Math.round(w * 128), Math.round(h * 128), draw)); }
+function monT(i: number) { return ctex("monT" + i, 256, 146, (g, r) => { g.fillStyle = ["#1e2430", "#f4f6f8", "#14243a"][i]; g.fillRect(0, 0, 256, 146); if (i === 0) { for (let k = 0; k < 12; k++) { g.fillStyle = ["#7ad1ff", "#ffd27a", "#c8a0ff", "#7fe0a0"][k % 4]; g.fillRect(14 + (k % 3) * 8, 12 + k * 10, 40 + r() * 120, 5); } } else if (i === 1) { g.fillStyle = "#2a6ad8"; g.fillRect(0, 0, 256, 16); for (let k = 0; k < 8; k++) { g.fillStyle = "#c8ccd4"; g.fillRect(12, 28 + k * 14, 180 + r() * 40, 6); } } else { for (let k = 0; k < 9; k++) { g.fillStyle = ["#2a6ad8", "#2fbf5a", "#e8a23a"][k % 3]; const h = 20 + r() * 90; g.fillRect(16 + k * 26, 130 - h, 18, h); } } }); }
+
+// ======================================================================
+// CHOYXONA (local, group at x=9000): evening terrace, string lights, tapchans
+// ======================================================================
+const CHZ = new THREE.Group(); CHZ.position.set(9000, 0, 0); scene.add(CHZ);
+const CHBULBS: THREE.Mesh[] = []; const CHPH = mkPhone(CHZ);
+{ const b = new Batch(); const r = rng(71);
+  b.add(new THREE.PlaneGeometry(40, 40).rotateX(-Math.PI / 2), tl("chFl", rep(PAV, 14, 14), "#c8a890"));
+  // back wall with arches and lit windows, kitchen with qozon on fire
+  const wl = tl("chW", rep(plaster("chW", "#e8d4b4"), 4, 1)); box(b, wl, -12, 0, -6.2, 12, 4.2, -5.8);
+  for (let k = -4; k <= 4; k++) { const x = k * 2.6; box(b, emis("#ffcf8a", 1.25), x - 0.7, 0.9, -5.79, x + 0.7, 2.6, -5.75); b.add(new THREE.CircleGeometry(0.7, 20, 0, Math.PI).translate(x, 2.6, -5.75), emis("#ffcf8a", 1.25)); box(b, col("archF", "#8a5a3a"), x - 0.78, 0.85, -5.78, x - 0.7, 2.6, -5.7); box(b, col("archF", "#8a5a3a"), x + 0.7, 0.85, -5.78, x + 0.78, 2.6, -5.7); }
+  b.add(new THREE.PlaneGeometry(4.2, 0.9).translate(0, 3.55, -5.74), unlit("chSign", ctex("chSign", 512, 110, (g) => { g.fillStyle = "#2f5a4a"; g.fillRect(0, 0, 512, 110); g.strokeStyle = "#e8c46a"; g.lineWidth = 8; g.strokeRect(6, 6, 500, 98); g.fillStyle = "#ffd27a"; g.font = "900 60px Arial Black"; g.textAlign = "center"; g.fillText("CHOYXONA", 256, 78); })));
+  // qozon on a tagan with fire (right side)
+  cyl(b, col("tagan", "#5a5a60"), 7.5, 0, -3.5, 0.7, 0.6, 16, 0.75); cyl(b, col("qozon", "#2a2a30"), 7.5, 0.6, -3.5, 0.75, 0.35, 24, 0.55); cyl(b, col("osh", "#d8a04a"), 7.5, 0.95, -3.5, 0.74, 0.02, 24); cyl(b, emis("#ff8a3a", 2.2), 7.5, 0.05, -3.5, 0.5, 0.18, 16, 0.2);
+  // trees (chinar) with big canopies, string lights between poles
+  for (const [x, z] of [[-9, -2], [9.5, 2.5], [-8, 6], [3, -4.6]]) { cyl(b, col("trunkC", "#6a5444"), x, 0, z, 0.3, 3.5, 10, 0.22); for (let k = 0; k < 14; k++) sph(b, col("chin" + (k % 3), ["#4f7a3a", "#5f8a42", "#3f6a32"][k % 3]), x + Math.cos(k * 1.3) * 1.6, 4.0 + (k % 4) * 0.5, z + Math.sin(k * 1.3) * 1.6, 1.1 + r() * 0.4); }
+  const poles = [[-6, -4.8], [6, -4.8], [-6, 5.5], [6, 5.5]]; for (const [x, z] of poles) cyl(b, col("pole", "#3a3a40"), x, 0, z, 0.05, 3.6);
+  b.build(CHZ);
+  const segs = [[poles[0], poles[1]], [poles[2], poles[3]], [poles[0], poles[2]], [poles[1], poles[3]], [poles[0], poles[3]], [poles[1], poles[2]]];
+  for (const [[x0, z0], [x1, z1]] of segs) for (let k = 0; k <= 14; k++) { const u = k / 14; const m = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 1.9, 1.1) })); m.position.set(lerp(x0, x1, u), 3.5 - Math.sin(u * Math.PI) * 0.6, lerp(z0, z1, u)); m.layers.set(NOINK); CHZ.add(m); CHBULBS.push(m); }
+  // tapchans (main one at origin) with carpet, cushions, table, tea, non, plov, samovar
+  const tap = (x: number, z: number, main: boolean) => { const b2 = new Batch(); box(b2, tl("tapC", rep(wood("tapC", "#a87a4a"), 1, 1)), x - 1.4, 0.4, z - 1.1, x + 1.4, 0.5, z + 1.1); for (const [dx, dz] of [[-1.35, -1.05], [1.25, -1.05], [-1.35, 0.95], [1.25, 0.95]]) box(b2, col("tapL", "#7a5a3a"), x + dx, 0, z + dz, x + dx + 0.1, 0.4, z + dz + 0.1);
+    box(b2, col("tapRail", "#7a5a3a"), x - 1.4, 0.5, z - 1.1, x + 1.4, 0.95, z - 1.0); box(b2, col("tapRail", "#7a5a3a"), x - 1.4, 0.5, z - 1.1, x - 1.3, 0.95, z + 1.1); box(b2, col("tapRail", "#7a5a3a"), x + 1.3, 0.5, z - 1.1, x + 1.4, 0.95, z + 1.1);
+    b2.add(new THREE.PlaneGeometry(2.7, 2.1).rotateX(-Math.PI / 2).translate(x, 0.505, z), tl("chGil", rep(gilamT(), 1, 1)));
+    for (let k = 0; k < 4; k++) box(b2, col("cush" + (k % 2), k % 2 ? "#c84a3a" : "#2f5a8a"), x - 1.25 + k * 0.65, 0.5, z - 1.0, x - 0.75 + k * 0.65, 0.85, z - 0.8);
+    box(b2, col("xt", "#6a4a34"), x - 0.6, 0.5, z - 0.4, x + 0.6, 0.72, z + 0.3); b2.add(new THREE.PlaneGeometry(1.15, 0.65).rotateX(-Math.PI / 2).translate(x, 0.722, z - 0.05), col("dastar", "#c8a06a"));
+    cyl(b2, col("choynak", "#f2ede2"), x - 0.35, 0.72, z - 0.1, 0.08, 0.13, 16, 0.06); cyl(b2, col("choyB", "#2f5f8a"), x - 0.35, 0.78, z - 0.1, 0.082, 0.02); for (let i = 0; i < 3; i++) cyl(b2, col("piyola", "#f2ede2"), x - 0.1 + i * 0.15, 0.72, z + 0.12 - (i % 2) * 0.08, 0.04, 0.045, 12, 0.028);
+    cyl(b2, col("non", "#c8823a"), x + 0.3, 0.72, z - 0.2, 0.15, 0.035, 24); cyl(b2, col("plov", "#f2ede2"), x + 0.05, 0.72, z - 0.2, 0.18, 0.035, 24, 0.12); sph(b2, col("plovR", "#e8b46a"), x + 0.05, 0.75, z - 0.2, 0.14, 1, 0.35, 1);
+    if (main) { cyl(b2, col("samovar", "#c9a24a"), x + 1.6, 0, z - 0.9, 0.2, 0.55, 16, 0.16); sph(b2, col("samovar", "#c9a24a"), x + 1.6, 0.6, z - 0.9, 0.18); }
+    b2.build(CHZ); };
+  tap(0, 0, true); tap(-4.2, -1.8, false); tap(4.2, -1.6, false); tap(-3.8, 3.2, false); tap(4.0, 3.4, false);
+  CHPH.g.position.set(0.35, 0.723, 0.12); CHPH.g.rotation.y = -0.3; }
+const CHMEN = ["pm1", "pm2", "drv", "sel"].map((w) => new Char(CHZ, w));
+
+// ======================================================================
+// Seasons for the mother's courtyard (MZ): foliage colours, leaves, snow
+// ======================================================================
+const FOL = ["c#6f8a4aft0", "c#7f9a52ft1", "c#8a9a4aft2", "c#6f8a4avine0", "c#7f9a52vine1", "c#5f7a42vine2"].map((k) => mats.get(k)).filter((m) => m) as THREE.MeshLambertMaterial[];
+const FOL0 = FOL.map((m) => m.color.clone());
+const SNOWG = new THREE.Group(); MZ.add(SNOWG);
+{ const b = new Batch(); const snow = col("snow", "#f4f8ff"); b.add(new THREE.PlaneGeometry(29.6, 13.6).rotateX(-Math.PI / 2).translate(0, 0.03, 13.1), snow); box(b, snow, -2.2, 0.55, 10.0, 2.2, 0.62, 13.2); box(b, snow, -12, 3.5, 15.6, 12, 3.62, 17.6); for (let i = 0; i < 6; i++) box(b, snow, -4.2, 2.92, 9 + i, 4.2, 2.97, 9.06 + i); box(b, snow, 1.45, 2.5, 5.9, 15, 2.6, 6.3); box(b, snow, -15, 2.5, 5.9, -1.45, 2.6, 6.3); b.build(SNOWG); }
+const LEAVESG = new THREE.Group(); MZ.add(LEAVESG);
+{ const b = new Batch(); const r = rng(17); for (let i = 0; i < 260; i++) { const x = U(r, -13, 13), z = U(r, 7, 16); if (Math.abs(x) < 2.3 && z > 9.9 && z < 13.3) continue; b.add(new THREE.CircleGeometry(0.09, 5).rotateX(-Math.PI / 2).rotateY(r() * 6).translate(x, 0.02 + r() * 0.005, z), col("leaf" + (i % 3), ["#e8a23a", "#d8702a", "#c8502e"][i % 3])); } b.build(LEAVESG); }
+const FALL = (() => { const n = 260, pos = new Float32Array(n * 3), seed = new Float32Array(n); const r = rng(29); for (let i = 0; i < n; i++) { pos[i * 3] = U(r, -10, 10); pos[i * 3 + 1] = r() * 6; pos[i * 3 + 2] = U(r, 6.5, 17); seed[i] = r(); } const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(pos, 3)); const m = new THREE.Points(g, new THREE.PointsMaterial({ size: 0.09, color: 0xffffff, sizeAttenuation: true, transparent: true, depthWrite: false })); m.layers.set(NOINK); MZ.add(m); return { m, pos, seed, n }; })();
+function setFall(t: number, kind: string) { FALL.m.visible = kind !== "none"; if (!FALL.m.visible) return; const mat = FALL.m.material as THREE.PointsMaterial; if (kind === "snow") { mat.color.set("#ffffff"); mat.size = 0.07; } else { mat.color.set("#e88a2a"); mat.size = 0.13; } const sp = kind === "snow" ? 0.6 : 0.9; for (let i = 0; i < FALL.n; i++) { const s = FALL.seed[i]; const y = 6 - ((t * sp + s * 6) % 6); FALL.pos[i * 3 + 1] = y; FALL.pos[i * 3] += 0; } (FALL.m.geometry.attributes.position as THREE.BufferAttribute).needsUpdate = true; }
+function setSeason(kind: string) { FOL.forEach((m, i) => { if (kind === "autumn") m.color.set(["#e8a23a", "#d8702a", "#c8902e", "#c8a23a", "#d88a2a", "#b8702e"][i]); else if (kind === "winter") m.color.set("#eef2f6"); else if (kind === "spring") m.color.copy(FOL0[i]).lerp(new THREE.Color("#a8d870"), 0.35); else m.color.copy(FOL0[i]); }); SNOWG.visible = kind === "winter"; LEAVESG.visible = kind === "autumn"; }
+// props on the tapchan: her phone, her folded shawl, upturned cups, a covered plate
+const MPH = mkPhone(MZ); MPH.g.position.set(0.55, 0.865, 11.3); MPH.g.rotation.y = 0.4;
+const SHAWL = new THREE.Group(); MZ.add(SHAWL); { const b = new Batch(); box(b, col("shawl", "#f2ede2"), -1.4, 0.56, 10.5, -0.8, 0.64, 10.95); box(b, col("shawlB", "#c9a06a"), -1.4, 0.64, 10.6, -0.8, 0.645, 10.64); b.build(SHAWL); }
+const COVER = new THREE.Group(); MZ.add(COVER); { const b = new Batch(); sph(b, col("coverC", "#f2ede2"), 0.55, 0.88, 11.85, 0.2, 1, 0.45, 1); b.build(COVER); }

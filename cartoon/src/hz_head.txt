@@ -1,0 +1,268 @@
+// "Mamontlar va piramidalar" — nima.buladi
+//   #mix : Blender Cycles background plates + Suroqbek SVG cutouts (lib2d) + skill post (ink, lens, grade) + vivid boost
+//   #sk  : pure cartoon-3d-short skill look (skill toon.ts characters, skill sky shader, paint.ts textures, skill post)
+import * as THREE from "three";
+import { EffectComposer, RenderPass, EffectPass, BloomEffect, ToneMappingEffect, ToneMappingMode, BlendFunction, Effect } from "postprocessing";
+import { InkPass, NOINK } from "../bridge/ink";
+import { LensBlur } from "../bridge/lensblur";
+import { GradeEffect, GRADES } from "../bridge/grade";
+import { twoTone, TONE, CHAR, untone } from "../bridge/shade";
+import { cardShade, blobMaterial } from "../bridge/cardshade";
+import { Pen, bodyFront, INK, fxSplash, fxPuff, fxBurst, fxStars } from "../bridge/toon";
+import { LIGHTS } from "../bridge/lights";
+import { ctex, rep, grassHD, stoneHD, cloudHD, rng, jit } from "../bridge/paint";
+import { Batch, boxGeo, V, addVeg } from "../bridge/build";
+
+const W = window as any;
+const MODE: "mix" | "sk" = "mix";
+const D = W.D;
+const S = D.S as [number, number, number, string][];
+const A = (k: number) => S[k][0];
+const cl = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const sm = (x: number) => { x = cl(x); return x * x * (3 - 2 * x); };
+const ss = (x: number) => { x = cl(x); return x * x * x * (x * (x * 6 - 15) + 10); };
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const L3 = (a: number[], b: number[], k: number) => a.map((v, i) => lerp(v, b[i], k));
+const eo = (x: number) => 1 - Math.pow(1 - cl(x), 3);
+const eback = (x: number) => { x = cl(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+
+// ---------------- renderer + post ----------------
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, stencil: false });
+renderer.setPixelRatio(2); renderer.setSize(540, 960);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.localClippingEnabled = true;
+document.getElementById("c")!.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(40, 540 / 960, 0.2, 3000);
+cam.layers.enable(NOINK);
+
+// vivid boost (after the skill grade): saturation + gentle S-curve + small lift, display space
+class Vivid extends Effect {
+  constructor(sat: number, con: number) {
+    super("Vivid", `uniform float sat; uniform float con;
+      void mainImage(const in vec4 c, const in vec2 uv, out vec4 o){
+        vec3 g = pow(max(c.rgb,0.0), vec3(1.0/2.2));
+        float l = dot(g, vec3(0.2126,0.7152,0.0722));
+        g = mix(vec3(l), g, sat);
+        g = mix(g, g*g*(3.0-2.0*g), con);
+        o = vec4(pow(max(g,0.0), vec3(2.2)), c.a); }`,
+      { blendFunction: BlendFunction.NORMAL, uniforms: new Map([["sat", new THREE.Uniform(sat)], ["con", new THREE.Uniform(con)]]) as any });
+  }
+}
+const composer = new EffectComposer(renderer, { multisampling: 4, frameBufferType: THREE.HalfFloatType });
+composer.addPass(new RenderPass(scene, cam));
+const ink = new InkPass(scene, cam);
+composer.addPass(ink);
+const lens = new LensBlur({ maxCoC: 24, nearScale: 1.2 });
+const lensPre = new EffectPass(cam, lens.pre), lensMain = new EffectPass(cam, lens.main);
+composer.addPass(lensPre); composer.addPass(lensMain);
+const bloom = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.55, luminanceThreshold: 1.0, luminanceSmoothing: 0.2, mipmapBlur: true, levels: 6, radius: 0.6 } as any);
+const grade = new GradeEffect(GRADES.day, MODE === "mix" ? 0.75 : 0.85);
+const vivid = new Vivid(MODE === "mix" ? 1.28 : 1.18, MODE === "mix" ? 0.22 : 0.15);
+composer.addPass(new EffectPass(cam, bloom, new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), grade, vivid));
+
+// ---------------- light rig (skill two-tone) ----------------
+const sun = new THREE.DirectionalLight("#fff3e0", 2.8);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+const hemi = new THREE.HemisphereLight("#dcecff", "#b49a78", 0.55);
+scene.add(sun, sun.target, hemi);
+const setLook = (o: { lit?: number[]; shade?: number[]; lift?: number[]; sat?: number; term?: number } = {}) => {
+  const L = LIGHTS.day;
+  TONE.uLitCol.value.set(...((o.lit ?? [1.66, 1.56, 1.36]) as [number, number, number]));
+  TONE.uShadeCol.value.set(...((o.shade ?? [0.42, 0.42, 0.58]) as [number, number, number]));
+  TONE.uShadeLift.value.set(...((o.lift ?? [0.05, 0.06, 0.12]) as [number, number, number]));
+  TONE.uLambert.value = L.lambert; TONE.uSideK.value = L.sideK; TONE.uTerm.value = o.term ?? L.term;
+  TONE.uBounce.value.set(0, 0, 0); TONE.uSat.value = o.sat ?? (MODE === "mix" ? 1.3 : 1.18);
+  CHAR.uCharTint.value.set(...L.charTint); CHAR.uCharShade.value = 0.9; CHAR.uGrad.value = L.charGrad;
+  CHAR.uBodyGrad.value = L.bodyGrad; CHAR.uSideTint.value.set(...L.sideTint);
+};
+const sunFrom = (focus: THREE.Vector3, dir: THREE.Vector3, R: number) => {
+  sun.position.copy(focus).addScaledVector(dir.clone().normalize(), 200); sun.target.position.copy(focus);
+  const c = sun.shadow.camera; c.left = -R; c.right = R; c.top = R; c.bottom = -R; c.near = 10; c.far = 420; c.updateProjectionMatrix();
+  sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.02 * (R / 12);
+};
+
+// ---------------- helpers ----------------
+const mats = new Map<string, THREE.Material>();
+const lamb = (key: string, p: THREE.MeshLambertMaterialParameters) => {
+  let m = mats.get(key);
+  if (!m) { m = twoTone(new THREE.MeshLambertMaterial(p)); mats.set(key, m); }
+  return m as THREE.MeshLambertMaterial;
+};
+const col = (key: string, c: string) => lamb("c" + c + key, { color: c });
+const mesh = (g: THREE.BufferGeometry, m: THREE.Material, p: number[] = [0, 0, 0], r: number[] = [0, 0, 0], s: number[] = [1, 1, 1], cast = true) => {
+  const o = new THREE.Mesh(g, m); o.position.set(p[0], p[1], p[2]); o.rotation.set(r[0], r[1], r[2]); o.scale.set(s[0], s[1], s[2]);
+  o.castShadow = cast; o.receiveShadow = true; return o;
+};
+const box = (b: Batch, m: THREE.Material, x0: number, y0: number, z0: number, x1: number, y1: number, z1: number, tile = 0) =>
+  b.add(boxGeo(V(Math.min(x0, x1), Math.min(y0, y1), Math.min(z0, z1)), V(Math.max(x0, x1), Math.max(y0, y1), Math.max(z0, z1)), tile), m);
+const cyl = (b: Batch, m: THREE.Material, x: number, y: number, z: number, r: number, h: number, seg = 12, r2?: number) =>
+  b.add(new THREE.CylinderGeometry(r2 ?? r, r, h, seg).translate(x, y + h / 2, z), m);
+const sph = (b: Batch, m: THREE.Material, x: number, y: number, z: number, r: number, sx = 1, sy = 1, sz = 1) =>
+  b.add(new THREE.SphereGeometry(1, 16, 12).scale(r * sx, r * sy, r * sz).translate(x, y, z), m);
+
+// painted textures (skill paint style: flat colour, soft blotches, ink-tinted seams)
+const U = (r: () => number, a: number, b: number) => a + (b - a) * r();
+const plaster = (key: string, base: string, w = 512, h = 256) => ctex("pl" + key, w, h, (g, r) => {
+  g.fillStyle = base; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 40; i++) { const x = U(r, 0, w), y = U(r, 0, h), rr = U(r, 20, 90); const gr = g.createRadialGradient(x, y, 0, x, y, rr); const lt = r() > 0.5; gr.addColorStop(0, lt ? "rgba(255,255,255,0.10)" : "rgba(120,80,40,0.08)"); gr.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = gr; g.fillRect(x - rr, y - rr, 2 * rr, 2 * rr); }
+  g.fillStyle = "rgba(90,60,40,0.22)"; g.fillRect(0, h - 18, w, 18);
+});
+const paving = () => ctex("paving", 1024, 1024, (g, r) => {
+  g.fillStyle = "#b9764e"; g.fillRect(0, 0, 1024, 1024);
+  const s = 64;
+  for (let y = 0; y < 1024; y += s / 2) for (let x = -((y / (s / 2)) % 2) * s / 2; x < 1024; x += s) { g.fillStyle = jit(r, "#d9905e", 0.12, 6, 0.15); g.fillRect(x + 2, y + 2, s - 4, s / 2 - 4); }
+});
+const tin = (c: string) => ctex("tin" + c, 256, 256, (g) => { g.fillStyle = c; g.fillRect(0, 0, 256, 256); for (let x = 0; x < 256; x += 32) { g.fillStyle = "rgba(255,255,255,0.18)"; g.fillRect(x, 0, 6, 256); g.fillStyle = "rgba(20,30,30,0.25)"; g.fillRect(x + 26, 0, 4, 256); } });
+const carpet = () => ctex("carpet", 512, 512, (g, r) => {
+  g.fillStyle = "#c8202f"; g.fillRect(0, 0, 512, 512);
+  g.strokeStyle = "#f2c14e"; g.lineWidth = 18; g.strokeRect(24, 24, 464, 464);
+  g.strokeStyle = "#1d3f8f"; g.lineWidth = 10; g.strokeRect(54, 54, 404, 404);
+  for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) { const x = 110 + i * 73, y = 110 + j * 73; g.fillStyle = (i + j) % 2 ? "#f2c14e" : "#1d3f8f"; g.beginPath(); g.moveTo(x, y - 26); g.lineTo(x + 26, y); g.lineTo(x, y + 26); g.lineTo(x - 26, y); g.closePath(); g.fill(); }
+});
+const dirt = () => ctex("dirtT", 512, 512, (g, r) => { g.fillStyle = "#9a6a40"; g.fillRect(0, 0, 512, 512); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${60 + r() * 60},${40 + r() * 30},${20 + r() * 20},0.35)`; g.beginPath(); g.arc(r() * 512, r() * 512, 1 + r() * 5, 0, 7); g.fill(); } });
+const snowT = () => ctex("snowT", 512, 512, (g, r) => { g.fillStyle = "#f4f8ff"; g.fillRect(0, 0, 512, 512); for (let i = 0; i < 70; i++) { const x = r() * 512, y = r() * 512, rr = 20 + r() * 70, gr = g.createRadialGradient(x, y, 0, x, y, rr); gr.addColorStop(0, "rgba(150,180,230,0.16)"); gr.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = gr; g.fillRect(x - rr, y - rr, 2 * rr, 2 * rr); } });
+
+// ---------------- sky ----------------
+const skyMat = new THREE.ShaderMaterial({
+  uniforms: { c0: { value: new THREE.Color() }, c1: { value: new THREE.Color() }, c2: { value: new THREE.Color() }, c3: { value: new THREE.Color() }, c4: { value: new THREE.Color() }, e: { value: new THREE.Vector4() } },
+  vertexShader: "varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+  fragmentShader: `uniform vec3 c0, c1, c2, c3, c4; uniform vec4 e; varying vec3 vP;
+    void main(){ float el = asin(clamp(normalize(vP).y, -1.0, 1.0));
+      vec3 c = mix(c0, c1, smoothstep(0.0, e.x, el)); c = mix(c, c2, smoothstep(e.x, e.y, el));
+      c = mix(c, c3, smoothstep(e.y, e.z, el)); c = mix(c, c4, smoothstep(e.z, e.w, el)); gl_FragColor = vec4(c, 1.0); }`,
+  side: THREE.BackSide, depthWrite: false, fog: false,
+});
+const sky = new THREE.Mesh(new THREE.SphereGeometry(2400, 48, 24), skyMat);
+sky.renderOrder = -1; sky.frustumCulled = false; sky.layers.set(NOINK); scene.add(sky);
+const setSky = (c: string[], e = [0, 3, 8, 16, 40]) => {
+  const u = skyMat.uniforms; c.forEach((h, i) => untone(h, u["c" + i].value));
+  u.e.value.set(...e.slice(1).map((d) => THREE.MathUtils.degToRad(d)) as [number, number, number, number]);
+};
+const SKY_DAY = ["#cfe6ff", "#a8d2ff", "#6fb0f5", "#4a92ec", "#2f74db"];
+const SKY_SPACE = ["#0c1240", "#0a0f34", "#070a26", "#05071c", "#030412"];
+// Blender plates (mix)
+const plateMesh = (url: string, lat0: number, lat1: number) => {
+  const t = new THREE.TextureLoader().load(url); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  const g = new THREE.SphereGeometry(2300, 96, 24, 0, Math.PI * 2, THREE.MathUtils.degToRad(90 - lat1), THREE.MathUtils.degToRad(lat1 - lat0));
+  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, fog: false, depthWrite: false }));
+  m.renderOrder = -0.9; m.frustumCulled = false; m.layers.set(NOINK); m.scale.x = -1; // inside view: un-mirror
+  scene.add(m); m.visible = false; return m;
+};
+const PL: Record<string, THREE.Mesh> = {};
+PL.space = plateMesh("space.png", -90, 90); PL.city = plateMesh("city.png", -12, 40);
+
+// clouds (skill cloudHD cards)
+const clouds = new THREE.Group(); scene.add(clouds);
+for (let i = 0; i < 10; i++) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: cloudHD(i % 4), color: new THREE.Color(1.15, 1.15, 1.15), transparent: true, depthWrite: false, fog: false }));
+  const a = (i / 10) * Math.PI * 2 + 0.4, d = 900 + (i % 3) * 120, w = 260 + (i % 4) * 70;
+  m.position.set(Math.cos(a) * d, 170 + (i % 4) * 60, Math.sin(a) * d); m.scale.set(w, w / 2, 1); m.layers.set(NOINK); clouds.add(m);
+}
+
+// ---------------- characters ----------------
+const SU = 0.00216;
+const BODY = new THREE.PlaneGeometry(600 * SU, 1000 * SU).translate(0, (975 - 500) * SU, 0);
+const blobTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d")!; const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, "rgba(90,80,110,1)"); gr.addColorStop(0.55, "rgba(170,160,185,1)"); gr.addColorStop(1, "rgba(255,255,255,1)"); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); t.generateMipmaps = false; t.minFilter = THREE.LinearFilter; return t; })();
+type Pose = { cover?: number; bm?: string; eyes?: string; mouth?: string; arms?: any; sitp?: boolean; woman?: any; a?: string; expr?: string; blink?: boolean; talk?: number; facing?: number; k?: number; look?: number; ph?: number; tears?: number; knee?: boolean; sit?: boolean; tilt?: number };
+const OUTFIT: Record<string, any> = {
+  boy: { jacket: "#ff7414", pants: "#2c5fb3", boots: "#f6f4ee", hat: "hair", hair: "#5b3417", build: "kid", skin: "#ffdcb8" },
+  man: { jacket: "#2f9a72", pants: "#3b3f52", boots: "#4a3426", hat: "cap", cap: "#1b1b1b", moustache: "#3a2618", skin: "#f0c39a" },
+  woman: { jacket: "#e0457b", pants: "#6b3fa0", boots: "#5a3b2a", hat: "hair", hair: "#4a2a18", skin: "#f5c9a0" },
+  bobo: { jacket: "#3f6fd0", pants: "#3b3f52", boots: "#4a3426", hat: "cap", cap: "#1b1b1b", moustache: "#f2f2f2", build: "stout", skin: "#e8b48a" },
+  worker: { jacket: "#ff8c1a", pants: "#2b3a55", boots: "#2a2a2a", hat: "cap", cap: "#ffd21a", build: "stout", skin: "#f0c8a0" },
+};
+const HUM: Record<string, any> = {
+  boy: () => (0, eval)("BOY"),
+  man: () => ({ hair: "doppi", hairCol: "#222", skin: "#d9a173", top: "#2f9a72", pants: "#3b3f52", shoes: "#2a1a10", mustache: "#2a1a10" }),
+  woman: () => ({ hair: "scarf", scarf: "#e0457b", hairCol: "#3a2014", skin: "#f1c59a", top: "#8e44c9", pants: "#3a2a4a", shoes: "#3a2a1a", skirt: "#8e44c9" }),
+  bobo: () => ({ hair: "doppi", hairCol: "#ddd", beard: "#f2f2f2", skin: "#d9a173", top: "#3f6fd0", robe: "#3f6fd0", stripe: "#f2d14a", pants: "#3a2a1a", shoes: "#3a2a1a" }),
+  worker: () => ({ hair: "short", hairCol: "#3a2a1a", skin: "#f0c8a0", top: "#ff8c1a", pants: "#2b3a55", shoes: "#1a1a1a", hat: "flat", hatCol: "#ffd21a", vest: "#2b3a55" }),
+};
+const OUTL = `<filter id="o" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="2.2" result="d"/><feFlood flood-color="#241726"/><feComposite in2="d" operator="in" result="ol"/><feMerge><feMergeNode in="ol"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+const humArms: Record<string, any> = {
+  stand: null, talk: null, point: { L: [12, 0], R: [115, 45] }, wave: { L: [12, 0], R: [150, 20] }, up: { L: [-150, -20], R: [150, 20] },
+  shrug: { L: [-80, -80], R: [80, 80] }, fall: { L: [-150, -20], R: [150, 20] }, swim: { L: [-80, -40], R: [80, 40] },
+};
+const humFace: Record<string, any> = {
+  neutral: { mouth: "flat" }, smile: { mouth: "smile" }, grin: { mouth: "grin", eyes: "happy" }, laugh: { mouth: "laugh", eyes: "happy" },
+  shock: { mouth: "o", eyes: "wide", brow: 2 }, nervous: { mouth: "wavy", brow: -1 }, smirk: { mouth: "smile", brow: 2 }, open: { mouth: "open", eyes: "wide", brow: 2 },
+};
+class Char {
+  cv = document.createElement("canvas"); tex: THREE.CanvasTexture; mesh: THREE.Mesh; blob: THREE.Mesh; key = ""; who: string; full = false; roll = 0;
+  constructor(parent: THREE.Object3D, who: string) {
+    this.who = who; this.cv.width = 1200; this.cv.height = 2000;
+    this.tex = new THREE.CanvasTexture(this.cv); this.tex.colorSpace = THREE.SRGBColorSpace; this.tex.anisotropy = 8;
+    const m = cardShade(new THREE.MeshLambertMaterial({ map: this.tex, alphaTest: 0.5, side: THREE.DoubleSide }));
+    this.mesh = new THREE.Mesh(BODY, m); this.mesh.layers.set(NOINK); this.mesh.renderOrder = 1; this.mesh.receiveShadow = true;
+    this.mesh.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: this.tex, alphaTest: 0.5 });
+    this.mesh.rotation.order = "YXZ";
+    this.blob = new THREE.Mesh(new THREE.CircleGeometry(0.42, 32), blobMaterial(blobTex)); this.blob.rotation.x = -Math.PI / 2; this.blob.scale.y = 0.55; this.blob.layers.set(NOINK); this.blob.renderOrder = 0.5;
+    scene.add(this.mesh, this.blob);
+  }
+  async pose(p: Pose) {
+    const key = JSON.stringify(p);
+    if (key === this.key) return; this.key = key;
+    const g = this.cv.getContext("2d")!; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 1200, 2000);
+    if (MODE === "sk") { g.setTransform(2, 0, 0, 2, 0, 0);
+      const o = OUTFIT[this.who], a = p.a ?? "stand";
+      const opts: any = { mode: a === "fall" || a === "up" ? "fall" : a === "walk" ? "stroll" : "stand", expr: skExpr(p), blink: p.blink ? 1 : 0, facing: p.facing ?? 0, seed: this.who.length * 3 + 1, look: p.look ?? 0, phase: p.ph ?? 0 };
+      if (a === "wave" || a === "point") opts.wave = p.k ?? 0.6;
+      if (a === "shrug") opts.wave = 0.0;
+      bodyFront(new Pen(g), o, opts);
+      if (this.who === "boy") { // Suroqbek's "?" on the hoodie
+        const y = opts.mode === "fall" ? 690 : 705;
+        g.font = "900 64px Poppins, Arial Black, sans-serif"; g.textAlign = "center"; g.lineWidth = 9; g.strokeStyle = INK; g.strokeText("?", 300, y); g.fillStyle = "#ffffff"; g.fillText("?", 300, y);
+      }
+    } else {
+      const a = p.a ?? "stand", f = humFace[p.expr ?? "neutral"] ?? {};
+      const o = Object.assign({ x: 0, y: 0, s: 1 }, (HUM[this.who] ? HUM[this.who]() : {}), f, { arms: humArms[a] ?? null, blink: p.blink ? 1 : 0, talk: p.talk ?? 0, look: p.look ?? 0, walk: a === "walk" ? p.ph! * 6.28 : null, shOp: 0 });
+      if (a === "fall") o.arms = { L: [-150 - (p.k ?? 0) * 15, -20], R: [150 + (p.k ?? 0) * 15, 20] };
+      const kid = this.who === "boy", vh = kid ? 1217 : 285, vw = vh * 0.6;
+      let inner: string;
+      if (kid) {
+        const SA: Record<string, any> = { point: { L: [28, 0], R: [120, 35] }, wave: { L: [28, 0], R: [150, 20] }, up: { L: [160, 15], R: [160, 15] }, shrug: { L: [95, 70], R: [95, 70] }, swim: { L: [85, 30], R: [85, 30] } };
+        const SF: Record<string, any> = { neutral: { mouth: "smile" }, smile: { mouth: "smile" }, grin: { mouth: "grin", eyes: "happy" }, laugh: { mouth: "laugh", eyes: "happy" }, shock: { mouth: "o", eyes: "wide", brow: 2 }, nervous: { mouth: "wavy", brow: -1 }, smirk: { mouth: "smile", brow: 1 }, open: { mouth: "o", eyes: "wide", brow: 1 } };
+        const kk = p.k ?? 0;
+        const arms = a === "fall" ? { L: [160 + kk * 12, 15], R: [160 + kk * 12, 15] } : SA[a] ? (a === "point" || a === "wave" ? { L: [28, 0], R: [SA[a].R[0] - (1 - Math.min(1, kk + 0.3)) * 20, SA[a].R[1]] } : SA[a]) : null;
+        inner = W.suroq(Object.assign({}, SF[p.expr ?? "neutral"] ?? {}, p.mouth ? { mouth: p.mouth } : {}, p.eyes ? { eyes: p.eyes } : {}, { sit: !!p.sit, bm: p.bm, cover: p.cover ?? 0, arms: p.arms ?? arms ?? undefined, blink: p.blink ? 1 : 0, talk: p.talk ?? 0, look: p.look ?? 0, shOp: 0, tears: p.tears ?? 0, knee: !!p.knee, tilt: p.tilt ?? 0, walk: a === "walk" ? (p.ph ?? 0) * 6.28 : null }));
+        { const q: any = p; const AR = (p.arms ?? arms ?? { L: [28, 0], R: [28, 0] }) as any; const so = p.sit ? 60 : 0;
+          const hand = (sd: number, a1: number, a2: number) => { const sx = sd < 0 ? -89 : 89, sy = -378 + so; const r1 = a1 * Math.PI / 180, ex = sx + sd * Math.sin(r1) * 78, ey = sy + Math.cos(r1) * 78; const r2 = (a1 + a2) * Math.PI / 180; return [ex + sd * Math.sin(r2) * 74, ey + Math.cos(r2) * 74]; };
+          if (q.hold) { const [hx, hy] = hand(1, AR.R[0], AR.R[1]); inner += `<g transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})">${q.hold}</g>`; }
+          if (q.holdL) { const [hx, hy] = hand(-1, AR.L[0], AR.L[1]); inner += `<g transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})">${q.holdL}</g>`; }
+          if (q.over) inner += `<g transform="translate(0,${so})">${q.over}</g>`; }
+      } else if (W.PRETTY && W.PRETTY[this.who]) { inner = W.prettyW(Object.assign({}, W.PRETTY[this.who], p)); } else { o.sit = !!p.sit; if (p.arms) o.arms = p.arms; inner = W.hum(o); if (p.tears) { const L = 6 + 14 * p.tears, hy = o.kid ? -152 : -188; for (const ex of [-8, 8]) inner += `<path d="M${ex},${hy + 4} q-2,${L / 2} 0,${L}" stroke="#58c6ff" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="${ex}" cy="${hy + 6 + L}" rx="2.4" ry="3.4" fill="#58c6ff"/>`; } }
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-vw / 2} ${-vh * 0.975} ${vw} ${vh}" width="1200" height="2000">${inner}</svg>`;
+      const img = new Image(); img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg); await img.decode();
+      g.drawImage(img, 0, 0);
+    }
+    this.tex.needsUpdate = true;
+  }
+  place(x: number, y: number, z: number, s = 1, ground: number | null = 0) {
+    this.mesh.visible = true; this.mesh.position.set(x, y, z); this.mesh.scale.setScalar(s);
+    this.blob.visible = ground !== null && y - (ground ?? 0) < 1.2;
+    if (this.blob.visible) { this.blob.position.set(x, (ground ?? 0) + 0.012, z); this.blob.scale.set(s * (1 - (y - (ground ?? 0)) * 0.4), s * 0.55 * (1 - (y - (ground ?? 0)) * 0.4), 1); }
+    if (this.full) { this.mesh.quaternion.copy(cam.quaternion); this.mesh.rotateZ(this.roll); }
+    else { this.mesh.rotation.set(0, Math.atan2(cam.position.x - x, cam.position.z - z), this.roll); }
+  }
+  hide() { this.mesh.visible = false; this.blob.visible = false; }
+}
+const skExpr = (p: Pose) => {
+  const e = p.expr ?? "neutral", talk = (p.talk ?? 0) > 0.35;
+  const map: Record<string, string> = { neutral: talk ? "relief_open" : "neutral", smile: talk ? "grin" : "smile", grin: "grin", laugh: "laugh", shock: "shock", nervous: "nervous", smirk: talk ? "grin" : "smile", open: "shock" };
+  return map[e] ?? "neutral";
+};
+// effect cards (Pen drawings, unlit)
+class Fx {
+  cv = document.createElement("canvas"); tex: THREE.CanvasTexture; mesh: THREE.Mesh; key = "";
+  constructor(parent: THREE.Object3D, w = 600, h = 600, soft = false) {
+    this.cv.width = w; this.cv.height = h; this.tex = new THREE.CanvasTexture(this.cv); this.tex.colorSpace = THREE.SRGBColorSpace;
+    this.mesh = new THREE.Mesh(new THREE.PlaneGeometry(1, h / w), new THREE.MeshBasicMaterial({ map: this.tex, transparent: soft, alphaTest: soft ? 0 : 0.5, depthWrite: !soft, side: THREE.DoubleSide, fog: false }));
+    this.mesh.layers.set(NOINK); this.mesh.renderOrder = 2; scene.add(this.mesh); this.mesh.visible = false;
+  }
+  draw(key: string, f: (p: Pen, g: CanvasRenderingContext2D) => void) {
+    if (key === this.key) return; this.key = key; const g = this.cv.getContext("2d")!; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, this.cv.width, this.cv.height);
+    g.setTransform(this.cv.width / 600, 0, 0, this.cv.width / 600, 0, 0); f(new Pen(g), g); this.tex.needsUpdate = true;
+  }
+  at(x: number, y: number, z: number, s: number, rot = 0) { this.mesh.userData.rz = rot; this.mesh.visible = true; this.mesh.position.set(x, y, z); this.mesh.scale.setScalar(s); this.mesh.quaternion.copy(cam.quaternion); this.mesh.rotateZ(rot); }
+}

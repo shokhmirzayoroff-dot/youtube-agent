@@ -4,3 +4,6 @@ engine/public/cache/
 *.work/
 __pycache__/
 samples/
+cartoon/cache/
+cartoon/node_modules/
+cartoon/dk.ts
