@@ -5,7 +5,7 @@ Every finished video is shown to the user first and is uploaded only after they 
 
 | Video | Channel | State (2026-12-24) |
 |---|---|---|
-| `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | approved; uploaded as https://www.youtube.com/watch?v=8KsnmeVrrlw, public from 2026-12-24 20:00 Tashkent; cover not set (YouTube answered 403) |
+| `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | approved; uploaded as https://www.youtube.com/watch?v=8KsnmeVrrlw, public from 2026-12-24 20:00 Tashkent; cover set after the channel was verified by phone |
 | `en-01-worst-race-ever-run` | English channel | approved; uploaded as https://www.youtube.com/watch?v=DHWzx0nzVXE, public from 2026-12-24 20:00 Tashkent; cover set |
 | Uzbek 2: the small wedding that grew to 500 guests | Qiziqarli Dunyo | idea only |
 | English 2: Victor Lustig, the man who sold the Eiffel Tower | English channel | idea only, facts not checked yet |
@@ -19,3 +19,4 @@ Every finished video is shown to the user first and is uploaded only after they 
 ## Uploading an approved video
 1. Push the mp4 to the branch `longform-media` as `<name>.mp4`, under 100 MB (the repository is public, so only after approval; keep it off `main`).
 2. Run the workflow "Long-form video" with that name and, if wanted, a UTC publish time.
+3. If only the cover failed, run the workflow "Set video cover" with the name and the video id. The channel must be phone-verified.
