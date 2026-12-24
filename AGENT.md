@@ -48,6 +48,9 @@ were replaced on 2026-12-24). Do not write children's scripts for this channel a
 - `show`: 1–3 illustration names, exactly as written in `engine/data/emoji-names.txt`. Pick ones that
   clearly show what is being said.
 - `big`: optional, ≤ 16 characters, for a number or key word ("3 TA YURAK", "LIFT!").
+- `place` (optional, per scene): the background, when the words alone would not lead to it. One of: `avenue`, `beach`, `camp`, `choyxona`, `flat`, `hill`, `office`, `oldcity`, `orchard`, `park`, `reef`, `road`, `shop`, `space`, `stadium`, `street`, `town`, `yard`.
+  Without it the engine picks one from the words; most scripts need none.
+- `"snow": true` (optional, whole script): winter-holiday look with white parks and falling snow. Use it for New Year and Christmas.
 - `hook`: big headline for the first scene ("BILASIZMI?", "MAQOL", "INGLIZ TILI", or the question).
 - Titles ≤ 100 characters, one or two emoji, and `#shorts`.
 - Never copy text from other channels or websites. Write it in your own words.
@@ -94,6 +97,12 @@ Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters i
 - Same rules as all scripts: true facts only; both channels are for a general audience (`madeForKids: false`);
   a character's voice must fit the character: boys and men get a male voice, girls and women a female one
   (So'roqbek: Sardor, Max: Andrew).
+
+## Weekly film (every Friday, both channels)
+
+The user asked on 2026-12-24 for one film of about 5 minutes per channel every week, like the first pair, public on **Friday at
+20:00 Tashkent**. First new pair: Friday 2027-01-01. Each film is hand-made by the agent (this one does use the Claude plan;
+the daily cartoons do not). How to make, check, show and upload it: `longform/README.md`.
 
 ## Second daily Uzbek video (queue)
 
