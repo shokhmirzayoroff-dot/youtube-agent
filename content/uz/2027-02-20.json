@@ -1,7 +1,7 @@
 {
  "date": "2027-02-20",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Easier said than done — inglizcha ibora 😅 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Easier said than done\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "alarm clock"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: aytish qilishdan osonroq. Ma'nosi esa: gapirish oson, lekin bajarish qiyin!",
@@ -51,7 +51,7 @@
     "sleepy face",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Har kuni beshda turishmi? Aytish oson, qilish qiyin!",

@@ -1,7 +1,7 @@
 {
  "date": "2027-03-09",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "In the same boat — inglizcha ibora ⛵ Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"In the same boat\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "sailboat"
    ],
    "big": "IN THE SAME BOAT",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: bir qayiqda. Ma'nosi esa: bir xil holatda bo'lmoq!",
@@ -52,7 +52,7 @@
     "people hugging",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Xavotir olma, hammamiz bir xil holatdamiz.",

@@ -16,7 +16,9 @@ script into a video at 16:00 Tashkent and YouTube publishes it at 18:00 Tashkent
 7. Commit (`Add scripts for <first date> to <last date>`) and push to `main`.
 8. Finish with a short summary: dates, the 14 titles.
 
-You do not render or upload anything; GitHub Actions does that.
+You do not render or upload anything; GitHub Actions does that: `scripts/build_short.py` makes a 3D cartoon from the script
+(`scripts/cartoon.py`, see `cartoon/README.md`; hosts So'roqbek for uz and Max for en; since 2026-12-25). If the cartoon cannot be
+made, the old flat template (`scripts/make_video.py`) goes out instead and the run shows a warning: mention such days in the summary.
 
 ## English channel: general audience since 2026-12-24
 
@@ -53,7 +55,8 @@ were replaced on 2026-12-24). Do not write children's scripts for this channel a
 ### Qiziqarli Dunyo (uz)
 - Natural, simple Uzbek in Latin script. Use the straight apostrophe: o'z, g'oya, ma'no.
 - Write numbers as words where they are spoken ("uchta", "mingdan ortiq"); digits are fine in `big`.
-- English lessons: scenes with English speech get `"voice": "en-US-AnaNeural"`; explain in Uzbek.
+- The host So'roqbek is a boy, so the voice is always male (user, 2026-12-24): `uz-UZ-SardorNeural`, rate `+8%`. Never Madina or Ana.
+- English lessons: scenes with English speech get `"voice": "en-US-BrianNeural"`; explain in Uzbek.
 - Last scene: invite a comment + subscribe ("Izohda yozing va obuna bo'ling!").
 - Audience: general (teens and adults).
 
@@ -71,7 +74,7 @@ were replaced on 2026-12-24). Do not write children's scripts for this channel a
 
 ```json
 {
- "date": "2026-12-21", "channel": "uz", "voice": "uz-UZ-MadinaNeural", "rate": "+8%",
+ "date": "2026-12-21", "channel": "uz", "voice": "uz-UZ-SardorNeural", "rate": "+8%",
  "title": "...", "description": "...", "tags": ["..."],
  "hook": "BILASIZMI?",
  "scenes": [ {"say": "...", "show": ["octopus"], "big": "3 TA YURAK"} ]
@@ -87,9 +90,10 @@ Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters i
 - Pick that Saturday's topic from the existing script content/<ch>/<date>.json (or a better fitting one),
   keep its title/description/tags (update them if the story changes), and save the finished video as
   content/<ch>/<date>.mp4 next to it (under 50 MB). scripts/make_video.py then uploads that file instead
-  of rendering the template.
+  of rendering the daily cartoon.
 - Same rules as all scripts: true facts only; both channels are for a general audience (`madeForKids: false`);
-  uz uses the Madina voice, en the Andrew voice.
+  a character's voice must fit the character: boys and men get a male voice, girls and women a female one
+  (So'roqbek: Sardor, Max: Andrew).
 
 ## Second daily Uzbek video (queue)
 
@@ -97,4 +101,4 @@ Qiziqarli Dunyo also gets one finished video a day at 12:00 Tashkent, from the u
 - Queue: `content/uz-extra/NNN-slug.mp4` + `NNN-slug.json` (title, description, tags, `video`, optional `notBefore`). Sent in number order, one a day, by `.github/workflows/extra.yml`.
 - `content/extra.log` lists what went out; never edit it by hand. An empty queue just means no extra video that day.
 - Watch the video before writing its title. Keep files under 50 MB. Tell the user when fewer than 3 are left.
-- The 18:00 template video is separate and unaffected.
+- The 18:00 cartoon is separate and unaffected.

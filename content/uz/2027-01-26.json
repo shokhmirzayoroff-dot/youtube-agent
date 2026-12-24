@@ -1,7 +1,7 @@
 {
  "date": "2027-01-26",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Bite off more than you can chew — inglizcha ibora 🍔 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Bite off more than you can chew\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "hamburger"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: chaynay olganingdan ko'proq tishlamoq. Ma'nosi esa: kuchi yetmaydigan ishga qo'l urmoq!",
@@ -51,7 +51,7 @@
     "exploding head",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Kuching yetmaydigan ishni bo'yningga olma.",

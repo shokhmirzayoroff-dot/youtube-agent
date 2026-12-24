@@ -1,7 +1,7 @@
 {
  "date": "2027-02-16",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "No pain, no gain — inglizcha ibora 💪 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"No pain, no gain\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "flexed biceps"
    ],
    "big": "NO PAIN, NO GAIN",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: og'riqsiz yutuq yo'q. Ma'nosi esa: mehnatsiz natija bo'lmaydi!",
@@ -52,7 +52,7 @@
     "trophy",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Mashg'ulotni davom ettir! Mehnatsiz natija yo'q.",

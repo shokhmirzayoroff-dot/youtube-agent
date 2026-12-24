@@ -4,14 +4,17 @@ Daily YouTube Shorts for two channels:
 
 | Channel | Language | Template | Voice |
 |---|---|---|---|
-| Qiziqarli Dunyo | Uzbek | `FactsUz` | uz-UZ-MadinaNeural |
+| Qiziqarli Dunyo | Uzbek | `FactsUz` | uz-UZ-SardorNeural |
 | Wonder Buddies (English) | English, general audience (kids format until 2026-12-23) | `FactsEn` | en-US-AndrewNeural |
 
 ## How a video is made
 
 ```
-content/<uz|en>/<date>.json  ->  python scripts/make_video.py <script> out/
+content/<uz|en>/<date>.json  ->  python scripts/build_short.py <script> out/
 ```
+
+Since 2026-12-25 the picture is a 3D cartoon (`scripts/cartoon.py`, `cartoon/README.md`). The flat template below
+(`scripts/make_video.py`) is the fallback for a day on which the cartoon cannot be made.
 
 1. Voice for each scene (edge-tts, with word timings for captions)
 2. 3D illustrations (Microsoft Fluent Emoji, MIT); names in `engine/data/emoji-names.txt`
@@ -24,7 +27,7 @@ Output: `out/<channel>-<date>.mp4` and `out/<channel>-<date>.meta.json` (title, 
 
 ```json
 {
-  "date": "2026-12-16", "channel": "uz", "voice": "uz-UZ-MadinaNeural", "rate": "+8%",
+  "date": "2026-12-16", "channel": "uz", "voice": "uz-UZ-SardorNeural", "rate": "+8%",
   "title": "...", "description": "...", "tags": ["..."],
   "hook": "BILASIZMI?",
   "scenes": [ {"say": "spoken text", "show": ["honeybee"], "big": "optional big text"} ]

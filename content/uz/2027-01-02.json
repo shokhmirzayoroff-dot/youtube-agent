@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Once in a blue moon — inglizcha ibora 🌕 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Once in a blue moon\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "full moon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: ko'k oyda bir marta. Ma'nosi esa: juda kamdan-kam!",
@@ -51,7 +51,7 @@
     "blue circle",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Fast-fudni juda kamdan-kam yeyman.",

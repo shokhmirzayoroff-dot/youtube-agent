@@ -1,7 +1,7 @@
 {
  "date": "2027-01-23",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Better late than never — inglizcha ibora ⏰ Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Better late than never\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "alarm clock"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: hech qachondan ko'ra kech yaxshiroq. Ma'nosi esa: kech bo'lsa ham, umuman bo'lmaganidan yaxshi!",
@@ -51,7 +51,7 @@
     "smiling face with smiling eyes",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Nihoyat kelding! Hech qachondan ko'ra kech yaxshi.",

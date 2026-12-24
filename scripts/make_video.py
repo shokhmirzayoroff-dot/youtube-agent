@@ -16,7 +16,9 @@ CACHE = ENGINE / "public" / "cache"
 EMOJI_INDEX = json.loads((ENGINE / "data" / "emoji-index.json").read_text())
 EMOJI_BASE = "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/"
 COMPOSITION = {"uz": "FactsUz", "en": "FactsEn"}  # old en scripts with madeForKids use WonderBuddies
-DEFAULT_VOICE = {"uz": "uz-UZ-MadinaNeural", "en": "en-US-AndrewNeural"}
+# So'roqbek and Max are boys: only male voices. A little higher than the plain voice, so that So'roqbek sounds young.
+PITCH = {"uz-UZ-SardorNeural": "+30Hz", "en-US-BrianNeural": "+20Hz"}
+DEFAULT_VOICE = {"uz": "uz-UZ-SardorNeural", "en": "en-US-AndrewNeural"}
 GAP = 0.35  # seconds of silence between scenes
 PROXY = os.environ.get("HTTPS_PROXY") or None
 
@@ -46,7 +48,7 @@ async def tts(text, voice, rate, out_mp3, tries=5):
 
 async def tts_once(text, voice, rate, out_mp3):
     words = []
-    c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary", proxy=PROXY)
+    c = edge_tts.Communicate(text, voice, rate=rate, pitch=PITCH.get(voice, "+0Hz"), boundary="WordBoundary", proxy=PROXY)
     with open(out_mp3, "wb") as f:
         async for ch in c.stream():
             if ch["type"] == "audio":

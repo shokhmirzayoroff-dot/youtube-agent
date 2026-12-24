@@ -1,7 +1,7 @@
 {
  "date": "2027-03-13",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Learn by heart — inglizcha ibora ❤️ Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Learn by heart\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "red heart"
    ],
    "big": "LEARN BY HEART",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: yurak bilan o'rganmoq. Ma'nosi esa: yod olmoq!",
@@ -52,7 +52,7 @@
     "scroll",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Butun she'rni yod oldim.",

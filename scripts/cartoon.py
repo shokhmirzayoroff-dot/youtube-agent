@@ -69,15 +69,23 @@ NEAR = {"reef": W("beach"), "beach": W("reef, hill"), "space": W("hill, office")
         "office": W("flat, avenue, shop"), "flat": W("yard, office, street"), "choyxona": W("yard, street, shop"), "shop": W("avenue, office, choyxona"), "street": W("yard, avenue, flat"), "yard": W("street, choyxona, flat"), "avenue": W("street, office, shop"), "stadium": W("road, hill, avenue")}
 OUT = W("street, yard, avenue, beach, hill, oldcity, road, orchard, stadium")
 
+SPACE_WORDS = W("space, spacecraft, nasa, moon, mars, planet, planets, sun, galaxy, astronaut, astronauts, astronomy, apollo, kosmos, koinot, sayyora, sayyoralar, yulduz, yulduzlar, quyosh, galaktika, astronavt, kosmonavt, mars, yupiter, saturn")
+SPACE_FIT = {"space": 3.4, "office": 1.6, "flat": .4, "orchard": -3, "road": -3, "stadium": -3, "beach": -1.5, "reef": -3, "hill": -1, "street": -1, "shop": -3, "yard": -1, "avenue": -2}   # stars and mission control, no farms
+
+def about_space(script):
+    n = sum(e in THEME["space"] for s in script["scenes"] for e in s.get("show", []))
+    return n >= 3 and any(w in SPACE_WORDS for t in script.get("tags", []) for w in t.lower().split())
+
 def choose_places(script, rng):
     ch, S = script["channel"], script["scenes"]; allowed = UZ_PLACES if ch == "uz" else EN_PLACES
     allshow = [e for s in S for e in s.get("show", [])]; whole = {p: sum(e in THEME[p] for e in allshow) for p in allowed}
-    res = []; used = {}; top = max(allowed, key=lambda p: whole[p])
+    res = []; used = {}; top = max(allowed, key=lambda p: whole[p]); sky = about_space(script)
     for k, s in enumerate(S):
         best = {}
         for p in allowed:
             hit = sum((1.6 if i == 0 else 1) for i, e in enumerate(s.get("show", [])) if e in THEME[p])
             v = hit * 2 + min(whole[p], 4) * 0.45 + (0.5 if p in PLAIN[ch] else 0) + (1.3 if p in NEAR[top] else 0) + rng.random() * 0.8 - used.get(p, 0) * 1.5
+            if sky: v += SPACE_FIT.get(p, 0) + (used.get(p, 0) * 1.1 if p == "space" else 0)
             if res and res[-1] == p: v -= 9
             if p in ("stadium", "office", "shop") and not hit and p != top: v -= 1.5
             if p in ("reef", "space") and not hit and whole[p] < 2: v -= 9

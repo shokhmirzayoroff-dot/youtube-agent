@@ -1,7 +1,7 @@
 {
  "date": "2027-01-16",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Hit the sack — inglizcha ibora 😴 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Hit the sack\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "bed"
    ],
    "big": "HIT THE SACK",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: qopni urmoq. Ma'nosi esa: uxlashga yotmoq!",
@@ -52,7 +52,7 @@
     "sleeping face",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Juda charchadim, uxlashga yotaman.",

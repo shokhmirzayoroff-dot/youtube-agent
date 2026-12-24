@@ -23,11 +23,12 @@ concurrency: daily-shorts
 
 permissions:
   contents: write
+  actions: read   # to see what was already uploaded today
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 100   # the 3D cartoon takes 25-50 minutes; the old template is the fallback
     strategy:
       fail-fast: false
       matrix:
@@ -41,10 +42,13 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q edge-tts numpy requests
+          pip install -q edge-tts numpy scipy requests playwright
+          python -m playwright install --with-deps chromium
           cd engine && npm ci && npx remotion browser ensure
       - name: Pick script
         id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           D="${{ github.event.inputs.date }}"
           [ -z "$D" ] && D=$(TZ=Asia/Tashkent date +%F)
@@ -52,12 +56,15 @@ jobs:
           echo "date=$D" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^$D success" content/published.log 2>/dev/null; then
             echo "Already uploaded for $D"; exit 0; fi
+          # one channel can fail while the other one is already on YouTube: never upload that one twice
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(gh api "repos/${{ github.repository }}/actions/artifacts?name=uploaded-${{ matrix.channel }}-$D" --jq .total_count)" != "0" ]; then
+            echo "${{ matrix.channel }} is already uploaded for $D"; exit 0; fi
           C="${{ github.event.inputs.channel }}"
           if [ -n "$C" ] && [ "$C" != "both" ] && [ "$C" != "${{ matrix.channel }}" ]; then echo "Skipping ${{ matrix.channel }}"; exit 0; fi
           if [ -f "$F" ]; then echo "file=$F" >> "$GITHUB_OUTPUT"; else echo "::warning::No script $F"; fi
       - name: Build video
         if: steps.pick.outputs.file
-        run: python scripts/make_video.py "${{ steps.pick.outputs.file }}" out
+        run: python scripts/build_short.py "${{ steps.pick.outputs.file }}" out
       - name: Upload to YouTube
         if: steps.pick.outputs.file && github.event.inputs.mode != 'none'
         env:
@@ -71,7 +78,15 @@ jobs:
             python scripts/upload.py "$META" --private
           else
             python scripts/upload.py "$META" --publish-at "${{ steps.pick.outputs.date }}T13:00:00Z"
+            cp "$META" uploaded.json
           fi
+      - name: Remember the upload
+        if: steps.pick.outputs.file && hashFiles('uploaded.json') != ''
+        uses: actions/upload-artifact@v5
+        with:
+          name: uploaded-${{ matrix.channel }}-${{ steps.pick.outputs.date }}
+          path: uploaded.json
+          retention-days: 7
       - uses: actions/upload-artifact@v5
         if: always() && steps.pick.outputs.file
         with:

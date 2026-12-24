@@ -1,7 +1,7 @@
 {
  "date": "2027-01-09",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Spill the beans — inglizcha ibora 🤫 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Spill the beans\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "beans"
    ],
    "big": "SPILL THE BEANS",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: loviyani to'kib yubormoq. Ma'nosi esa: sirni oshkor qilib qo'ymoq!",
@@ -52,7 +52,7 @@
     "shushing face",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Kutilmagan bayram sirini kim aytib qo'ydi?",

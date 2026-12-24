@@ -1,7 +1,7 @@
 {
  "date": "2027-03-20",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Fingers crossed — inglizcha ibora 🤞 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Fingers crossed\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "crossed fingers"
    ],
    "big": "FINGERS CROSSED",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: barmoqlar chalishtirilgan. Ma'nosi esa: yaxshi natijaga umid qilmoq, omad tilamoq!",
@@ -52,7 +52,7 @@
     "four leaf clover",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Bugun imtihon natijalari chiqadi. Omad kulib boqsin!",

@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAMES = set((ROOT / "engine" / "data" / "emoji-names.txt").read_text().split("\n"))
+FEMALE = {"uz-UZ-MadinaNeural", "en-US-AnaNeural", "en-US-JennyNeural", "en-GB-SoniaNeural", "en-US-AriaNeural"}
 VOICES = {"uz-UZ-MadinaNeural", "uz-UZ-SardorNeural", "en-US-AnaNeural", "en-US-JennyNeural",
           "en-US-GuyNeural", "en-GB-SoniaNeural", "en-US-AriaNeural", "en-US-AndrewNeural", "en-US-BrianNeural"}
 WPS = {"uz": 2.3, "en": 2.6}  # rough speaking speed, words per second
@@ -41,6 +42,9 @@ def check(path):
         errs.append("add #shorts to the title or description")
     if s.get("voice") and s["voice"] not in VOICES:
         errs.append(f"unknown voice {s['voice']}")
+    used = {s.get("voice")} | {x.get("voice") for x in s.get("scenes", [])}
+    if s.get("date", "") >= "2026-12-25" and used & FEMALE:
+        errs.append("female voice, but the hosts (So'roqbek, Max) are boys: use Sardor, Brian or Andrew")
     if ch == "en":
         # Old child-directed scripts must keep the flag; new general-audience ones must not read like kids' videos.
         text = " ".join([s.get("title", ""), s.get("description", "")] + [x.get("say", "") for x in s.get("scenes", [])]).lower()

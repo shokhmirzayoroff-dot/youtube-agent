@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Under the weather — inglizcha ibora 🤒 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Under the weather\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "face with thermometer"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: ob-havo ostida. Ma'nosi esa: biroz betob bo'lmoq!",
@@ -51,7 +51,7 @@
     "cloud with rain",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Bugun o'zimni biroz yomon his qilyapman.",

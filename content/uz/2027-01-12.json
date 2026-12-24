@@ -1,7 +1,7 @@
 {
  "date": "2027-01-12",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "It's raining cats and dogs — inglizcha ibora 🌧️ Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"It's raining cats and dogs\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -29,7 +29,7 @@
    "show": [
     "cloud with rain"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: mushuk va itlar yog'yapti. Ma'nosi esa: shig'illab, juda kuchli yomg'ir yog'yapti!",
@@ -51,7 +51,7 @@
     "umbrella with rain drops",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Soyabon ol, tashqarida jala quyyapti!",

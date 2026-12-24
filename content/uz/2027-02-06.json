@@ -1,7 +1,7 @@
 {
  "date": "2027-02-06",
  "channel": "uz",
- "voice": "uz-UZ-MadinaNeural",
+ "voice": "uz-UZ-SardorNeural",
  "rate": "+8%",
  "title": "Keep an eye on — inglizcha ibora 👀 Ingliz tili 1 daqiqada #shorts",
  "description": "Inglizcha \"Keep an eye on\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
@@ -30,7 +30,7 @@
     "eye"
    ],
    "big": "KEEP AN EYE ON",
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "So'zma-so'z tarjimasi: ko'zni ustida tutmoq. Ma'nosi esa: kuzatib turmoq, qarab turmoq!",
@@ -52,7 +52,7 @@
     "backpack",
     "speech balloon"
    ],
-   "voice": "en-US-AnaNeural"
+   "voice": "en-US-BrianNeural"
   },
   {
    "say": "Ya'ni: Sumkamga qarab turolasanmi?",
