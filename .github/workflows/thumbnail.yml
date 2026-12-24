@@ -1,0 +1,37 @@
+name: Set video cover
+
+# Sets the cover of a long-form video that is already on YouTube. Started by hand only; uploads no video.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "File name without extension, e.g. uz-01-afandi-2026-yilda"
+        required: true
+      video_id:
+        description: "YouTube video id"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Set cover
+        env:
+          NAME: ${{ inputs.name }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: |
+          [[ "$NAME" =~ ^[a-z0-9-]+$ && "$VIDEO_ID" =~ ^[A-Za-z0-9_-]{11}$ ]] || { echo "Bad input"; exit 1; }
+          pip install -q requests
+          python scripts/set_thumbnail.py "longform/$NAME.json" "$VIDEO_ID"
