@@ -23,7 +23,7 @@ The first pair was approved on 2026-12-24.
    Never repeat a topic from the table above, from `content/topics.md` or from the daily scripts of the last month.
 2. **Voices: free only.** English: Kokoro (`en/voice.py`, `en/script.py`, `en/build.py`). Uzbek: edge-tts, `uz-UZ-SardorNeural`
    with a different pitch per man or boy, `uz-UZ-MadinaNeural` only for women and girls. The voice must fit the character on screen.
-   No ElevenLabs credits.
+   No ElevenLabs credits; if a film really needs them, ask the user first and name the cost (see AGENT.md).
 3. **Pictures.** Start from the sets of the first two films and the 18 daily places (`cartoon/src/dk_decor*.txt`), and add at least
    one new place per film. Every line has an action, every scene moves, no empty frame, natural colours, So'roqbek is not redesigned.
    Look at stills of every shot, fix, then render (`render_*.py` in chunks, `comp*.py`, `segs*.sh`).

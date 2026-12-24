@@ -39,6 +39,11 @@ were replaced on 2026-12-24). Do not write children's scripts for this channel a
 | Sat | Ingliz tili — 1 ibora | Places and inventions with a funny story |
 | Sun | Haftaning eng qiziq fakti | Space, or the wildest story of the week |
 
+## ElevenLabs: always ask first
+
+User's rule since 2026-12-24: before any ElevenLabs generation (speech, sound effects, music, images, video) ask the user and say how many
+credits it will cost (`estimate_only`). Generate only after a yes. The daily cartoons and the Friday films use free voices and need none.
+
 ## Rules for every script
 
 - **Facts must be true.** Only use facts you are sure of and that are widely documented. No myths
