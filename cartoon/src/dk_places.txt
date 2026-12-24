@@ -18,9 +18,12 @@ const PLACES: Record<string, Place> = {
   beach: { on: () => { BZ.visible = true; FOAM.visible = true; }, h: PB(4.3, SLOPE * 14.8, 14.8), d: [-0.06, 1], lights: ["day", "dusk"], ex: async (t) => { setTide(0.42, t); flock(t, PB(0, 0, 0)[0], 9, -30, 46, 0.8, true); } },
   reef: { on: () => { UZ.visible = true; }, h: PU(1.5, 0.1, 1.6), d: [-0.12, 1], lights: ["sea"], float: true, ex: fish },
   space: { on: () => { SPZ.visible = true; SMOON.visible = false; BULGE.visible = AXIS.visible = false; EARTH.rotation.z = -0.4; SUNG.visible = true; }, h: PS6(2.2, 1.2, 8), d: [0.2, 1], lights: ["space"], float: true, ex: async (t) => { EARTHM.rotation.y = -3.83 + t * 0.05; NEB.visible = true; NEB.position.set(cam.position.x + (PS6(2.2, 0, 8)[0] - cam.position.x) * 14, PS6(0, 0, 0)[1] + 8, PS6(0, 0, -160)[2]); NEB.lookAt(cam.position); } },
-  hill: { on: () => { NDZ.visible = true; }, h: PN7(2.6, 22, 8), d: [0.35, -1], lights: ["day", "dusk"], ex: async (t) => flock(t, PN7(0, 0, 0)[0], 34, 90, 120, 1.6, true) },
+  hill: { on: () => { NDZ.visible = true; sun.castShadow = false; }, h: PN7(1.0, 22, 2.2), d: [0.35, -1], lights: ["day", "dusk"], ex: async (t) => flock(t, PN7(0, 0, 0)[0], 34, 90, 120, 1.6, true) },
   oldcity: { on: () => { KZ.visible = true; }, h: PK(0.2, 0, 0), d: [0.15, 1], lights: ["day", "dusk", "night"], ex: folk },
   road: { on: () => { LZ.visible = true; }, h: PL4(0.3, 0, -0.6), d: [0, 1], lights: ["day", "dusk"], ex: async (t) => { await COW.draw(W.cow({ chew: Math.round(Math.sin(t * 7) * 5) / 5, look: 0, nod: Math.round(3 * Math.sin(t * 1.6)) })); COW.at(...PL4(-3.4, 0, -6.5), 1); flock(t, PL4(0, 0, 0)[0], 18, -50, 90, 1.1, true); } },
   orchard: { on: () => { LZ.visible = true; }, h: PL4(14.2, 0, -2.6), d: [0, 1], lights: ["day", "dusk"] },
+  park: { on: () => { PARKZ.visible = true; }, h: [40000, 0, 0], d: [0, 1], lights: ["day", "dusk"], ex: async (t) => flock(t, 40000, 17, -60, 90, 1.2, true) },
+  camp: { on: () => { CAMPZ.visible = true; STARS6.visible = true; SKYMOON.visible = SKYMOONG.visible = true; SKYMOON.position.set(cam.position.x + 13, 27, -120); SKYMOON.scale.setScalar(5); SKYMOONG.position.set(cam.position.x + 13, 27, -121); SKYMOONG.scale.setScalar(22); }, h: [42000, 0, 0], d: [0, 1], lights: ["night"] },
+  town: { on: () => { TOWNZ.visible = true; }, h: [44000, 0, 0], d: [0, 1], lights: ["day", "dusk"], ex: async (t) => flock(t, 44000, 19, -60, 90, 1.2, true) },
   stadium: { on: () => { FZ4.visible = true; }, h: PF4(1.5, 0, 0.6), d: [1, 0.42], lights: ["day", "dusk"] },
 };

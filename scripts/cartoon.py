@@ -61,16 +61,20 @@ THEME = {
     "yard": W("house, people hugging, child, baby, red heart, cat, dog, seedling, bird, hammer, old man, deciduous tree"),
     "avenue": W("bus, cityscape, racing car, automobile, taxi, school, telephone, mobile phone, person running, scissors, convenience store, backpack, umbrella with rain drops, cloud with rain"),
     "stadium": W("person running, trophy, 1st place medal, soccer ball, tennis, flexed biceps, stopwatch, dashing away, party popper, person lifting weights, boxing glove, raised fist, crossed fingers, clapping hands, rooster, man dancing, woman dancing, musical notes, fireworks"),
+    "park": W("bicycle, person running, dog, balloon, child, baby, kite, duck, swan, soft ice cream, soccer ball, umbrella with rain drops, seedling, bird, dove, butterfly, people hugging, clapping hands, deciduous tree, wrapped gift, guitar"),
+    "camp": W("full moon, crescent moon, owl, bat, wolf, bear, fire, tent, wood, telescope, milky way, sleeping face, snow-capped mountain, hot beverage, snowman, snowflake, candle, violin"),
+    "town": W("bus, cityscape, automobile, taxi, police officer, police car, newspaper, telephone, money with wings, office building, hamburger, pizza, delivery truck, convenience store, briefcase, umbrella with rain drops, bicycle, classical building, credit card, department store"),
 }
-UZ_PLACES = ["street", "yard", "avenue", "flat", "office", "choyxona", "shop", "beach", "reef", "space", "hill", "oldcity", "road", "orchard", "stadium"]
-EN_PLACES = ["office", "flat", "beach", "reef", "space", "hill", "oldcity", "road", "orchard", "stadium"]   # no Uzbek shop signs
-PLAIN = {"uz": ["street", "avenue", "yard", "hill", "flat", "choyxona", "office", "stadium"], "en": ["road", "hill", "flat", "stadium", "orchard", "beach", "office"]}
+UZ_PLACES = ["street", "yard", "avenue", "flat", "office", "choyxona", "shop", "beach", "reef", "space", "hill", "oldcity", "road", "orchard", "stadium", "park", "camp", "town"]
+EN_PLACES = ["office", "flat", "beach", "reef", "space", "hill", "oldcity", "road", "orchard", "stadium", "park", "camp", "town"]   # no Uzbek shop signs
+PLACE_NAMES = set(THEME)
+PLAIN = {"uz": ["street", "avenue", "yard", "hill", "flat", "choyxona", "office", "stadium", "park"], "en": ["road", "hill", "flat", "stadium", "orchard", "beach", "office", "park", "town"]}
 NEAR = {"reef": W("beach"), "beach": W("reef, hill"), "space": W("hill, office"), "oldcity": W("hill, beach, street, choyxona"), "orchard": W("road, hill, yard"), "road": W("orchard, hill"), "hill": W("orchard, road, beach"),
-        "office": W("flat, avenue, shop"), "flat": W("yard, office, street"), "choyxona": W("yard, street, shop"), "shop": W("avenue, office, choyxona"), "street": W("yard, avenue, flat"), "yard": W("street, choyxona, flat"), "avenue": W("street, office, shop"), "stadium": W("road, hill, avenue")}
-OUT = W("street, yard, avenue, beach, hill, oldcity, road, orchard, stadium")
+        "office": W("flat, avenue, shop"), "flat": W("yard, office, street"), "choyxona": W("yard, street, shop"), "shop": W("avenue, office, choyxona"), "street": W("yard, avenue, flat"), "yard": W("street, choyxona, flat"), "avenue": W("street, office, shop"), "stadium": W("road, hill, avenue, park"), "park": W("orchard, street, avenue, town, hill"), "camp": W("hill, orchard, road, space"), "town": W("avenue, office, park, flat, shop")}
+OUT = W("street, yard, avenue, beach, hill, oldcity, road, orchard, stadium, park, town")
 
 SPACE_WORDS = W("space, spacecraft, nasa, moon, mars, planet, planets, sun, galaxy, astronaut, astronauts, astronomy, apollo, kosmos, koinot, sayyora, sayyoralar, yulduz, yulduzlar, quyosh, galaktika, astronavt, kosmonavt, mars, yupiter, saturn")
-SPACE_FIT = {"space": 3.4, "office": 1.6, "flat": .4, "orchard": -3, "road": -3, "stadium": -3, "beach": -1.5, "reef": -3, "hill": -1, "street": -1, "shop": -3, "yard": -1, "avenue": -2}   # stars and mission control, no farms
+SPACE_FIT = {"space": 3.4, "office": 1.6, "flat": .4, "orchard": -3, "road": -3, "stadium": -3, "beach": -1.5, "reef": -3, "hill": -1, "street": -1, "shop": -3, "yard": -1, "avenue": -2, "camp": 2.2, "park": -2.5, "town": -2.5}   # stars and mission control, no farms
 
 def about_space(script):
     n = sum(e in THEME["space"] for s in script["scenes"] for e in s.get("show", []))
@@ -78,6 +82,7 @@ def about_space(script):
 
 def choose_places(script, rng):
     ch, S = script["channel"], script["scenes"]; allowed = UZ_PLACES if ch == "uz" else EN_PLACES
+    if script.get("snow"): allowed = ["park", "camp", "town", "office", "flat"] + (["choyxona"] if ch == "uz" else [])   # winter holidays
     allshow = [e for s in S for e in s.get("show", [])]; whole = {p: sum(e in THEME[p] for e in allshow) for p in allowed}
     res = []; used = {}; top = max(allowed, key=lambda p: whole[p]); sky = about_space(script)
     for k, s in enumerate(S):
@@ -89,9 +94,10 @@ def choose_places(script, rng):
             if res and res[-1] == p: v -= 9
             if p in ("stadium", "office", "shop") and not hit and p != top: v -= 1.5
             if p in ("reef", "space") and not hit and whole[p] < 2: v -= 9
+            if p == "camp" and not hit and not sky: v -= 3   # night only when the words call for it
             if p == "oldcity" and ch == "en" and not hit: v -= 4
             best[p] = v
-        p = max(best, key=best.get); res.append(p); used[p] = used.get(p, 0) + 1
+        p = s["place"] if s.get("place") in PLACE_NAMES else max(best, key=best.get); res.append(p); used[p] = used.get(p, 0) + 1   # a script may name the place itself
     return res
 
 def norm(s): return re.sub(r"[^\w']", "", s.lower().replace("’", "'").replace("ʻ", "'").replace("‘", "'"))
@@ -124,11 +130,13 @@ def svg_uri(name):
                 time.sleep(2 * k + 1)
     return "data:image/svg+xml;base64," + base64.b64encode(natural(f.read_text(encoding="utf8"), key).encode()).decode()
 
+LIFT = {"speaking head": (205, .38), "busts in silhouette": (205, .38), "footprints": (28, .42), "paw prints": (28, .42), "chess pawn": (36, .4), "people hugging": (200, .36), "musical notes": (188, .5), "musical note": (188, .5)}   # drawn almost black: give them a colour that reads at night too
 RECOLOUR = {"bird": (28, .42, .82)}   # name: hue, saturation, lightness factor (the set draws it hot pink)
 def natural(svg, name):
     """The Fluent set uses neon pinks and magentas. Turn them into natural reds and soft pinks (standing colour rule)."""
     def fix(m):
         h = m[1]; r, g, b = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]; H, L, S = colorsys.rgb_to_hls(r, g, b); H *= 360
+        if name in LIFT: return "#" + "".join(f"{round(v * 255):02X}" for v in colorsys.hls_to_rgb(LIFT[name][0] / 360, .32 + L * .56, LIFT[name][1]))
         if S < .5 or not 280 <= H <= 352: return m[0]
         if name in RECOLOUR: H, S, L = RECOLOUR[name][0], RECOLOUR[name][1], L * RECOLOUR[name][2]
         else: H, S = 356 + (H - 356) * .3, S * (.78 if L < .62 else .7)
@@ -199,7 +207,7 @@ def plan(script, work):
     if script.get("hook"): h1 = min([2.3] + [b["t0"] - 0.05 for b in bigs]); bigs.insert(0, dict(t0=0.0, t1=max(1.2, h1), s=script["hook"].upper(), c="#ffd447"))
     L = scenes[-1]; ct = L["t0"] + 0.35; press = ct + min(1.7, (total - ct) * 0.5); fx += [(ct, "pop:bob"), (press, "press")]
     T = dict(uz=dict(text="OBUNA BO'LING", done="OBUNA BO'LDINGIZ"), en=dict(text="SUBSCRIBE", done="SUBSCRIBED"))[ch]
-    DK = dict(host="boy" if ch == "uz" else "max", TOTAL=total, scenes=scenes, bigs=bigs, wipes=wipes, caps=C, cta=dict(t0=ct, t1=total, **T), img=img)
+    DK = dict(host="boy" if ch == "uz" else "max", TOTAL=total, scenes=scenes, bigs=bigs, wipes=wipes, caps=C, snow=bool(script.get("snow")), cta=dict(t0=ct, t1=total, **T), img=img)
     return DK, parts, sorted(fx), places
 
 def decode(p, ch=1):

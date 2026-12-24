@@ -22,7 +22,8 @@
    "show": [
     "military helmet",
     "christmas tree"
-   ]
+   ],
+   "place": "park"
   },
   {
    "say": "On Christmas Eve, German troops put candles on small trees and started singing carols.",
@@ -30,14 +31,16 @@
     "candle",
     "musical notes"
    ],
-   "big": "1914"
+   "big": "1914",
+   "place": "camp"
   },
   {
    "say": "The British across the field answered with their own songs. Basically, a war turned into a sing off.",
    "show": [
     "speaking head",
     "musical notes"
-   ]
+   ],
+   "place": "camp"
   },
   {
    "say": "Then men from both sides walked into no man's land, shook hands, and swapped food, buttons and tobacco.",
@@ -45,28 +48,33 @@
     "handshake",
     "wrapped gift"
    ],
-   "big": "TRUCE"
+   "big": "TRUCE",
+   "place": "park"
   },
   {
    "say": "In some places they even kicked a football around.",
    "show": [
     "soccer ball",
     "snowflake"
-   ]
+   ],
+   "place": "park"
   },
   {
    "say": "The generals were furious, and gave strict orders that it must never happen again.",
    "show": [
     "pouting face",
     "scroll"
-   ]
+   ],
+   "place": "office"
   },
   {
    "say": "Follow for one strange true story every day. And merry Christmas!",
    "show": [
     "santa claus",
     "glowing star"
-   ]
+   ],
+   "place": "town"
   }
- ]
+ ],
+ "snow": true
 }
