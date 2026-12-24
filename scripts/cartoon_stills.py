@@ -10,7 +10,7 @@ async def go(work, out, ts, w=300, cols=7):
     async with async_playwright() as p:
         kw = {"executable_path": os.environ["CARTOON_BROWSER"]} if os.environ.get("CARTOON_BROWSER") else {}
         br = await p.chromium.launch(args=ARGS, **kw); pg = await br.new_page(viewport={"width": 540, "height": 960}, device_scale_factor=2); pg.on("pageerror", lambda e: print("ERR", str(e)[:300]))
-        await pg.goto(f"http://127.0.0.1:{s.server_address[1]}/dk.html"); await pg.wait_for_function("window.ready===true", timeout=100000); await pg.wait_for_timeout(400)
+        await pg.goto(f"http://127.0.0.1:{s.server_address[1]}/dk.html", wait_until="commit"); await pg.wait_for_function("window.ready===true", timeout=100000); await pg.wait_for_timeout(400)
         for t in ts: await pg.evaluate(f"R({t})"); ims.append(Image.open(io.BytesIO(await pg.screenshot(type="jpeg", quality=90))).resize((w, w * 16 // 9), Image.LANCZOS))
         await br.close()
     h = w * 16 // 9; S = Image.new("RGB", (cols * (w + 6), ((len(ims) + cols - 1) // cols) * (h + 6)), "white")

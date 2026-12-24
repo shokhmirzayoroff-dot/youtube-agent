@@ -11,7 +11,7 @@ function caps(t){const c=DK.caps;let g=null;for(const q of c){if(t>=q.t0-0.04&&t
   return `<g transform="translate(270,752) scale(${(0.72+0.28*k0).toFixed(3)}) translate(-270,-752)">${s}</g>`}
 // ---- big sticker words
 function slam(t,t0,t1,s,col='#ffd447'){const k=(t-t0)/0.3;if(k<0||t>t1)return '';const out=Math.max(0,(t-t1+0.18)/0.18);let ls=[s];const full=wd(s,70);if(full>470&&s.includes(' ')){const w=s.split(' ');let b=1,bd=1e9;for(let i=1;i<w.length;i++){const d=Math.abs(wd(w.slice(0,i).join(' '),70)-wd(w.slice(i).join(' '),70));if(d<bd){bd=d;b=i}}ls=[w.slice(0,b).join(' '),w.slice(b).join(' ')]}
-  const fs=Math.min(ls.length>1?66:84,470/Math.max(...ls.map(l=>wd(l,1)*1)));const sc=(k<1?2.3-1.3*bk(k):1)*(1-out),rot=-3+1.1*Math.sin(t*2.2)+(k<1?(1-k)*-9:0);
+  const fs=Math.min(ls.length>1?66:84,470/Math.max(...ls.map(l=>wd(l,1)*1)));const sc=(k<1?(t0<=0?1.32-0.32*bk(k):2.3-1.3*bk(k)):1)*(1-out),rot=-3+1.1*Math.sin(t*2.2)+(k<1?(1-k)*(t0<=0?-3:-9):0);
   const g=ls.map((l,i)=>{const y=(i-(ls.length-1)/2)*fs*1.02+fs*0.35;return [7,5,3].map(d=>TXT(d*0.5,y+d,l,fs,PLUM,fs*0.26)).join('')+TXT(0,y,l,fs,i%2&&ls.length>1?'#fff':col,fs*0.24)}).join('');
   return `<g transform="translate(270,${ls.length>1?172:160}) rotate(${f1(rot*10)/10}) scale(${Math.max(0,sc).toFixed(3)})">${g}</g>`}
 // ---- wipe between places

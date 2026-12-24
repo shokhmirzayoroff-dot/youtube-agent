@@ -1,5 +1,5 @@
 (() => {
-  // node_modules/three/build/three.module.js
+  // ../../../claude/nb/node_modules/three/build/three.module.js
   var REVISION = "170";
   var CullFaceNone = 0;
   var CullFaceBack = 1;
@@ -22220,7 +22220,7 @@ void main() {
     }
   }
 
-  // node_modules/postprocessing/build/index.js
+  // ../../../claude/nb/node_modules/postprocessing/build/index.js
   var fullscreenGeometry = /* @__PURE__ */ (() => {
     const vertices = new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]);
     const uvs = new Float32Array([0, 0, 2, 0, 0, 2]);
@@ -29135,7 +29135,7 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
     g.globalCompositeOperation = "source-over";
   });
 
-  // node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
+  // ../../../claude/nb/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
   function mergeGeometries(geometries, useGroups = false) {
     const isIndexed = geometries[0].index !== null;
     const attributesUsed = new Set(Object.keys(geometries[0].attributes));
@@ -29646,7 +29646,7 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
   };
   var UB = new BoxGeometry(1, 1, 1);
 
-  // src/dk.ts
+  // dk.ts
   var W = window;
   var MODE = "mix";
   var D = W.D;
@@ -33617,7 +33617,7 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
     yard: { on: () => yard(), h: PM(0.6, 0.012, 7.6), d: [-0.1, -1], lights: ["day", "dusk"] },
     avenue: { on: () => {
       RZ.visible = true;
-    }, h: [80, 0.16, 16.2], d: [-0.92, -0.4], lights: ["day", "dusk"], ex: traffic },
+    }, h: [76.4, 0.16, 16.5], d: [-0.92, -0.34], lights: ["day", "dusk"], ex: traffic },
     flat: { on: () => {
       IZ.visible = true;
       IZWIN[0].visible = true;
@@ -33629,7 +33629,7 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
       OFZ.visible = true;
       OFWIN[0].visible = true;
       OFWIN[1].visible = false;
-    }, h: PO(0.6, 0, 2.9), d: [0.12, 1], lights: ["indoor"], wide: 5.6 },
+    }, h: PO(0.1, 0, 4.25), d: [0.08, 1], lights: ["indoor"], wide: 5.6 },
     choyxona: { on: () => {
       CHZ.visible = true;
     }, h: PC(0.3, 0, 1.7), d: [0.1, 1], lights: ["dusk", "night"] },
@@ -33639,7 +33639,10 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
     beach: { on: () => {
       BZ.visible = true;
       FOAM.visible = true;
-    }, h: PB(0, SLOPE * 13, 13), d: [0.05, 1], lights: ["day", "dusk"], ex: async (t) => setTide(0.42, t) },
+    }, h: PB(4.3, SLOPE * 14.8, 14.8), d: [-0.06, 1], lights: ["day", "dusk"], ex: async (t) => {
+      setTide(0.42, t);
+      flock(t, PB(0, 0, 0)[0], 9, -30, 46, 0.8, true);
+    } },
     reef: { on: () => {
       UZ.visible = true;
     }, h: PU(1.5, 0.1, 1.6), d: [-0.12, 1], lights: ["sea"], float: true, ex: fish },
@@ -33738,8 +33741,9 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
     const K = { W: { a: [0.9 * sd, 2.3, P2.wide ?? 6.6], b: [0.35 * sd, 1.6, (P2.wide ?? 6.6) - 1.5], l: [0, 1.12, 0], f: 46 }, M: { a: [0.45 * sd, 1.5, 4.7], b: [0.12 * sd, 1.35, 4.05], l: [0, 1, 0], f: 46 }, C: { a: [-0.3 * sd, 1.32, 2.75], b: [-0.08 * sd, 1.36, 2.3], l: [0.06 * sd, 1.12, 0], f: 46 }, H: { a: [-0.65 * sd, 0.75, 4.3], b: [0.2 * sd, 0.95, 3.65], l: [0, 1.05, 0], f: 48 } }[sh.k];
     const kick = sc.bigT != null && t >= sc.bigT && t < sc.bigT + 0.3 ? 0.05 * Math.cos((t - sc.bigT) * 70) * (1 - (t - sc.bigT) / 0.3) : 0;
     const whip = t - sh.t < 0.22 ? (1 - (t - sh.t) / 0.22) ** 2 : 0;
-    const cp = K.a.map((v, i) => mix2(v, K.b[i], k));
-    const p = at(cp[0] + whip * 0.8 * sd, Math.max(0.35, cp[1] + (P2.dy ?? 0)), cp[2]), l = at(K.l[0], K.l[1] + kick + (sc.big && sh.k !== "C" ? 0.12 : 0), K.l[2]);
+    const near = sc.big || sh.si === 0 && DK.bigs.length && DK.bigs[0].t0 === 0 || sh.si === DK.scenes.length - 1 ? 1 : 0.88;
+    const cp = K.a.map((v, i) => mix2(v, K.b[i], k) * (i === 2 ? near : 1));
+    const p = at(cp[0] + whip * 0.8 * sd, Math.max(0.35, cp[1] + (P2.dy ?? 0)), cp[2]), l = at(K.l[0], K.l[1] + (near < 1 && sh.k !== "C" ? 0.05 : 0) + kick + (sc.big && sh.k !== "C" ? 0.12 : 0), K.l[2]);
     cam.position.copy(p);
     cam.up.set(0, 1, 0);
     cam.lookAt(l);
@@ -33808,7 +33812,7 @@ vec3 outgoingLight = diffuseColor.rgb * tintK;
       q0.g.visible = true;
       q0.g.position.copy(q);
       q0.g.scale.setScalar(Math.max(0.01, s * inn));
-      q0.g.rotation.set(0, Math.atan2(cam.position.x - q.x, cam.position.z - q.z) + ry + (1 - Math.min(1, a / 0.36)) * 2.2, 0);
+      q0.g.rotation.set(0, Math.atan2(cam.position.x - q.x, cam.position.z - q.z) + ry * Math.min(1, a / 0.6) + (1 - Math.min(1, a / 0.36)) * 0.95, 0);
       q0.g.rotateZ(rz);
       if (j === 0 && GR.includes(m) && !P2.float) {
         SHB.visible = true;

@@ -145,7 +145,7 @@ def plan(script, work):
         props = [dict(n=e, m=motion(e), t=round(t0 + 0.16 if i == 0 else near(t0 + d * (0.08 + 0.84 * i / len(pics))) - 0.06, 3)) for i, e in enumerate(pics)]
         side = 1 if k % 2 == 0 else -1; bigT = None
         if s.get("big"):
-            toks = [norm(x) for x in s["big"].split() if len(norm(x)) > 2]; hit = [a[0] for a in w if any(norm(a[2])[:4] == x[:4] for x in toks)]
+            toks = [norm(x) for x in s["big"].split() if len(norm(x)) > 2]; hit = next((h for h in ([a[0] for a in w if norm(a[2])[:4] == x[:4]] for x in toks) if h), [])
             bigT = round(max(t0 + 0.35, (hit[0] if hit else near(t0 + d * 0.42)) - 0.05), 3); bigs.append(dict(t0=bigT, t1=round(min(t1 - 0.12, bigT + 3.4), 3), s=s["big"].upper(), c=["#ffd447", "#ffffff"][0])); fx.append((bigT, "big"))
         # shots: cut on a word, 2 or 3 per scene
         pat = (["W", "M"] if last else [["W", "M"], ["M", "C"], ["W", "H"], ["M", "H"], ["C", "M"]][(k + acc) % 5]) if props else ["M", "C"]
@@ -163,7 +163,7 @@ def plan(script, work):
             A.append([mt, a]); g = mt + rng.uniform(0.95, 1.3); stop = seq[i + 1][0] if i + 1 < len(seq) else t1
             while g < stop - 0.45: A.append([round(g, 2), idle[j % 5]]); j += 1; g += rng.uniform(0.85, 1.35)
         if last: A = [[t0 - 9, "rest"], [t0 + 0.15, "wave"], [t0 + 1.5, "both"], [t0 + 2.7, pt], [t1 - 0.9, "wave"]]
-        qm, ex = s["say"].count("?"), s["say"].count("!"); e1 = expr or ("open" if qm else "laugh" if ex else ["smile", "smirk", "smile"][k % 3])
+        qm, ex = s["say"].count("?"), s["say"].count("!"); e1 = expr or ("open" if qm else "laugh" if ex and (k == n - 1 or rng.random() < 0.35) else ["smile", "smirk", "open", "smile"][(k + acc) % 4])
         enter = "hop" if k == 0 else ["run", "drop", "hop"][(k + acc) % 3]; indoor = places[k] not in OUT
         scenes.append(dict(t0=t0, t1=t1, place=places[k], light=None if indoor else light, expr=e1, expr2="smile" if e1 != "smile" else "laugh", arms=A, props=props, shots=shots, big=bool(s.get("big")), bigT=bigT, enter=enter))
         if scenes[-1]["light"] is None: del scenes[-1]["light"]
@@ -209,7 +209,7 @@ async def worker(url, frames, out, log):
     async with async_playwright() as p:
         kw = {"executable_path": os.environ["CARTOON_BROWSER"]} if os.environ.get("CARTOON_BROWSER") else {}
         br = await p.chromium.launch(args=ARGS, **kw); pg = await br.new_page(viewport={"width": 540, "height": 960}, device_scale_factor=2); errs = []
-        pg.on("pageerror", lambda e: errs.append(str(e)[:300])); await pg.goto(url); await pg.wait_for_function("window.ready===true", timeout=180000); await pg.wait_for_timeout(400)
+        pg.on("pageerror", lambda e: errs.append(str(e)[:300])); await pg.goto(url, wait_until="commit", timeout=240000); await pg.wait_for_function("window.ready===true", timeout=400000); await pg.wait_for_timeout(400)
         while True:
             try: f = frames.pop(0)
             except IndexError: break
