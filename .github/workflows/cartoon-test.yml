@@ -14,7 +14,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -27,6 +27,11 @@ jobs:
       - name: Build
         env:
           FILE: ${{ github.event.inputs.file }}
-        run: python scripts/cartoon.py "$FILE" out
+        run: python scripts/build_short.py "$FILE" out
+      - name: Contact sheet (as text in the log)
+        run: |
+          f=$(ls out/*.mp4 | head -1); ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"
+          ffmpeg -v error -y -i "$f" -vf "fps=1/2,scale=135:-1,tile=9x3" -frames:v 1 -q:v 6 sheet.jpg
+          echo SHEET-BEGIN; base64 -w 180 sheet.jpg; echo SHEET-END
       - uses: actions/upload-artifact@v5
         with: { name: cartoon, path: "out/*.mp4", retention-days: 5 }

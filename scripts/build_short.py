@@ -4,11 +4,29 @@
 
 A finished content/<channel>/<date>.mp4 (a prebuilt special) is still used as it is, by make_video.py.
 """
-import json, os, subprocess, sys
+import datetime, json, os, signal, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LIMIT = int(os.environ.get("CARTOON_LIMIT_MIN", "32")) * 60
+LIMIT = int(os.environ.get("CARTOON_LIMIT_MIN", "65"))   # minutes; GitHub needs about 0.8 minutes per second of video
+PUBLISH_UTC = 13                                          # 18:00 Tashkent
+
+
+def minutes(day):
+    """how long the cartoon may take: never so long that today's video would miss 18:00 Tashkent"""
+    now = datetime.datetime.now(datetime.timezone.utc); pub = datetime.datetime.fromisoformat(f"{day}T{PUBLISH_UTC}:00:00+00:00"); left = (pub - now).total_seconds() / 60 - 20
+    return LIMIT if left <= -20 or left > LIMIT else left
+
+
+def cartoon(path, out, limit):
+    """run the cartoon builder in its own process group, so that its browsers stop with it"""
+    p = subprocess.Popen([sys.executable, str(HERE / "cartoon.py"), str(path), out], start_new_session=True)
+    try:
+        code = p.wait(timeout=limit * 60)
+    except subprocess.TimeoutExpired:
+        os.killpg(p.pid, signal.SIGKILL); p.wait(); raise
+    if code:
+        raise subprocess.CalledProcessError(code, "cartoon.py")
 
 
 def good(mp4, meta):
@@ -26,7 +44,10 @@ def main(path, out="out"):
     path = Path(path); s = json.loads(path.read_text()); name = f"{s['channel']}-{s['date']}"; mp4 = Path(out) / f"{name}.mp4"; meta = Path(out) / f"{name}.meta.json"
     if not path.with_suffix(".mp4").exists():
         try:
-            subprocess.run([sys.executable, str(HERE / "cartoon.py"), str(path), out], check=True, timeout=LIMIT)
+            m = minutes(s["date"])
+            if m < 20:
+                raise subprocess.TimeoutExpired("cartoon.py", 0)
+            cartoon(path, out, m)
             if good(mp4, meta):
                 print("CARTOON OK", mp4); return
             print("::warning::The cartoon file did not pass the check, using the old template")
