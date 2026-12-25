@@ -26,6 +26,8 @@ if [ -z "$NOVOICE" ]; then
   # speech recognition for the word check (tts/check.py)
   if [ ! -d tts/omni ]; then mkdir -p tts/omni; N=sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12
     curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$N.tar.bz2 | tar xj -C tts/omni; fi
+  # English word check, better than check.py under music (tts/check_en.py)
+  E=sherpa-onnx-whisper-base.en; [ -d tts/$E ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$E.tar.bz2 | tar xj -C tts
   # English with emotion
   command -v uv >/dev/null || pip install --break-system-packages -q uv
   [ -x tts/vc/bin/python ] || { uv venv -q --python 3.11 tts/vc; uv pip install -q --python tts/vc/bin/python -r tts/req_en.txt; }

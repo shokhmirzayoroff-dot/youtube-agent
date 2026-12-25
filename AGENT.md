@@ -101,7 +101,9 @@ Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters i
   of rendering the daily cartoon.
 - Same rules as all scripts: true facts only; both channels are for a general audience (`madeForKids: false`);
   a character's voice must fit the character: boys and men get a male voice, girls and women a female one
-  (So'roqbek: Sardor, Max: Andrew).
+  (So'roqbek: Sardor, Max: Andrew). The special may use the approved Google cast of the Friday films instead (`longform/README.md`), if that
+  day's free requests are enough for both.
+- Source of the first special, with notes for the next one: `longform/src/special_hitbooks/README.md`.
 
 ## Weekly film (every Friday, both channels)
 
