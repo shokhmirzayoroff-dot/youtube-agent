@@ -1,0 +1,70 @@
+{
+ "date": "2027-03-27",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Butterflies in my stomach — inglizcha ibora 🦋 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"Butterflies in my stomach\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "butterflies in my stomach",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Butterflies in my stomach.",
+   "show": [
+    "butterfly"
+   ],
+   "big": "BUTTERFLIES",
+   "voice": "en-US-BrianNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: qornimda kapalaklar bor. Ma'nosi esa: juda hayajondaman!",
+   "show": [
+    "butterfly",
+    "anxious face with sweat"
+   ]
+  },
+  {
+   "say": "Muhim ish oldidan yuragingiz tez ursa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "butterfly"
+   ]
+  },
+  {
+   "say": "I have a job interview today. I have butterflies in my stomach.",
+   "show": [
+    "butterfly",
+    "speech balloon"
+   ],
+   "voice": "en-US-BrianNeural"
+  },
+  {
+   "say": "Ya'ni: Bugun ish suhbatim bor. Juda hayajondaman.",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "date": "2027-03-22",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Squirrels Fake Burying Nuts to Fool Thieves 🐿️ #shorts",
+ "description": "The hole is real. The nut is not in it.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
+ "tags": [
+  "animals",
+  "squirrels",
+  "nature",
+  "animal behaviour",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "FAKE NUT",
+ "scenes": [
+  {
+   "say": "Squirrels pretend to bury nuts. On purpose.",
+   "show": [
+    "chipmunk",
+    "chestnut"
+   ],
+   "place": "park"
+  },
+  {
+   "say": "A grey squirrel digs a hole, then covers it up nicely. The nut is still in its mouth.",
+   "show": [
+    "hole",
+    "chipmunk"
+   ],
+   "big": "EMPTY HOLE",
+   "place": "park"
+  },
+  {
+   "say": "It does this because other squirrels are watching. And other squirrels steal.",
+   "show": [
+    "eyes",
+    "chipmunk"
+   ],
+   "big": "THIEVES",
+   "place": "park"
+  },
+  {
+   "say": "The closer the rivals are, the more often it puts on the show.",
+   "show": [
+    "performing arts",
+    "chipmunk"
+   ],
+   "big": "GOOD ACTING",
+   "place": "park"
+  },
+  {
+   "say": "Scientists followed them and counted. More than one in ten burials was a fake.",
+   "show": [
+    "clipboard",
+    "chestnut"
+   ],
+   "big": "OVER 1 IN 10"
+  },
+  {
+   "say": "So every autumn, your local park is full of tiny con artists.",
+   "show": [
+    "chipmunk",
+    "smiling face with sunglasses"
+   ],
+   "place": "park"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
+   ]
+  }
+ ]
+}

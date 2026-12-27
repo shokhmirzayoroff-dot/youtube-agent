@@ -99,3 +99,10 @@ One line per published video. The weekly agent reads this before choosing topics
 | 2027-03-18 | Yetti o'lchab, bir kes: bu maqol nimani anglatadi? 📜 | This Fake Pill Works Even If You Know It's Fake 💊 |
 | 2027-03-19 | Oq ayiqning terisi aslida qora! 🐻‍❄️ | Pigeons Can Tell Monet From Picasso 🎨 |
 | 2027-03-20 | Fingers crossed — inglizcha ibora 🤞 Ingliz tili 1 daqiqada | The First Vending Machine Is 2,000 Years Old 🪙 |
+| 2027-03-21 | Navro'z: kun va tun tenglashadigan bayram 🌱 | An Astronaut Played Golf on the Moon. Badly. ⛳ |
+| 2027-03-22 | Egizaklarning ham barmoq izi har xil! 🔍 | Squirrels Fake Burying Nuts to Fool Thieves 🐿️ |
+| 2027-03-23 | When pigs fly — inglizcha ibora 🐷 Ingliz tili 1 daqiqada | One Prank Sent Half of London to Her Door 🚪 |
+| 2027-03-24 | Kolumb farg'onalik olimning hisobiga suyangan! 🧭 | He Flew to 16,000 Feet in a Garden Chair 🎈 |
+| 2027-03-25 | Nima eksang, shuni o'rasan: bu maqol nimani anglatadi? 📜 | Your Voice Does Not Sound Like You Think 🎙️ |
+| 2027-03-26 | Flamingo pushti bo'lib tug'ilmaydi! 🦩 | This Animal Goes to the Toilet Once a Week 🦥 |
+| 2027-03-27 | Butterflies in my stomach — inglizcha ibora 🦋 Ingliz tili 1 daqiqada | Dull, Boring and Bland Are Real Places. And Friends. 😐 |

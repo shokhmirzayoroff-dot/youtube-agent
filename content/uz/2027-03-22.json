@@ -1,0 +1,65 @@
+{
+ "date": "2027-03-22",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Egizaklarning ham barmoq izi har xil! 🔍 #shorts",
+ "description": "Nega hatto egizaklarning barmoq izi ham bir xil bo'lmaydi? 🔍\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "barmoq izi",
+  "egizaklar",
+  "ilm-fan",
+  "koala",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Bir xil egizaklarning ham barmoq izlari har xil bo'ladi!",
+   "show": [
+    "hand with fingers splayed",
+    "magnifying glass tilted left"
+   ]
+  },
+  {
+   "say": "Barmoq izi bola tug'ilishidan ancha oldin, homiladorlikning to'rtinchi oyi atrofida shakllanadi.",
+   "show": [
+    "baby",
+    "calendar"
+   ],
+   "big": "TUG'ILMASDAN"
+  },
+  {
+   "say": "Unga faqat genlar emas, bolaning ona qornidagi holati ham ta'sir qiladi.",
+   "show": [
+    "dna",
+    "baby"
+   ]
+  },
+  {
+   "say": "Shuning uchun DNKsi deyarli bir xil bo'lgan egizaklarni ham barmoq izidan ajratish mumkin.",
+   "show": [
+    "detective",
+    "dna"
+   ],
+   "big": "HAR XIL!"
+  },
+  {
+   "say": "Eng qizig'i: koalaning barmoq izi odamnikiga juda o'xshaydi. Uni hatto mutaxassis ham adashtirishi mumkin.",
+   "show": [
+    "koala",
+    "magnifying glass tilted left"
+   ],
+   "big": "KOALA HAM!"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

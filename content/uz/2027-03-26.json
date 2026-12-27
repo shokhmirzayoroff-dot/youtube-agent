@@ -1,0 +1,71 @@
+{
+ "date": "2027-03-26",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Flamingo pushti bo'lib tug'ilmaydi! 🦩 #shorts",
+ "description": "Flamingo nega pushti va nega bir oyoqda turadi? 🦩\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "flamingo",
+  "qushlar",
+  "hayvonlar",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "BILASIZMI?",
+ "scenes": [
+  {
+   "say": "Flamingo pushti bo'lib tug'ilmaydi!",
+   "show": [
+    "flamingo"
+   ]
+  },
+  {
+   "say": "Uning jo'jasi kulrang yoki oq bo'ladi.",
+   "show": [
+    "hatching chick",
+    "flamingo"
+   ],
+   "big": "KULRANG"
+  },
+  {
+   "say": "Pushti rang ovqatdan keladi: mayda qisqichbaqalar va suv o'tlaridagi bo'yoq moddadan.",
+   "show": [
+    "shrimp",
+    "herb"
+   ],
+   "big": "OVQATDAN"
+  },
+  {
+   "say": "Rangi to'liq chiqishi uchun bir necha yil kerak bo'ladi.",
+   "show": [
+    "flamingo",
+    "hourglass not done"
+   ]
+  },
+  {
+   "say": "Flamingo boshini teskari qilib ovqatlanadi. Tumshug'i suvni xuddi elakdek suzadi.",
+   "show": [
+    "flamingo",
+    "water wave"
+   ],
+   "big": "TESKARI!"
+  },
+  {
+   "say": "Bir oyoqda turish esa unga oson. Olimlar fikricha, shunda mushaklari kamroq ishlaydi.",
+   "show": [
+    "flamingo",
+    "leg"
+   ],
+   "big": "BIR OYOQDA"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

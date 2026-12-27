@@ -1,0 +1,76 @@
+{
+ "date": "2027-03-25",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Your Voice Does Not Sound Like You Think 🎙️ #shorts",
+ "description": "Why you hate your own voice on recordings. Blame your skull.\n\nOne strange true story every day.\n\n#science #facts #didyouknow #shorts",
+ "tags": [
+  "science",
+  "voice",
+  "human body",
+  "sound",
+  "brain",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "IS THAT ME?",
+ "scenes": [
+  {
+   "say": "Your voice sounds strange on a recording. Bad news. That is how everybody hears you.",
+   "show": [
+    "studio microphone",
+    "face with raised eyebrow"
+   ]
+  },
+  {
+   "say": "When other people talk, their voice comes to you through the air.",
+   "show": [
+    "ear",
+    "speech balloon"
+   ],
+   "big": "THROUGH AIR"
+  },
+  {
+   "say": "Your own voice takes a second road too. It travels through the bones of your head.",
+   "show": [
+    "skull",
+    "speaker high volume"
+   ],
+   "big": "THROUGH BONE"
+  },
+  {
+   "say": "Bone is good at carrying low sounds. So inside your head, you sound deeper and richer.",
+   "show": [
+    "headphone",
+    "smiling face with sunglasses"
+   ],
+   "big": "DEEP AND RICH"
+  },
+  {
+   "say": "A recording only has the air part. Suddenly you sound thinner and higher.",
+   "show": [
+    "studio microphone",
+    "grimacing face"
+   ],
+   "big": "THIN AND HIGH"
+  },
+  {
+   "say": "The good news is that your friends never noticed. They have only ever met the other you.",
+   "show": [
+    "red heart",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "party popper",
+    "thumbs up"
+   ]
+  }
+ ]
+}

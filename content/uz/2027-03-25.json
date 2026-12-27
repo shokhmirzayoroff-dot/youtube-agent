@@ -1,0 +1,62 @@
+{
+ "date": "2027-03-25",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Nima eksang, shuni o'rasan: bu maqol nimani anglatadi? 📜 #shorts",
+ "description": "\"Nima eksang, shuni o'rasan\" maqolining ma'nosi va hayotiy misol.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "maqol",
+  "o'zbek maqollari",
+  "hikmat",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "MAQOL",
+ "scenes": [
+  {
+   "say": "Bugungi maqol: Nima eksang, shuni o'rasan!",
+   "show": [
+    "seedling",
+    "sheaf of rice"
+   ],
+   "place": "orchard"
+  },
+  {
+   "say": "Bu nimani anglatadi?",
+   "show": [
+    "thinking face"
+   ]
+  },
+  {
+   "say": "Bugun qilgan ishing ertaga o'zingga qaytadi. Yaxshilik qilsang, yaxshilik ko'rasan.",
+   "show": [
+    "seedling",
+    "red heart"
+   ]
+  },
+  {
+   "say": "Masalan: Har kuni o'n daqiqa kitob o'qigan odam bir yildan keyin ancha bilimli bo'ladi. O'qimagan esa joyida qoladi.",
+   "show": [
+    "open book",
+    "light bulb"
+   ],
+   "big": "10 DAQIQA"
+  },
+  {
+   "say": "Esda tuting: Nima eksang, shuni o'rasan!",
+   "show": [
+    "sparkles",
+    "sheaf of rice"
+   ]
+  },
+  {
+   "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

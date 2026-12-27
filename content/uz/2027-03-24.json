@@ -1,0 +1,74 @@
+{
+ "date": "2027-03-24",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Kolumb farg'onalik olimning hisobiga suyangan! 🧭 #shorts",
+ "description": "Ahmad al-Farg'oniy: Yevropa uni Alfraganus deb bilgan 🧭\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "al-farg'oniy",
+  "tarix",
+  "farg'ona",
+  "kolumb",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "TARIX",
+ "scenes": [
+  {
+   "say": "Xristofor Kolumb mashhur safari oldidan farg'onalik olimning hisobiga suyangan!",
+   "show": [
+    "sailboat",
+    "compass"
+   ]
+  },
+  {
+   "say": "Bu olim Ahmad al-Farg'oniy. U to'qqizinchi asrda yashagan va yulduzlar haqida mashhur kitob yozgan.",
+   "show": [
+    "telescope",
+    "books"
+   ],
+   "big": "9-ASR",
+   "place": "oldcity"
+  },
+  {
+   "say": "Kitobi o'n ikkinchi asrda lotin tiliga tarjima qilingan. Yevropada uni Alfraganus deb atashgan.",
+   "show": [
+    "open book",
+    "scroll"
+   ],
+   "big": "ALFRAGANUS"
+  },
+  {
+   "say": "Kolumb Yerning o'lchamini undan olgan, lekin arab milini qisqaroq bo'lgan Rim mili deb o'ylagan.",
+   "show": [
+    "straight ruler",
+    "globe with meridians"
+   ],
+   "big": "XATO!"
+  },
+  {
+   "say": "Shunda Yer unga ancha kichik, Osiyo esa juda yaqin bo'lib ko'ringan.",
+   "show": [
+    "world map",
+    "sailboat"
+   ]
+  },
+  {
+   "say": "Farg'oniy Nil daryosi suvini o'lchaydigan inshoot qurilishiga ham boshchilik qilgan. U Qohirada hozir ham turibdi!",
+   "show": [
+    "water wave",
+    "classical building"
+   ],
+   "big": "861-YIL"
+  },
+  {
+   "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

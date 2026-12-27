@@ -1,0 +1,76 @@
+{
+ "date": "2027-03-21",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "Navro'z: kun va tun tenglashadigan bayram 🌱 #shorts",
+ "description": "Navro'z nega aynan 21-martda? Bayram haqida qiziqarli faktlar 🌱\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "navro'z",
+  "bayram",
+  "sumalak",
+  "bahor",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "NAVRO'Z",
+ "scenes": [
+  {
+   "say": "Navro'z muborak! Bu bayram aynan yigirma birinchi martda bo'lishi bejiz emas.",
+   "show": [
+    "party popper",
+    "tulip"
+   ],
+   "place": "oldcity"
+  },
+  {
+   "say": "Shu kunlarda kunduz bilan tun deyarli teng bo'ladi. Keyin esa kunduz tundan uzunroq bo'lib boradi.",
+   "show": [
+    "balance scale",
+    "sun",
+    "crescent moon"
+   ],
+   "big": "KUN = TUN"
+  },
+  {
+   "say": "Navro'z so'zi yangi kun degani. Uni uch ming yilcha oldin ham nishonlashgan, deb hisoblanadi.",
+   "show": [
+    "seedling",
+    "calendar"
+   ],
+   "big": "3000 YIL"
+  },
+  {
+   "say": "Ikki ming o'ninchi yilda Birlashgan Millatlar Tashkiloti bu kunni Xalqaro Navro'z kuni deb tan oldi.",
+   "show": [
+    "globe with meridians",
+    "handshake"
+   ],
+   "big": "2010-YIL"
+  },
+  {
+   "say": "Dunyoda uch yuz milliondan ortiq odam Navro'zni nishonlaydi.",
+   "show": [
+    "globe showing asia-australia",
+    "party popper"
+   ],
+   "big": "300+ MILLION"
+  },
+  {
+   "say": "Sumalak esa tun bo'yi kovlanadi. Tagi kuyib ketmasligi uchun qozonga toshlar ham solinadi.",
+   "show": [
+    "pot of food",
+    "rock"
+   ],
+   "place": "yard"
+  },
+  {
+   "say": "Sizga sumalakdan tosh chiqqanmi? Izohda yozing va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "date": "2027-03-27",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "Dull, Boring and Bland Are Real Places. And Friends. 😐 #shorts",
+ "description": "Scotland, Oregon and Australia present: the Trinity of Tedium.\n\nOne strange true story every day.\n\n#places #facts #didyouknow #shorts",
+ "tags": [
+  "places",
+  "dull scotland",
+  "boring oregon",
+  "bland australia",
+  "travel",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "DULL + BORING",
+ "scenes": [
+  {
+   "say": "There is a village in Scotland called Dull. It has a friend in America called Boring.",
+   "show": [
+    "neutral face",
+    "handshake"
+   ]
+  },
+  {
+   "say": "It started with a cyclist from Scotland, who rode through Boring, in Oregon, and thought of Dull.",
+   "show": [
+    "bicycle",
+    "light bulb"
+   ],
+   "big": "GOOD IDEA",
+   "place": "road"
+  },
+  {
+   "say": "In twenty twelve, the two places became partners. Dull and Boring, together at last.",
+   "show": [
+    "handshake",
+    "scroll"
+   ],
+   "big": "DULL + BORING",
+   "place": "town"
+  },
+  {
+   "say": "Oregon even made a day for it. Boring and Dull Day is on the ninth of August.",
+   "show": [
+    "calendar",
+    "party popper"
+   ],
+   "big": "9 AUGUST"
+  },
+  {
+   "say": "Then a place in Australia joined them. Its name is Bland.",
+   "show": [
+    "kangaroo",
+    "expressionless face"
+   ],
+   "big": "BLAND"
+  },
+  {
+   "say": "People call them the Trinity of Tedium. Honestly, they sound like fun.",
+   "show": [
+    "party popper",
+    "neutral face"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
+   ]
+  }
+ ]
+}

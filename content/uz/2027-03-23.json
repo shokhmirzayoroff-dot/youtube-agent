@@ -1,0 +1,71 @@
+{
+ "date": "2027-03-23",
+ "channel": "uz",
+ "voice": "uz-UZ-SardorNeural",
+ "rate": "+8%",
+ "title": "When pigs fly — inglizcha ibora 🐷 Ingliz tili 1 daqiqada #shorts",
+ "description": "Inglizcha \"When pigs fly\" iborasi nimani anglatadi? Misol bilan o'rganamiz.\n\nHar kuni soat 18:00 da yangi qiziqarli video. Obuna bo'ling! 🔔\n\n#qiziqarlidunyo #bilasizmi #shorts #uzbek",
+ "tags": [
+  "ingliz tili",
+  "inglizcha iboralar",
+  "english",
+  "when pigs fly",
+  "qiziqarli dunyo",
+  "bilasizmi",
+  "uzbek",
+  "shorts"
+ ],
+ "hook": "INGLIZ TILI",
+ "scenes": [
+  {
+   "say": "Bugun bitta foydali inglizcha ibora o'rganamiz!",
+   "show": [
+    "books",
+    "speech balloon"
+   ]
+  },
+  {
+   "say": "When pigs fly.",
+   "show": [
+    "pig",
+    "airplane"
+   ],
+   "big": "WHEN PIGS FLY",
+   "voice": "en-US-BrianNeural"
+  },
+  {
+   "say": "So'zma-so'z tarjimasi: cho'chqalar uchganda. Ma'nosi esa: hech qachon. O'zbekchada tuyaning dumi yerga tekkanda, deymiz!",
+   "show": [
+    "pig face",
+    "wing"
+   ]
+  },
+  {
+   "say": "Do'stingiz bo'lmaydigan ishni va'da qilsa, shunday deysiz:",
+   "show": [
+    "speech balloon",
+    "pig"
+   ]
+  },
+  {
+   "say": "He will wake up at five in the morning? When pigs fly!",
+   "show": [
+    "pig",
+    "speech balloon"
+   ],
+   "voice": "en-US-BrianNeural"
+  },
+  {
+   "say": "Ya'ni: U ertalab soat beshda turarmishmi? Tuyaning dumi yerga tekkanda!",
+   "show": [
+    "check mark button"
+   ]
+  },
+  {
+   "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
+   "show": [
+    "bell"
+   ]
+  }
+ ]
+}

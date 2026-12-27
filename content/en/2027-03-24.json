@@ -1,0 +1,78 @@
+{
+ "date": "2027-03-24",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "He Flew to 16,000 Feet in a Garden Chair 🎈 #shorts",
+ "description": "California, 1982. Please do not try this.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
+ "tags": [
+  "history",
+  "larry walters",
+  "balloons",
+  "aviation",
+  "records",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "FLYING CHAIR",
+ "scenes": [
+  {
+   "say": "In nineteen eighty two, a truck driver flew to sixteen thousand feet. In a garden chair.",
+   "show": [
+    "chair",
+    "balloon"
+   ]
+  },
+  {
+   "say": "Larry Walters tied more than forty weather balloons to it, and sat down.",
+   "show": [
+    "balloon",
+    "chair"
+   ],
+   "big": "40+ BALLOONS",
+   "place": "yard"
+  },
+  {
+   "say": "He expected a slow and gentle start. Then the rope broke, and he shot up into the sky.",
+   "show": [
+    "balloon",
+    "cloud"
+   ],
+   "big": "WHOOSH"
+  },
+  {
+   "say": "Up there, airline pilots told the tower that they had just passed a man in a chair.",
+   "show": [
+    "airplane",
+    "chair"
+   ],
+   "big": "SEEN BY PILOTS"
+  },
+  {
+   "say": "He came down by popping some of the balloons, and got stuck in power lines. Nobody was hurt.",
+   "show": [
+    "balloon",
+    "high voltage"
+   ],
+   "big": "NOBODY HURT"
+  },
+  {
+   "say": "They asked him why he did it. He said, a man can't just sit around. He had been sitting the whole time.",
+   "show": [
+    "microphone",
+    "chair"
+   ],
+   "big": "SIT AROUND?"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
+   ]
+  }
+ ]
+}

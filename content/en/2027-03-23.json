@@ -1,0 +1,81 @@
+{
+ "date": "2027-03-23",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "One Prank Sent Half of London to Her Door 🚪 #shorts",
+ "description": "London, 1810. She had ordered nothing.\n\nOne strange true story every day.\n\n#history #facts #didyouknow #shorts",
+ "tags": [
+  "history",
+  "london",
+  "prank",
+  "berners street hoax",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "WRONG HOUSE",
+ "scenes": [
+  {
+   "say": "In eighteen ten, a woman in London got a delivery she had not ordered. Then she got hundreds.",
+   "show": [
+    "door",
+    "package"
+   ],
+   "place": "street"
+  },
+  {
+   "say": "It began at five in the morning, with chimney sweeps. Then came forty butchers, and six men with an organ.",
+   "show": [
+    "broom",
+    "cut of meat",
+    "musical keyboard"
+   ],
+   "big": "40 BUTCHERS",
+   "place": "street"
+  },
+  {
+   "say": "Somebody had written thousands of letters in her name, and invited them all to her house.",
+   "show": [
+    "envelope",
+    "incoming envelope"
+   ],
+   "big": "1000s OF LETTERS"
+  },
+  {
+   "say": "Even the Lord Mayor of London came. He had a letter too.",
+   "show": [
+    "crown",
+    "envelope"
+   ],
+   "big": "THE LORD MAYOR",
+   "place": "street"
+  },
+  {
+   "say": "The street was blocked, and people kept coming until it got dark.",
+   "show": [
+    "police officer",
+    "crescent moon"
+   ],
+   "big": "UNTIL DARK",
+   "place": "street"
+  },
+  {
+   "say": "It was probably a young writer. He had bet a friend that he could make any house famous. The bet was one guinea.",
+   "show": [
+    "coin",
+    "writing hand"
+   ],
+   "big": "ONE GUINEA"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "rolling on the floor laughing",
+    "trophy"
+   ]
+  }
+ ]
+}

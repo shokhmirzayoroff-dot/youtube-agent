@@ -1,0 +1,75 @@
+{
+ "date": "2027-03-26",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "This Animal Goes to the Toilet Once a Week 🦥 #shorts",
+ "description": "It climbs down a whole tree for it, and nobody is sure why.\n\nOne strange true story every day.\n\n#animals #facts #didyouknow #shorts",
+ "tags": [
+  "animals",
+  "sloth",
+  "nature",
+  "rainforest",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "ONCE A WEEK",
+ "scenes": [
+  {
+   "say": "A sloth goes to the toilet about once a week. And it has to travel.",
+   "show": [
+    "sloth",
+    "toilet"
+   ]
+  },
+  {
+   "say": "It lives high up in a tree. For this, it climbs all the way down to the ground.",
+   "show": [
+    "sloth",
+    "deciduous tree"
+   ],
+   "big": "LONG WAY DOWN"
+  },
+  {
+   "say": "Down there it is slow and easy to catch. It is a risky trip for a toilet break.",
+   "show": [
+    "sloth",
+    "warning"
+   ],
+   "big": "RISKY"
+  },
+  {
+   "say": "In one visit, it can lose almost a third of its body weight.",
+   "show": [
+    "sloth",
+    "balance scale"
+   ],
+   "big": "ALMOST A THIRD"
+  },
+  {
+   "say": "So why not just do it from the tree? Scientists have several ideas, but they still do not agree.",
+   "show": [
+    "thinking face",
+    "sloth"
+   ],
+   "big": "NOBODY IS SURE"
+  },
+  {
+   "say": "The slowest animal in the forest has one appointment a week. And it goes in person.",
+   "show": [
+    "calendar",
+    "sloth"
+   ]
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
+   ]
+  }
+ ]
+}

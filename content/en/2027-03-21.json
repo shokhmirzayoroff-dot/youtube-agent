@@ -1,0 +1,81 @@
+{
+ "date": "2027-03-21",
+ "channel": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+6%",
+ "madeForKids": false,
+ "title": "An Astronaut Played Golf on the Moon. Badly. ⛳ #shorts",
+ "description": "Apollo 14, 1971. One homemade club, one hand, a lot of dust.\n\nOne strange true story every day.\n\n#space #facts #didyouknow #shorts",
+ "tags": [
+  "space",
+  "moon",
+  "golf",
+  "apollo 14",
+  "nasa",
+  "facts",
+  "did you know",
+  "true stories",
+  "shorts"
+ ],
+ "hook": "MOON GOLF",
+ "scenes": [
+  {
+   "say": "In nineteen seventy one, an astronaut played golf on the Moon.",
+   "show": [
+    "man astronaut",
+    "flag in hole"
+   ],
+   "place": "space"
+  },
+  {
+   "say": "Alan Shepard had brought the head of a golf club. He fixed it to a tool for collecting Moon dust.",
+   "show": [
+    "man astronaut",
+    "wrench"
+   ],
+   "big": "HOMEMADE CLUB",
+   "place": "space"
+  },
+  {
+   "say": "His space suit was so bulky that he had to swing with one hand.",
+   "show": [
+    "man astronaut",
+    "person golfing"
+   ],
+   "big": "ONE HAND",
+   "place": "space"
+  },
+  {
+   "say": "First he mostly hit dust. Then a ball really flew, and he said it went miles and miles and miles.",
+   "show": [
+    "flag in hole",
+    "dashing away"
+   ],
+   "big": "MILES AND MILES",
+   "place": "space"
+  },
+  {
+   "say": "Fifty years later, an expert studied the old photos and measured it. About forty yards.",
+   "show": [
+    "camera",
+    "straight ruler"
+   ],
+   "big": "40 YARDS"
+  },
+  {
+   "say": "It is still the best golf shot in the history of the Moon. There is no competition.",
+   "show": [
+    "trophy",
+    "full moon"
+   ],
+   "place": "space"
+  },
+  {
+   "say": "Follow for one strange true story every day.",
+   "show": [
+    "star-struck",
+    "bell"
+   ]
+  }
+ ]
+}
