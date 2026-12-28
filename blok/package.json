@@ -1,0 +1,2 @@
+{ "name": "blok-shorts-engine", "private": true, "description": "Block-style 3D story page for the third daily Short",
+  "dependencies": { "three": "0.170.0" }, "devDependencies": { "esbuild": "0.28.2" } }

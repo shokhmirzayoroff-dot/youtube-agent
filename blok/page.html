@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}#c{position:absolute;left:0;top:0;width:540px;height:960px}#c canvas{display:block}#v{position:absolute;left:0;top:0}</style></head><body><div id="c"></div><svg id="v" width="540" height="960" viewBox="0 0 540 960" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="data.js"></script><script src="lib2d.js"></script><script src="DK_ui.js"></script><script src="story.js"></script>
+<script>
+// speech bubble of a character
+function bub(t){let s='';for(const b of (window.BUB||[])){if(t<b.t0||t>b.t1)continue;const k=bk((t-b.t0)/0.22)*(1-Math.max(0,(t-b.t1+0.1)/0.1));const fs=33,w=Math.max(...b.s.map(q=>wd(q,fs)))+46,h=b.s.length*fs*1.14+34;s+=`<g transform="translate(${b.x},${b.y}) scale(${Math.max(0,k).toFixed(3)})"><path d="M${b.tx-b.x-16},${h/2-6} L${b.tx-b.x+4},${b.ty-b.y} L${b.tx-b.x+24},${h/2-6} Z" fill="#fff" stroke="${PLUM}" stroke-width="6" stroke-linejoin="round"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="24" fill="#fff" stroke="${PLUM}" stroke-width="6"/><path d="M${b.tx-b.x-13},${h/2-5} L${b.tx-b.x+4},${b.ty-b.y-10} L${b.tx-b.x+21},${h/2-5} Z" fill="#fff"/>${b.s.map((q,i)=>`<text x="0" y="${(i-(b.s.length-1)/2)*fs*1.14+fs*0.35}" text-anchor="middle" font-family="MM" font-weight="900" font-size="${fs}" fill="${i?'#b3423a':PLUM}">${esc(q)}</text>`).join('')}</g>`}return s}
+window.R=function(t){R3(t);document.getElementById('v').innerHTML=UI(t)+bub(t)};
+(function w(){if(window.ready3)window.ready=true;else setTimeout(w,50)})();
+</script></body></html>

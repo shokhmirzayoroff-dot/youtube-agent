@@ -1,0 +1,138 @@
+{
+ "id": "001-yolgon-uy",
+ "channel": "uz",
+ "language": "uz",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Bu shaharda yolg'on gapirsang, uying kichrayadi 😳🏠 #shorts",
+ "description": "Bu shaharda bitta g'alati qoida bor: yolg'on gapirgan odamning uyi kichrayadi. Jasur esa bugun uch marta yolg'on gapirdi...\n\nSiz bu shaharda yashasangiz, uyingiz hozir qanday bo'lardi? Izohda rostini yozing! 👇\n\nBlok uslubidagi asl o'zbekcha multfilm. Har kuni yangi video, obuna bo'ling! 🔔\n\n#shorts #bushaharda #multfilm #hikoya #uzbekcha",
+ "tags": [
+  "bu shaharda",
+  "blok multfilm",
+  "o'zbekcha multfilm",
+  "hikoya",
+  "kulgili hikoya",
+  "qiziqarli dunyo",
+  "uzbek",
+  "shorts"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.55,
+  0.3,
+  0.45,
+  0.25,
+  1.55,
+  0.45,
+  1.7,
+  0.2,
+  2.1,
+  0.35,
+  0.35,
+  0.6,
+  1.5,
+  0.95,
+  0.2,
+  1.15,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    5
+   ],
+   "dt": 0.0
+  },
+  "boom1": {
+   "end": 4,
+   "dt": 0.32
+  },
+  "boom2": {
+   "end": 6,
+   "dt": 0.38
+  },
+  "b3a": {
+   "end": 8,
+   "dt": 0.3
+  },
+  "b3b": {
+   "end": 8,
+   "dt": 0.75
+  },
+  "b3c": {
+   "end": 8,
+   "dt": 1.2
+  },
+  "g1": {
+   "word": [
+    12,
+    3
+   ],
+   "dt": 0.25
+  },
+  "g2": {
+   "end": 12,
+   "dt": 0.25
+  },
+  "g3": {
+   "end": 12,
+   "dt": 0.8
+  },
+  "boom4": {
+   "end": 13,
+   "dt": 0.38
+  },
+  "g4": {
+   "end": 15,
+   "dt": 0.25
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.5,
+   "KICHRAYADI!"
+  ],
+  [
+   "boom1",
+   0.85,
+   "BUM!"
+  ],
+  [
+   "boom2",
+   0.85,
+   "BUM!"
+  ],
+  [
+   "boom4",
+   0.8,
+   "BUM!"
+  ],
+  [
+   {
+    "word": [
+     16,
+     7
+    ],
+    "dt": 0.0
+   },
+   9,
+   "ROSTINI YOZING!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   35.4,
+   "wonder"
+  ],
+  [
+   51.3,
+   "fun"
+  ]
+ ]
+}

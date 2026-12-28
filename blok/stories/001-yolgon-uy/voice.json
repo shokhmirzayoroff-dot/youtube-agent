@@ -1,0 +1,78 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Oyi": "woman",
+  "Jasur": "boy2",
+  "Bekzod": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] Bu shaharda yolg'on gapirsang... uying kichrayadi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda katta uy boylik emas. Rostgo'ylik belgisi!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Jasur. Uning uyi ko'chadagi eng katta uy edi. Kechagacha."
+  },
+  {
+   "who": "Oyi",
+   "text": "[calling loudly] Jasur! Darsingni qildingmi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[cheerful] Ha, oyi! Hammasini qildim!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[suspicious] To'xta-chi. Somsalarni kim yedi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[nervous] Bilmadim. Mushuk yegandir?"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[annoyed, on the phone] Jasur, qayerdasan? Bir soatdan beri kutyapman!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[sleepy] Yo'ldaman, yo'ldaman! Besh minutda yetib boraman!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Uyi shunchalik kichraydiki, oyoqlari derazadan chiqib qoldi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[shouting angrily] Jasur! Endi men qayerda yashayman?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[sobbing] Oyi, darsimni qilmadim. Somsani ham men yeganman. Mushuk aybdor emas!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Va uy yana o'sa boshladi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[tender] Mayli, bolam. Men xafa emasman."
+  },
+  {
+   "who": "Jasur",
+   "text": "[scared whisper] Oyi? Uyga qarang."
+  },
+  {
+   "who": "Oyi",
+   "text": "[annoyed] Xo'p, xo'p! Ozgina xafaman!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Siz bu shaharda yashasangiz, uyingiz hozir qanday bo'lardi? Izohda rostini yozing!"
+  }
+ ]
+}
