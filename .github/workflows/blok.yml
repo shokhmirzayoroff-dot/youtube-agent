@@ -1,8 +1,13 @@
 name: Block story Short
 
 # Third daily video ("Bu shaharda..."), one per channel, public at 21:00 Tashkent (16:00 UTC).
-# Started by hand only. A daily schedule is added when the owner has approved the format.
+# Daily schedule approved by the owner on 2026-12-28. A day already uploaded is skipped; a day without a new story does nothing.
 on:
+  schedule:                # several tries, because GitHub delays or drops scheduled runs
+    - cron: "27 2 * * *"   # 07:27 Tashkent
+    - cron: "27 6 * * *"
+    - cron: "27 10 * * *"
+    - cron: "27 13 * * *"
   workflow_dispatch:
     inputs:
       channel: { description: "both, uz or en", default: both }
