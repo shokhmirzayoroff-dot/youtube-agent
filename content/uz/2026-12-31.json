@@ -21,40 +21,46 @@
    "show": [
     "hammer and wrench",
     "laptop"
-   ]
+   ],
+   "act": "excited"
   },
   {
    "say": "Bu nimani anglatadi?",
    "show": [
     "thinking face"
-   ]
+   ],
+   "act": "curious"
   },
   {
    "say": "Inson qanchalik ko'p hunar bilsa, hayotda shunchalik qiynalmaydi.",
    "show": [
     "laptop",
     "light bulb"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Masalan: Bugun dasturlash, til yoki oddiy ta'mirlash ishini o'rgansangiz, ertaga albatta asqotadi.",
    "show": [
     "gear",
     "light bulb"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "Esda tuting: Bir yigitga yetmish hunar oz!",
    "show": [
     "sparkles",
     "red heart"
-   ]
+   ],
+   "act": "proud"
   },
   {
    "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

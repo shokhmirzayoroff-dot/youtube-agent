@@ -21,7 +21,8 @@
    "show": [
     "scroll",
     "stethoscope"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Ibn Sino to'qqiz yuz sakseninchi yilda Buxoro yaqinidagi Afshona qishlog'ida tug'ilgan.",
@@ -29,14 +30,16 @@
     "calendar",
     "house"
    ],
-   "big": "980"
+   "big": "980",
+   "act": "warm"
   },
   {
    "say": "Rivoyatlarga ko'ra, u o'n yoshidayoq Qur'onni to'liq yod olgan.",
    "show": [
     "open book",
     "brain"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Uning Tib qonunlari kitobi Yevropa universitetlarida bir necha asr davomida darslik bo'lgan.",
@@ -44,20 +47,23 @@
     "books",
     "school"
    ],
-   "big": "TIB QONUNLARI"
+   "big": "TIB QONUNLARI",
+   "act": "proud"
   },
   {
    "say": "G'arbda uni Avitsenna deb atashadi va tibbiyot otasi deb hurmat qilishadi.",
    "show": [
     "stethoscope",
     "glowing star"
-   ]
+   ],
+   "act": "respectful"
   },
   {
    "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

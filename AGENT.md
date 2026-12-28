@@ -60,6 +60,15 @@ credits it will cost (`estimate_only`). Generate only after a yes. The daily car
 - Titles ≤ 100 characters, one or two emoji, and `#shorts`.
 - Never copy text from other channels or websites. Write it in your own words.
 
+### Voice of the daily Shorts: free acted Google voices (user, 2026-12-28)
+- The user wants the free, emotional voices of the Friday films in all other videos too, and in Uzbek only takes that sound like a native speaker.
+- Give each scene an `"act"`: how it is said ("amazed", "sarcastic", "warm"). Keep it simple: "coughing" or "sniffling" swallowed words.
+- Record ahead with `scripts/daily_voice.py` (how: see its first lines), three or four days of one channel per call. Free limit: about 10 requests a day,
+  shared with the films and block stories, reset at 08:00 UTC. Every Sunday make sure that the next 8 days are recorded; commit `content/*/voice`.
+- A day that fails the word check is not written; record it again with `--take 2`. Never loosen the check for Uzbek.
+- If a day has no recording, or its text was changed afterwards, GitHub speaks it with the free native voices below (Sardor, Andrew). Nothing stops.
+- Uzbek lessons with English scenes: the two languages in one recording were split wrongly on 2026-12-28, so they keep Sardor and Brian until solved.
+
 ### Qiziqarli Dunyo (uz)
 - Natural, simple Uzbek in Latin script. Use the straight apostrophe: o'z, g'oya, ma'no.
 - Write numbers as words where they are spoken ("uchta", "mingdan ortiq"); digits are fine in `big`.

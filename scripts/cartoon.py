@@ -148,7 +148,12 @@ def plan(script, work):
     ch = script["channel"]; name = f"{ch}-{script['date']}"; rng = random.Random(name); voice = script.get("voice", DEFAULT_VOICE[ch]); rate = script.get("rate", "+0%")
     async def speak():
         return await asyncio.gather(*[tts(s["say"], s.get("voice", voice), s.get("rate", rate), work / f"s{k}.mp3") for k, s in enumerate(script["scenes"])])
-    allw = asyncio.run(speak()); t = 0.22; gap = 0.26; SC = []; parts = []
+    rec = ROOT / "content" / ch / "voice" / script["date"]; J = json.loads((rec / "words.json").read_text()) if (rec / "words.json").exists() else None
+    if J and J["say"] == [s["say"] for s in script["scenes"]]:  # acted voice recorded by daily_voice.py
+        allw = J["words"]; print("recorded voice", rec)
+        for k in range(len(allw)): shutil.copy(rec / f"s{k}.mp3", work / f"s{k}.mp3")
+    else: allw = asyncio.run(speak())
+    t = 0.22; gap = 0.26; SC = []; parts = []
     for k, s in enumerate(script["scenes"]):
         w = punct(attach_punctuation(allw[k], s["say"]), s["say"]); d = duration(work / f"s{k}.mp3"); end = max([x["t"] + x["d"] for x in w] or [d]) + 0.12; d = min(d, end)
         SC.append(dict(src=s, v0=t, v1=t + d, w=[[round(t + x["t"], 3), round(t + x["t"] + x["d"], 3), x["text"]] for x in w])); parts.append((work / f"s{k}.mp3", t)); t += d + gap

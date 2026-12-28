@@ -14,7 +14,7 @@ ROLE={'narrator':('Charon',1),'old_man':('Algenib',1),'old_man2':('Schedar',1),'
 def request(lines,cast,out):
     names={w:f"S{i+1}" for i,w in enumerate(dict.fromkeys(l['who'] for l in lines))}
     b={"contents":[{"role":"user","parts":[{"text":l['text'],"speechMetadata":{"speaker":names[l['who']]}} for l in lines]}],"generationConfig":{"responseModalities":["AUDIO"],
-       "speechConfig":{"multiSpeakerVoiceConfig":{"speakerVoiceConfigs":[{"speaker":s,"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":ROLE[cast[w]][0]}}} for w,s in names.items()]}}}}
+       "speechConfig":{"multiSpeakerVoiceConfig":{"speakerVoiceConfigs":[{"speaker":s,"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":ROLE[cast[w]][0]}}} for w,s in names.items()]+([] if len(names)>1 else [{"speaker":"S2","voiceConfig":{"prebuiltVoiceConfig":{"voiceName":"Charon"}}}])}}}}  # Google wants at least two speakers
     r=requests.post(U,headers={"x-goog-api-key":"proxy-injected"},json=b,timeout=110)
     if r.status_code!=200: sys.exit(f"Google {r.status_code}: {r.text[:600]}")
     d=r.json(); a=[p['inlineData']['data'] for p in d['candidates'][0].get('content',{}).get('parts',[]) if 'inlineData' in p]

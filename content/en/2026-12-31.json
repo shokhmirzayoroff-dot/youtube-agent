@@ -22,21 +22,24 @@
    "show": [
     "tear-off calendar",
     "weary face"
-   ]
+   ],
+   "act": "tired, amused"
   },
   {
    "say": "Ancient Rome's calendar was run by priests, and they kept forgetting to add the extra days it needed.",
    "show": [
     "classical building",
     "scroll"
-   ]
+   ],
+   "act": "mysterious"
   },
   {
    "say": "After a while, the harvest festivals no longer matched the harvest.",
    "show": [
     "sheaf of rice",
     "snowflake"
-   ]
+   ],
+   "act": "confused"
   },
   {
    "say": "So Julius Caesar ordered a reset. To catch up with the sun, forty six B C got about three extra months.",
@@ -44,14 +47,16 @@
     "sun",
     "crown"
    ],
-   "big": "+3 MONTHS"
+   "big": "+3 MONTHS",
+   "act": "excited"
   },
   {
    "say": "Romans remembered it as the last year of confusion.",
    "show": [
     "face with spiral eyes"
    ],
-   "big": "CONFUSION"
+   "big": "CONFUSION",
+   "act": "dramatic"
   },
   {
    "say": "The next year was the first with our familiar three hundred and sixty five days.",
@@ -59,14 +64,16 @@
     "check mark button",
     "calendar"
    ],
-   "big": "365"
+   "big": "365",
+   "act": "warm"
   },
   {
    "say": "Happy New Year! Follow for one strange true story every day.",
    "show": [
     "party popper",
     "fireworks"
-   ]
+   ],
+   "act": "excited, cheerful"
   }
  ]
 }

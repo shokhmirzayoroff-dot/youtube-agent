@@ -22,7 +22,8 @@
    "show": [
     "tear-off calendar",
     "cross mark"
-   ]
+   ],
+   "act": "shocked"
   },
   {
    "say": "Samoa is an island nation in the Pacific, right next to the International Date Line.",
@@ -30,21 +31,24 @@
     "desert island",
     "world map"
    ],
-   "big": "SAMOA"
+   "big": "SAMOA",
+   "act": "warm"
   },
   {
    "say": "It did most of its business with Australia and New Zealand, but it was almost a full day behind them.",
    "show": [
     "globe showing asia-australia",
     "hourglass done"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "When it was Friday in Samoa, its partners were already at the beach on Saturday.",
    "show": [
     "beach with umbrella",
     "smiling face with sunglasses"
-   ]
+   ],
+   "act": "jealous, amused"
   },
   {
    "say": "So Samoa jumped across the line. People went to bed on Thursday and woke up on Saturday.",
@@ -52,21 +56,24 @@
     "person in bed",
     "sun"
    ],
-   "big": "THU → SAT"
+   "big": "THU → SAT",
+   "act": "excited"
   },
   {
    "say": "If your birthday was December thirtieth, sorry. Try again next year.",
    "show": [
     "birthday cake",
     "loudly crying face"
-   ]
+   ],
+   "act": "fake crying, amused"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "spiral calendar"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

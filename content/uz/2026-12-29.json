@@ -22,28 +22,32 @@
    "show": [
     "books",
     "speech balloon"
-   ]
+   ],
+   "act": "excited"
   },
   {
    "say": "Under the weather.",
    "show": [
     "face with thermometer"
    ],
-   "voice": "en-US-BrianNeural"
+   "voice": "en-US-BrianNeural",
+   "act": "clearly"
   },
   {
    "say": "So'zma-so'z tarjimasi: ob-havo ostida. Ma'nosi esa: biroz betob bo'lmoq!",
    "show": [
     "face with thermometer",
     "cloud with rain"
-   ]
+   ],
+   "act": "laughing"
   },
   {
    "say": "Agar biroz shamollagan bo'lsangiz, shunday deysiz:",
    "show": [
     "speech balloon",
     "face with thermometer"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "I'm feeling a bit under the weather today.",
@@ -51,19 +55,22 @@
     "cloud with rain",
     "speech balloon"
    ],
-   "voice": "en-US-BrianNeural"
+   "voice": "en-US-BrianNeural",
+   "act": "clearly, tired"
   },
   {
    "say": "Ya'ni: Bugun o'zimni biroz yomon his qilyapman.",
    "show": [
     "check mark button"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Iborani izohda ishlatib ko'ring va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "playful"
   }
  ]
 }

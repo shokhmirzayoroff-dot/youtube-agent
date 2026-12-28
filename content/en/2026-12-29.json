@@ -22,7 +22,8 @@
    "show": [
     "woman dancing",
     "man dancing"
-   ]
+   ],
+   "act": "mysterious"
   },
   {
    "say": "It began in Strasbourg with one woman, who stepped into the street and danced for days.",
@@ -30,7 +31,8 @@
     "woman dancing",
     "calendar"
    ],
-   "big": "1518"
+   "big": "1518",
+   "act": "amazed"
   },
   {
    "say": "Within a month, up to four hundred people had joined her. No party. No reason.",
@@ -38,14 +40,16 @@
     "man dancing",
     "astonished face"
    ],
-   "big": "400 PEOPLE"
+   "big": "400 PEOPLE",
+   "act": "confused"
   },
   {
    "say": "The city asked the doctors. Their answer was that the dancers simply needed more dancing.",
    "show": [
     "scroll",
     "face with raised eyebrow"
-   ]
+   ],
+   "act": "sarcastic"
   },
   {
    "say": "So the city built a stage and hired musicians. It got worse.",
@@ -53,21 +57,24 @@
     "musical notes",
     "violin"
    ],
-   "big": "IT GOT WORSE"
+   "big": "IT GOT WORSE",
+   "act": "laughing"
   },
   {
    "say": "Later that year it faded away. Historians still argue about the cause.",
    "show": [
     "thinking face",
     "red question mark"
-   ]
+   ],
+   "act": "mysterious"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "man dancing"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }
