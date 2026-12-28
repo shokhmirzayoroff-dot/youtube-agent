@@ -1,0 +1,86 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Lily": "girl",
+  "Leo": "young_man2",
+  "Teacher": "old_man"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] In this town, if you say I'll do it tomorrow... your work doubles!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That's why nobody here ever says the word tomorrow."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Lily. She had one notebook of homework."
+  },
+  {
+   "who": "Lily",
+   "text": "[sleepy] Ugh, I'm tired. I'll do it tomorrow."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] One notebook became two."
+  },
+  {
+   "who": "Lily",
+   "text": "[annoyed] What the heck? Whatever, tomorrow!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Two became four. Four became eight!"
+  },
+  {
+   "who": "Leo",
+   "text": "[worried] Lily, just don't say that word!"
+  },
+  {
+   "who": "Lily",
+   "text": "[confused] What word? You mean tomorrow?"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] The notebooks burst out of the window!"
+  },
+  {
+   "who": "Leo",
+   "text": "[panicking] Damn it, you said it again! Be quiet!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] By morning, the whole school was buried in notebooks."
+  },
+  {
+   "who": "Teacher",
+   "text": "[angry] Who did this? Who didn't do their homework?"
+  },
+  {
+   "who": "Lily",
+   "text": "[sad] It was me, sir. I'll do one right now."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] She solved one problem, and half of them disappeared!"
+  },
+  {
+   "who": "Lily",
+   "text": "[excited] One more! And one more! Yes, I'm done!"
+  },
+  {
+   "who": "Teacher",
+   "text": "[cheerful] Well done, Lily! I'll check it all tomorrow."
+  },
+  {
+   "who": "Lily",
+   "text": "[screaming] Sir, no!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] What do you keep putting off? Tell us in the comments!"
+  }
+ ]
+}

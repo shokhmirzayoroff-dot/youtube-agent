@@ -1,0 +1,86 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Zilola": "girl",
+  "Bekzod": "young_man2",
+  "Ustoz": "old_man"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] Bu shaharda ertaga qilaman desang... ishing ikki baravar ko'payadi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda ertaga degan so'zni hech kim aytmaydi."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Zilola. Uning bitta daftar uy vazifasi bor edi."
+  },
+  {
+   "who": "Zilola",
+   "text": "[sleepy] Voy, charchadim. Ertaga qilaman."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Bitta daftar ikkita bo'ldi."
+  },
+  {
+   "who": "Zilola",
+   "text": "[annoyed] Bu nimasi? Mayli, ertaga!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Ikkita to'rtta bo'ldi. To'rtta sakkizta!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[worried] Zilola, faqat u so'zni aytma!"
+  },
+  {
+   "who": "Zilola",
+   "text": "[confused] Qaysi so'zni? Ertaga so'zinimi?"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Daftarlar derazadan chiqib ketdi!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[panicking] Yana aytding! Jim tur!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Ertalab butun maktab daftar tagida qoldi."
+  },
+  {
+   "who": "Ustoz",
+   "text": "[angry] Kim qildi buni? Vazifani kim qilmadi?"
+  },
+  {
+   "who": "Zilola",
+   "text": "[sad] Ustoz, men. Hozir bittasini yozaman."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] U bitta misol yechdi, va yarmi yo'qoldi!"
+  },
+  {
+   "who": "Zilola",
+   "text": "[excited] Yana bitta! Yana! Bo'ldi, tugatdim!"
+  },
+  {
+   "who": "Ustoz",
+   "text": "[cheerful] Barakalla, qizim! Tekshirishni esa ertaga qilaman."
+  },
+  {
+   "who": "Zilola",
+   "text": "[screaming] Ustoz, yo'q!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Siz nimani ertaga qoldirib yuribsiz? Izohda yozing!"
+  }
+ ]
+}

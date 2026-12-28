@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Dad": "man",
+  "Mom": "woman",
+  "Jake": "boy2",
+  "Grandma": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] In this town, if you get angry... a rain cloud pops up over your head!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That's why everybody here carries an umbrella. Even in the sun!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Jake's dad. He is very calm today."
+  },
+  {
+   "who": "Dad",
+   "text": "[calm] I never get angry."
+  },
+  {
+   "who": "Jake",
+   "text": "[nervous] Dad, I washed your car a little. With a rock."
+  },
+  {
+   "who": "Dad",
+   "text": "[tense] It's fine, son. It's fine."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] And a tiny cloud popped up over his head."
+  },
+  {
+   "who": "Mom",
+   "text": "[worried] Honey, it's raining on your head."
+  },
+  {
+   "who": "Dad",
+   "text": "[shouting angrily] No! I am not angry!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] The cloud got as big as a car. And now it was hailing!"
+  },
+  {
+   "who": "Jake",
+   "text": "[excited] Dad, there's a fish swimming in the kitchen!"
+  },
+  {
+   "who": "Dad",
+   "text": "[shouting angrily] Who the hell says I'm angry?"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And the whole street was under water!"
+  },
+  {
+   "who": "Grandma",
+   "text": "[tender] Son, take a deep breath. One, two, three."
+  },
+  {
+   "who": "Dad",
+   "text": "[tender] I'm sorry, buddy. A car is just metal. You're my kid."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Just like that, the cloud was gone. And a rainbow came out!"
+  },
+  {
+   "who": "Jake",
+   "text": "[cheerful] Dad, then can I tell you about the TV too?"
+  },
+  {
+   "who": "Dad",
+   "text": "[tense] What happened to the TV?"
+  },
+  {
+   "who": "N",
+   "text": "[playful] What makes you angry? Tell us in the comments!"
+  }
+ ]
+}

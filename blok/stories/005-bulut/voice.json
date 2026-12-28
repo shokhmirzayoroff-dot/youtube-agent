@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Dada": "man",
+  "Oyi": "woman",
+  "Jasur": "boy2",
+  "Buvi": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] Bu shaharda jahling chiqsa... boshingda bulut paydo bo'ladi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda hamma soyabon ko'tarib yuradi. Oftobda ham!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Jasurning dadasi. Bugun u juda xotirjam."
+  },
+  {
+   "who": "Dada",
+   "text": "[calm] Mening hech qachon jahlim chiqmaydi."
+  },
+  {
+   "who": "Jasur",
+   "text": "[nervous] Dada, mashinangizni ozgina yuvib qo'ydim. Tosh bilan."
+  },
+  {
+   "who": "Dada",
+   "text": "[tense] Hechqisi yo'q, o'g'lim. Hechqisi yo'q."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Shu payt boshida kichkina bulut paydo bo'ldi."
+  },
+  {
+   "who": "Oyi",
+   "text": "[worried] Dadasi, boshingizdan yomg'ir yog'yapti."
+  },
+  {
+   "who": "Dada",
+   "text": "[shouting angrily] Yo'q! Jahlim chiqqani yo'q!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Bulut mashinadek katta bo'ldi. Endi do'l ham yog'yapti!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[excited] Dada, oshxonada baliq suzib yuribdi!"
+  },
+  {
+   "who": "Dada",
+   "text": "[shouting angrily] Kim aytdi menga jahldor deb?"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Va butun ko'chani suv bosdi!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[tender] O'g'lim, chuqur nafas ol. Bir, ikki, uch."
+  },
+  {
+   "who": "Dada",
+   "text": "[tender] Uzr, o'g'lim. Mashina temir, sen esa bolamsan."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Shu zahoti bulut ketdi. O'rnida kamalak chiqdi!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[cheerful] Dada, unda televizorni ham aytsam bo'ladimi?"
+  },
+  {
+   "who": "Dada",
+   "text": "[tense] Televizorga nima bo'ldi?"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Sizning jahlingizni nima chiqaradi? Izohda yozing!"
+  }
+ ]
+}

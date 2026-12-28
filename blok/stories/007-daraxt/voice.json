@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Bekzod": "young_man2",
+  "Jasur": "boy2",
+  "Oyi": "woman3",
+  "Buvi": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] Bu shaharda dangasalik qilsang... daraxtga aylanasan!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Ko'chadagi bu daraxtlarni ko'ryapsizmi? Ular ham bir paytlar yotishni yaxshi ko'rishgan."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Bekzod. Uch kundan beri divandan turmagan."
+  },
+  {
+   "who": "Oyi",
+   "text": "[calling loudly] Bekzod! Axlatni olib chiq!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[sleepy] Besh minutdan keyin, oyi."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Oyog'idan ildiz chiqdi. U sezmadi ham."
+  },
+  {
+   "who": "Jasur",
+   "text": "[worried] Bekzod, qulog'ingdan barg chiqyapti."
+  },
+  {
+   "who": "Bekzod",
+   "text": "[sleepy] Yaxshi, soya bo'ladi."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Peshingacha boshida olma pishdi!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[cheerful] Voy, qanday shirin olma!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[shouting] Buvi, bu mening boshim!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Qushlar in qurdi. Mushuk ustiga chiqib oldi."
+  },
+  {
+   "who": "Bekzod",
+   "text": "[panicking] Yordam beringlar! Turolmayapman!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[shouting] Bekzod, bitta barmog'ingni qimirlat!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] U bir qadam tashladi, va ildizlar uzilib ketdi!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[excited] Yugura olaman! Oyi, axlat qani?"
+  },
+  {
+   "who": "Oyi",
+   "text": "[tender] Barakalla, o'g'lim. Endi men bir oz yotay."
+  },
+  {
+   "who": "Jasur",
+   "text": "[scared] Xola? Qulog'ingizda gul ochildi."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Siz dangasalik qilsangiz, qaysi daraxt bo'lardingiz? Izohda yozing!"
+  }
+ ]
+}

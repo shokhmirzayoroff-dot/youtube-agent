@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Leo": "young_man2",
+  "Jake": "boy2",
+  "Mom": "woman3",
+  "Grandma": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] In this town, if you get too lazy... you turn into a tree!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] See the trees on this street? They used to love lying down too."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Leo. He hasn't left the couch for three days."
+  },
+  {
+   "who": "Mom",
+   "text": "[calling loudly] Leo! Take out the trash!"
+  },
+  {
+   "who": "Leo",
+   "text": "[sleepy] Five more minutes, Mom."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Roots grew out of his feet. He didn't even notice."
+  },
+  {
+   "who": "Jake",
+   "text": "[worried] Bro, there's a leaf growing out of your ear."
+  },
+  {
+   "who": "Leo",
+   "text": "[sleepy] Nice. Free shade."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] By noon, there were ripe apples on his head!"
+  },
+  {
+   "who": "Grandma",
+   "text": "[cheerful] Ooh, what a sweet apple!"
+  },
+  {
+   "who": "Leo",
+   "text": "[shouting] Grandma, that's my damn head!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Birds built a nest. The cat climbed up on top."
+  },
+  {
+   "who": "Leo",
+   "text": "[panicking] Help! I can't get up!"
+  },
+  {
+   "who": "Jake",
+   "text": "[shouting] Just move one finger, bro!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] He took one step, and the roots snapped right off!"
+  },
+  {
+   "who": "Leo",
+   "text": "[excited] I can run! Mom, where's the trash?"
+  },
+  {
+   "who": "Mom",
+   "text": "[tender] Good boy. Now I'll lie down for a bit."
+  },
+  {
+   "who": "Jake",
+   "text": "[scared] Ma'am? There's a flower growing out of your ear."
+  },
+  {
+   "who": "N",
+   "text": "[playful] If you got lazy, what tree would you be? Tell us in the comments!"
+  }
+ ]
+}
