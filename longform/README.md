@@ -3,6 +3,10 @@
 One per channel every week, public on Friday 20:00 Tashkent (15:00 UTC). The user asked for this on 2026-12-24.
 The first pair was approved on 2026-12-24.
 
+**Since 2026-12-28 every Friday film is made in the block style of `blok/`** (user: the 5-minute one "ham Roblox'da endi ... Har juma chiqadi"), on both
+channels. 16:9: `"wide": true` in `story.json` gives a 1920x1080 picture with smaller captions. Our own block characters and town only: never the
+Roblox or Minecraft name, logo or characters, in the picture, title, tags or description. Never copy another channel's story.
+
 | Video | Channel | State (2026-12-24) |
 |---|---|---|
 | `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | approved; uploaded as https://www.youtube.com/watch?v=8KsnmeVrrlw, public from 2026-12-24 20:00 Tashkent; cover set after the channel was verified by phone |
@@ -45,15 +49,18 @@ The first pair was approved on 2026-12-24.
      (`tts/vc/bin/python tts/voice_en.py jobs.json`, tags [laugh] [gasp] [sigh] [angry] [fear] [whispering], reference clips from `tts/ref/`, all synthetic; never a recording of a real person who has not agreed), and
      say so to the user. Rejected because they distort Uzbek: Navoiy TTS and the Uzbek fine-tune of Chatterbox.
      If a film really needs ElevenLabs, ask the user first and name the cost (AGENT.md).
-3. **Pictures.** Start from the sets of the first two films and the 18 daily places (`cartoon/src/dk_decor*.txt`), and add at least
-   one new place per film. Every line has an action, every scene moves, no empty frame, natural colours, So'roqbek is not redesigned.
-   Look at stills of every shot, fix, then render (`render_*.py` in chunks, `comp*.py`, `segs*.sh`).
+3. **Pictures: the block engine** (`blok/README.md`). One folder `longform/blok/<name>/` with `voice.json`, `voice.mp3`, `story.json` (`"wide": true`), `plan.json`,
+   `story.ts`; to build it, link or copy that folder into `blok/stories/<name>` (do not commit it there: `blok/stories` is the queue of the daily Shorts).
+   Use the usual people (`blok/src/cast.ts`), the town and the room, and build at least two new places per film. Every line has an action, every scene
+   moves, no empty frame, natural colours, faces above the captions; two or more people in the picture need the camera further away.
+   Look at stills of every shot (`--stills`), fix, then render with `CARTOON_WORKERS=2` in the background (about 45 minutes for 5 minutes of film).
 4. **Check.** Whole voice present, no black, frozen or flickering frames, subtitles match the words, about -14 LUFS.
 5. **Show it to the user by Thursday evening** (video, cover, title). Upload on Friday from noon Tashkent, with publish time
    `<friday>T15:00:00Z`, unless they asked for a change. Do not upload earlier: an uploaded video cannot be changed or removed from here.
 6. Keep the scripts, sets and covers in this folder and update the table.
 
 ## Uploading a finished video
-1. Push the mp4 to the branch `longform-media` as `<name>.mp4`, under 100 MB (the repository is public, so not before upload day; keep it off `main`).
+1. Push the mp4 to the branch `longform-media` as `<name>.mp4` (the repository is public, so not before upload day; keep it off `main`). GitHub takes at most 100 MB per
+   file: cut a bigger one with `split -b 90M -d <name>.mp4 <name>.mp4.part`; the workflow joins the parts, so never lower the quality for this.
 2. Run the workflow "Long-form video" with that name and, if wanted, a UTC publish time.
 3. If only the cover failed, run the workflow "Set video cover" with the name and the video id. The channel must be phone-verified.

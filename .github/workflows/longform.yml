@@ -35,7 +35,10 @@ jobs:
         run: |
           [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad name"; exit 1; }
           git fetch -q --depth 1 origin longform-media
-          git show "FETCH_HEAD:$NAME.mp4" > "longform/$NAME.mp4"
+          # a file over 100 MB is stored as <name>.mp4.part00, part01, ...
+          PARTS=$(git ls-tree --name-only FETCH_HEAD | grep -E "^$NAME\.mp4(\.part[0-9]+)?$" | sort)
+          [ -n "$PARTS" ] || { echo "::error::$NAME.mp4 is not on longform-media"; exit 1; }
+          for p in $PARTS; do git show "FETCH_HEAD:$p"; done > "longform/$NAME.mp4"
           ls -la "longform/$NAME.mp4"
           pip install -q requests
           python scripts/upload.py "longform/$NAME.json" ${PUBLISH_AT:+--publish-at "$PUBLISH_AT"}

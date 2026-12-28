@@ -3,6 +3,9 @@
 <script>
 // speech bubble of a character
 function bub(t){let s='';for(const b of (window.BUB||[])){if(t<b.t0||t>b.t1)continue;const k=bk((t-b.t0)/0.22)*(1-Math.max(0,(t-b.t1+0.1)/0.1));const fs=33,w=Math.max(...b.s.map(q=>wd(q,fs)))+46,h=b.s.length*fs*1.14+34;s+=`<g transform="translate(${b.x},${b.y}) scale(${Math.max(0,k).toFixed(3)})"><path d="M${b.tx-b.x-16},${h/2-6} L${b.tx-b.x+4},${b.ty-b.y} L${b.tx-b.x+24},${h/2-6} Z" fill="#fff" stroke="${PLUM}" stroke-width="6" stroke-linejoin="round"/><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="24" fill="#fff" stroke="${PLUM}" stroke-width="6"/><path d="M${b.tx-b.x-13},${h/2-5} L${b.tx-b.x+4},${b.ty-b.y-10} L${b.tx-b.x+21},${h/2-5} Z" fill="#fff"/>${b.s.map((q,i)=>`<text x="0" y="${(i-(b.s.length-1)/2)*fs*1.14+fs*0.35}" text-anchor="middle" font-family="MM" font-weight="900" font-size="${fs}" fill="${i?'#b3423a':PLUM}">${esc(q)}</text>`).join('')}</g>`}return s}
-window.R=function(t){R3(t);document.getElementById('v').innerHTML=UI(t)+bub(t)};
+// 16:9 films: the same words, smaller, in a wide picture
+const WIDE=!!PLAN.wide;if(WIDE){const c=document.getElementById('c'),v=document.getElementById('v');c.style.width='960px';c.style.height='540px';v.setAttribute('width',960);v.setAttribute('height',540);v.setAttribute('viewBox','0 0 960 540')}
+function UIW(t){let s='';for(const b of DK.bigs)s+=slam(t,b.t0,b.t1,b.s,b.c);return `<g transform="translate(480,84) scale(.74) translate(-270,-160)">${s}</g><g transform="translate(480,488) scale(.66) translate(-270,-752)">${caps(t)}</g>`}
+window.R=function(t){R3(t);document.getElementById('v').innerHTML=(WIDE?UIW(t):UI(t))+bub(t)};
 (function w(){if(window.ready3)window.ready=true;else setTimeout(w,50)})();
 </script></body></html>

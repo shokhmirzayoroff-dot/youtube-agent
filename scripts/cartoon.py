@@ -236,11 +236,12 @@ def serve(folder):
         def log_message(self, *a): pass
     s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(folder))); threading.Thread(target=s.serve_forever, daemon=True).start(); return s
 
+VIEW = {"width": 540, "height": 960}  # blok/build.py sets a wide one for 16:9 films
 async def worker(url, frames, out, log):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
         kw = {"executable_path": os.environ["CARTOON_BROWSER"]} if os.environ.get("CARTOON_BROWSER") else {}
-        br = await p.chromium.launch(args=ARGS, **kw); pg = await br.new_page(viewport={"width": 540, "height": 960}, device_scale_factor=2); errs = []
+        br = await p.chromium.launch(args=ARGS, **kw); pg = await br.new_page(viewport=VIEW, device_scale_factor=2); errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)[:300])); await pg.goto(url, wait_until="commit", timeout=240000); await pg.wait_for_function("window.ready===true", timeout=400000); await pg.wait_for_timeout(400)
         while True:
             try: f = frames.pop(0)

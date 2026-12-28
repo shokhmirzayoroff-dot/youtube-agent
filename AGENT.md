@@ -117,7 +117,7 @@ Once a week (Saturday) one video is a hand-made cartoon: 2D cartoon characters i
 ## Weekly film (every Friday, both channels)
 
 The user asked on 2026-12-24 for one film of about 5 minutes per channel every week, like the first pair, public on **Friday at
-20:00 Tashkent**. First new pair: Friday 2027-01-01. Each film is hand-made by the agent (this one does use the Claude plan;
+20:00 Tashkent**. First new pair: Friday 2027-01-01. Since 2026-12-28 in the block style of `blok/` (user), 16:9. Each film is hand-made by the agent (this one does use the Claude plan;
 the daily cartoons do not). How to make, check, show and upload it: `longform/README.md`.
 
 ## Second daily Uzbek video (queue)

@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, s
 import cartoon as C
 
 def site(sid):
-    S = HERE / "stories" / sid; out = ROOT / "out" / "blok" / sid; W = out / "site"; W.mkdir(parents=True, exist_ok=True); P = json.loads((S / "plan.json").read_text()); st = json.loads((S / "story.json").read_text()); P.update({k: st[k] for k in ("map", "who", "tx", "language") if k in st}); base = st.get("base", sid)
+    S = HERE / "stories" / sid; out = ROOT / "out" / "blok" / sid; W = out / "site"; W.mkdir(parents=True, exist_ok=True); P = json.loads((S / "plan.json").read_text()); st = json.loads((S / "story.json").read_text()); P.update({k: st[k] for k in ("map", "who", "tx", "language", "wide") if k in st}); base = st.get("base", sid)
     if not (HERE / "node_modules").exists(): subprocess.run(["npm", "install", "--no-audit", "--no-fund", "--silent"], cwd=HERE, check=True)
     entry = HERE / f".entry-{sid}.ts"; entry.write_text(f"import story from './stories/{base}/story';import {{start}} from './src/main';start(story as any);")
     try: subprocess.run(["npx", "esbuild", entry.name, "--bundle", "--format=iife", f"--outfile={W / 'story.js'}", "--log-level=warning"], cwd=HERE, check=True)
@@ -22,7 +22,7 @@ async def stills(W, ts, folder):
     from playwright.async_api import async_playwright
     folder.mkdir(parents=True, exist_ok=True); s = C.serve(W)
     async with async_playwright() as p:
-        kw = {"executable_path": os.environ["CARTOON_BROWSER"]} if os.environ.get("CARTOON_BROWSER") else {}; b = await p.chromium.launch(args=C.ARGS, **kw); pg = await b.new_page(viewport={"width": 540, "height": 960}, device_scale_factor=1)
+        kw = {"executable_path": os.environ["CARTOON_BROWSER"]} if os.environ.get("CARTOON_BROWSER") else {}; b = await p.chromium.launch(args=C.ARGS, **kw); pg = await b.new_page(viewport=C.VIEW, device_scale_factor=1)
         pg.on("pageerror", lambda e: print("PAGE ERROR", str(e)[:600])); pg.on("console", lambda m: m.type in ("error",) and print("console:", m.text[:300]))
         await pg.goto(f"http://127.0.0.1:{s.server_address[1]}/dk.html"); await pg.wait_for_function("window.ready===true", timeout=100000)
         if not ts: ts = [round(a + (b2 - a) * .62, 2) for a, b2 in await pg.evaluate("SHOTS.map(q=>[q[0],Math.min(q[1],PLAN.total)])")]
@@ -32,6 +32,7 @@ async def stills(W, ts, folder):
 
 def main(sid, args):
     S, out, W, P = site(sid)
+    if P.get("wide"): C.VIEW = {"width": 960, "height": 540}  # regular 16:9 film
     if "--stills" in args:
         v = args[args.index("--stills") + 1] if len(args) > args.index("--stills") + 1 else ""; f = out / "stills"; shutil.rmtree(f, ignore_errors=True); asyncio.run(stills(W, [float(x) for x in v.split(",") if x], f)); return
     import blok_audio; blok_audio.mix(S, P, out / "mix.wav")
