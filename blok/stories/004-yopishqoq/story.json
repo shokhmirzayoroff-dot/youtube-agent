@@ -1,0 +1,146 @@
+{
+ "id": "004-yopishqoq",
+ "channel": "uz",
+ "language": "uz",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Bu shaharda so'ramay olsang, qo'lingga yopishib qoladi 😳🥟 #shorts",
+ "description": "Bu shaharda bitta g'alati qoida bor: birovning narsasini so'ramay olsang, qo'lingga yopishib qoladi. Jasur faqat bitta somsa olmoqchi edi...\n\nSizning qo'lingizga hozir nima yopishib turgan bo'lardi? Izohda yozing! 👇\n\nBlok uslubidagi asl o'zbekcha multfilm. Har kuni yangi video, obuna bo'ling! 🔔\n\n#shorts #bushaharda #multfilm #hikoya #uzbekcha",
+ "tags": [
+  "bu shaharda",
+  "blok multfilm",
+  "o'zbekcha multfilm",
+  "hikoya",
+  "kulgili hikoya",
+  "qiziqarli dunyo",
+  "shorts",
+  "somsa"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.6,
+  0.35,
+  0.3,
+  0.35,
+  0.55,
+  0.2,
+  0.35,
+  0.6,
+  0.25,
+  0.35,
+  0.2,
+  0.3,
+  0.75,
+  0.45,
+  0.75,
+  0.25,
+  0.4,
+  1.0,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    6
+   ],
+   "dt": 0.0
+  },
+  "p1": {
+   "word": [
+    4,
+    2
+   ],
+   "dt": 0.0
+  },
+  "p2": {
+   "word": [
+    4,
+    6
+   ],
+   "dt": 0.0
+  },
+  "p5": {
+   "word": [
+    7,
+    3
+   ],
+   "dt": 0.1
+  },
+  "p6": {
+   "word": [
+    7,
+    7
+   ],
+   "dt": 0.1
+  },
+  "b1": {
+   "word": [
+    12,
+    6
+   ],
+   "dt": 0.1
+  },
+  "b2": {
+   "word": [
+    14,
+    5
+   ],
+   "dt": 0.1
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.4,
+   "YOPISHDI!"
+  ],
+  [
+   {
+    "word": [
+     2,
+     4
+    ],
+    "dt": 0.0
+   },
+   1.1,
+   "1 TA SOMSA"
+  ],
+  [
+   "b1",
+   0.9,
+   "MASHINA?!"
+  ],
+  [
+   "b2",
+   0.9,
+   "TAPPA!"
+  ],
+  [
+   {
+    "word": [
+     18,
+     7
+    ],
+    "dt": 0.0
+   },
+   9,
+   "IZOHDA YOZING!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   24,
+   "east"
+  ],
+  [
+   43,
+   "fun"
+  ]
+ ],
+ "pause": 0.36
+}

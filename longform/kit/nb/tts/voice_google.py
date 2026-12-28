@@ -82,7 +82,7 @@ def main():
     r=[cast[w] for w in dict.fromkeys(l['who'] for l in L)]; assert len(set(r))==len(r),'two characters share one voice: give each its own role'
     G=[[]]
     for l in L:  # about two minutes of speech per request
-        if sum(len(k['text']) for k in G[-1])>1700: G.append([])
+        if sum(len(k['text']) for k in G[-1])>int(os.environ.get('GMAX',1700)): G.append([])
         G[-1].append(l)
     out=[]; X=[]
     for g in G:

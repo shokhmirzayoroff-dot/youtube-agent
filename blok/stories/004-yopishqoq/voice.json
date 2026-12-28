@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Oyi": "woman",
+  "Jasur": "boy2",
+  "Bekzod": "young_man2",
+  "Buvi": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] Bu shaharda birovning narsasini so'ramay olsang... qo'lingga yopishib qoladi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda o'g'ri yo'q. Bittasi bor, u hali ham yopishib turibdi."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Jasur. U faqat bitta somsa olmoqchi edi."
+  },
+  {
+   "who": "Jasur",
+   "text": "[sneaky whisper] Hech kim ko'rmayapti."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Somsa qo'liga yopishdi. Ortidan lagan ham yopishdi!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[suspicious] Jasur, bu mening to'pim emasmi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[nervous] Men shunchaki ko'rayotgandim!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] To'p ham yopishdi. Velosiped ham. Hatto qo'shnining tovug'i ham!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[shouting angrily] Tovug'imni qaytar, bola!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[panicking] Buvi, o'zi ketmayapti!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[shouting angrily] Jasur! Bu nima ahvol?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[nervous] Oyi, men ularni vaqtincha oldim!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Shu payt unga butun boshli mashina yopishib qoldi!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[sobbing] Kechiringlar! Hammasini so'ramay olganman!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Va hamma narsa birdan yerga tushdi!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[tender] Barakalla, bolam. Mana senga somsa. O'zim berdim."
+  },
+  {
+   "who": "Jasur",
+   "text": "[cheerful] Rahmat, buvi! Endi doim so'rayman!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[embarrassed] Buvi, ro'molingiz qo'limdan ketmayapti."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Sizning qo'lingizga hozir nima yopishib turgan bo'lardi? Izohda yozing!"
+  }
+ ]
+}

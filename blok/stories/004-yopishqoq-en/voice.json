@@ -1,0 +1,87 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Mom": "woman",
+  "Jake": "boy2",
+  "Leo": "young_man2",
+  "Grandma": "old_woman"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] In this town, if you take something without asking... it sticks to your hand!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That's why there are no thieves here. Well, there's one. He's still stuck."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Jake. He only wanted one little pie."
+  },
+  {
+   "who": "Jake",
+   "text": "[sneaky whisper] Nobody's looking."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] The pie got stuck. And then the whole damn plate got stuck!"
+  },
+  {
+   "who": "Leo",
+   "text": "[suspicious] Jake, isn't that my ball?"
+  },
+  {
+   "who": "Jake",
+   "text": "[nervous] I was just looking at it!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] The ball got stuck. Then a bike. Then the neighbor's chicken!"
+  },
+  {
+   "who": "Grandma",
+   "text": "[shouting angrily] Give me back my chicken, you little turd!"
+  },
+  {
+   "who": "Jake",
+   "text": "[panicking] Grandma, it won't come off!"
+  },
+  {
+   "who": "Mom",
+   "text": "[shouting angrily] Jake! What is all this?"
+  },
+  {
+   "who": "Jake",
+   "text": "[nervous] Mom, I just borrowed it!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And right then, a whole van got stuck to him!"
+  },
+  {
+   "who": "Jake",
+   "text": "[sobbing] I'm sorry! I took it all without asking!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] And everything fell right off!"
+  },
+  {
+   "who": "Grandma",
+   "text": "[tender] Good boy. Here, have a pie. This one's a gift."
+  },
+  {
+   "who": "Jake",
+   "text": "[cheerful] Thanks, Grandma! From now on, I'll ask!"
+  },
+  {
+   "who": "Mom",
+   "text": "[embarrassed] Um, Grandma? Your scarf won't come off my hand."
+  },
+  {
+   "who": "N",
+   "text": "[playful] What would be stuck to your hand right now? Tell us in the comments!"
+  }
+ ]
+}

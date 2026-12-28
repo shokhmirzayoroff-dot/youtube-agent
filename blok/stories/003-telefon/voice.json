@@ -1,0 +1,86 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Oyi": "woman",
+  "Jasur": "boy2",
+  "Bekzod": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] Bu shaharda telefonga ko'p qarasang... boshing telefonga aylanadi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda odamlar bir-birining yuziga qaraydi. G'alati, to'g'rimi?"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Jasur. Kecha unga yangi telefon olib berishdi. Kechagina!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[calling loudly] Jasur! Ovqating sovub qoldi!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[distracted] Hozir, oyi! Bir minut!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Bu bir minut uch soat davom etdi."
+  },
+  {
+   "who": "Bekzod",
+   "text": "[worried] Jasur, boshing nega yonib turibdi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[excited] Zo'r-ku! Endi telefonni ushlab turish shart emas!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Ertalab uni o'zining boshi uyg'otdi. Budilnik bo'lib!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[shouting angrily] Jasur! Yuzing qani?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[nervous] Oyi, baqirmang. Zaryadim ikki foiz qoldi."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Va Jasur o'chib qoldi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[panicking] Paroli nima? Bolamning paroli nima?"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[shy] Xola, men bilaman. Paroli: oyimni yaxshi ko'raman."
+  },
+  {
+   "who": "Oyi",
+   "text": "[tender, moved] Voy, bolam!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Shu zahoti Jasurning yuzi qaytib keldi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[excited, happy] Voy, buni videoga olishim kerak!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[scared whisper] Oyi? Boshingiz yonib turibdi."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Siz bugun telefonga necha soat qaradingiz? Izohda rostini yozing!"
+  }
+ ]
+}

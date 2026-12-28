@@ -1,0 +1,169 @@
+{
+ "id": "004-yopishqoq-en",
+ "channel": "en",
+ "language": "en",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Take Something Without Asking in This Town and It STICKS to You 😳🥧 #shorts",
+ "description": "This town has one weird rule: take something without asking, and it sticks to your hand. Jake only wanted one little pie...\n\nWhat would be stuck to YOUR hand right now? Tell us in the comments! 👇\n\nOriginal block-style cartoon. New story every day.\n\n#shorts #animation #funny #story #cartoon",
+ "tags": [
+  "funny animation",
+  "block animation",
+  "short story",
+  "comedy cartoon",
+  "animated story",
+  "weird town",
+  "shorts",
+  "stealing"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.6,
+  0.35,
+  0.3,
+  0.35,
+  0.55,
+  0.2,
+  0.35,
+  0.6,
+  0.25,
+  0.35,
+  0.2,
+  0.3,
+  0.75,
+  0.45,
+  0.75,
+  0.25,
+  0.4,
+  1.0,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    10
+   ],
+   "dt": 0.0
+  },
+  "p1": {
+   "word": [
+    4,
+    3
+   ],
+   "dt": 0.0
+  },
+  "p2": {
+   "word": [
+    4,
+    11
+   ],
+   "dt": 0.0
+  },
+  "p5": {
+   "word": [
+    7,
+    6
+   ],
+   "dt": 0.1
+  },
+  "p6": {
+   "word": [
+    7,
+    10
+   ],
+   "dt": 0.1
+  },
+  "b1": {
+   "word": [
+    12,
+    7
+   ],
+   "dt": 0.1
+  },
+  "b2": {
+   "word": [
+    14,
+    2
+   ],
+   "dt": 0.1
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.4,
+   "STUCK!"
+  ],
+  [
+   {
+    "word": [
+     2,
+     5
+    ],
+    "dt": 0.0
+   },
+   1.1,
+   "1 LITTLE PIE"
+  ],
+  [
+   "b1",
+   0.9,
+   "A VAN?!"
+  ],
+  [
+   "b2",
+   0.9,
+   "THUD!"
+  ],
+  [
+   {
+    "word": [
+     18,
+     9
+    ],
+    "dt": 0.0
+   },
+   9,
+   "TELL US!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   24,
+   "east"
+  ],
+  [
+   43,
+   "fun"
+  ]
+ ],
+ "pause": 0.36,
+ "base": "004-yopishqoq",
+ "who": {
+  "Oyi": "Mom",
+  "Jasur": "Jake",
+  "Bekzod": "Leo",
+  "Buvi": "Grandma"
+ },
+ "map": {
+  "1,6": 7,
+  "1,9": 10,
+  "2,4": 5,
+  "5,1": 1,
+  "5,2": 3,
+  "8,1": 4,
+  "9,1": 2,
+  "13,3": 6,
+  "15,2": 3,
+  "15,3": 6,
+  "16,2": 2,
+  "17,1": 2,
+  "17,2": 4,
+  "18,7": 9
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Mom": "woman",
+  "Jake": "boy2",
+  "Leo": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] In this town, if you stare at your phone too long... your head turns into one!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That's why people here look each other in the eye. Weird, right?"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Jake. He got a new phone yesterday. Just yesterday!"
+  },
+  {
+   "who": "Mom",
+   "text": "[calling loudly] Jake! Your dinner is getting cold!"
+  },
+  {
+   "who": "Jake",
+   "text": "[distracted] One minute, Mom!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That minute took three damn hours."
+  },
+  {
+   "who": "Leo",
+   "text": "[worried] Dude, why is your head glowing?"
+  },
+  {
+   "who": "Jake",
+   "text": "[excited] Awesome! Now I don't even have to hold it!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] In the morning, his own head was the alarm clock!"
+  },
+  {
+   "who": "Mom",
+   "text": "[shouting angrily] Jake! Where the hell is your face?"
+  },
+  {
+   "who": "Jake",
+   "text": "[nervous] Mom, don't yell. I'm at two percent."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And Jake just shut down!"
+  },
+  {
+   "who": "Mom",
+   "text": "[panicking] What's his password? What's the password?"
+  },
+  {
+   "who": "Leo",
+   "text": "[shy] I know it, ma'am. It's: I love my mom."
+  },
+  {
+   "who": "Mom",
+   "text": "[tender, moved] Oh, my sweet boy!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And just like that, his face came back!"
+  },
+  {
+   "who": "Mom",
+   "text": "[excited, happy] Aww, I have to film this!"
+  },
+  {
+   "who": "Jake",
+   "text": "[scared whisper] Uh, Mom? Your head is glowing."
+  },
+  {
+   "who": "N",
+   "text": "[playful] How many hours were you on your phone today? Tell the truth in the comments!"
+  }
+ ]
+}
