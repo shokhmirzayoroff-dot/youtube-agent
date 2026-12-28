@@ -1,17 +1,17 @@
 name: Block story Short
 
-# Third daily video ("Bu shaharda..."), one per channel, public at 21:00 Tashkent (16:00 UTC).
+# Third daily video ("Bu shaharda..."), one per channel, public at 21:00 Malaysia = 18:00 Tashkent = 13:00 UTC (owner, 2026-12-28).
 # Daily schedule approved by the owner on 2026-12-28. A day already uploaded is skipped; a day without a new story does nothing.
 on:
   schedule:                # several tries, because GitHub delays or drops scheduled runs
     - cron: "27 2 * * *"   # 07:27 Tashkent
-    - cron: "27 6 * * *"
-    - cron: "27 10 * * *"
-    - cron: "27 13 * * *"
+    - cron: "27 5 * * *"
+    - cron: "27 8 * * *"
+    - cron: "27 11 * * *"
   workflow_dispatch:
     inputs:
       channel: { description: "both, uz or en", default: both }
-      mode: { description: "none = only build, private = upload as private, schedule = public at 21:00 Tashkent", default: none }
+      mode: { description: "none = only build, private = upload as private, schedule = public at 21:00 Malaysia (18:00 Tashkent)", default: none }
 
 concurrency: blok-short
 
@@ -65,7 +65,7 @@ jobs:
         run: |
           M="out/blok/${{ steps.pick.outputs.id }}.meta.json"
           if [ "${{ github.event.inputs.mode }}" = private ]; then python scripts/upload.py "$M" --private; exit 0; fi
-          python scripts/upload.py "$M" --publish-at "${{ steps.pick.outputs.date }}T16:00:00Z"
+          python scripts/upload.py "$M" --publish-at "${{ steps.pick.outputs.date }}T13:00:00Z"
           echo "${{ steps.pick.outputs.date }} ${{ matrix.channel }} ${{ steps.pick.outputs.id }}" >> content/blok.log
           git config user.name "youtube-agent"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/blok.log; git commit -qm "Log block story for ${{ steps.pick.outputs.date }}"
