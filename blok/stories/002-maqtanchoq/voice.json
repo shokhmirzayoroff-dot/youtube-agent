@@ -1,0 +1,82 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Oyi": "woman",
+  "Jasur": "boy2",
+  "Bekzod": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] Bu shaharda maqtansang... boshing shishib ketadi!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Shuning uchun bu yerda hamma kamtar. Hatto eng boyi ham!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Mana, Jasur. Bugun u futbolda bitta gol urdi. Bittagina!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[cheerful] Zo'r gol bo'ldi, Jasur!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[proud, bragging] Bilaman! Men maktabda eng zo'riman!"
+  },
+  {
+   "who": "Bekzod",
+   "text": "[worried] Jasur, jim! Boshingga qara!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[bragging loudly] Maktab nima ekan! Butun shaharda eng zo'riman!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Boshi shunchalik kattalashdiki, eshikdan sig'may qoldi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[shouting angrily] Jasur! Yana maqtandingmi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[proud] Yo'q, oyi! Men shunchaki dunyoda eng zo'rman!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Va Jasur sharga o'xshab osmonga uchib ketdi!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[terrified, screaming] Oyi! Tushiring meni!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[shouting] Unda rostini ayt!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[sobbing] Men to'pni tepmaganman! To'p yuzimga tegib, o'zi kirib ketgan!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Shu zahoti boshi puchayib, yerga qaytib tushdi!"
+  },
+  {
+   "who": "Oyi",
+   "text": "[proud, happy] Barakalla, o'g'lim! Ko'rdingmi, dunyodagi eng zo'r ona menman!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[scared whisper] Oyi? Boshingizga qarang."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Qaysi do'stingizning boshi bu yerda eng katta bo'lardi? Izohda yozing!"
+  }
+ ]
+}

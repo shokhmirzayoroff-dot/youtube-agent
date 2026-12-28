@@ -1,0 +1,184 @@
+{
+ "id": "002-maqtanchoq-en",
+ "channel": "en",
+ "language": "en",
+ "madeForKids": false,
+ "category": "1",
+ "title": "If You Brag in This Town, Your Head Gets HUGE 😳🎈 #shorts",
+ "description": "This town has one weird rule: brag, and your head blows up like a balloon. Jake scored one goal and bragged three times...\n\nWhich of your friends would have the BIGGEST head here? Tell us in the comments! 👇\n\nOriginal block-style cartoon. New story every day.\n\n#shorts #animation #funny #story #cartoon",
+ "tags": [
+  "funny animation",
+  "block animation",
+  "short story",
+  "comedy cartoon",
+  "animated story",
+  "weird town",
+  "bragging",
+  "shorts"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.6,
+  0.3,
+  0.45,
+  0.15,
+  1.15,
+  0.2,
+  1.25,
+  0.45,
+  0.2,
+  1.35,
+  0.35,
+  0.25,
+  0.3,
+  0.45,
+  0.85,
+  1.25,
+  1.0,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    8
+   ],
+   "dt": 0.0
+  },
+  "g1": {
+   "end": 4,
+   "dt": 0.1
+  },
+  "g2": {
+   "end": 6,
+   "dt": 0.1
+  },
+  "b1": {
+   "word": [
+    7,
+    5
+   ],
+   "dt": 0.0
+  },
+  "g3": {
+   "end": 9,
+   "dt": 0.12
+  },
+  "b2": {
+   "word": [
+    13,
+    6
+   ],
+   "dt": 0.2
+  },
+  "fall": {
+   "word": [
+    14,
+    5
+   ],
+   "dt": 0.0
+  },
+  "b3": {
+   "end": 14,
+   "dt": 0.15
+  },
+  "g4": {
+   "end": 15,
+   "dt": 0.25
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.4,
+   "HUGE!"
+  ],
+  [
+   {
+    "word": [
+     2,
+     7
+    ],
+    "dt": 0.0
+   },
+   1.2,
+   "1 GOAL!"
+  ],
+  [
+   "b1",
+   0.8,
+   "BONK!"
+  ],
+  [
+   {
+    "word": [
+     13,
+     5
+    ],
+    "dt": 0.0
+   },
+   0.9,
+   "WHAT REALLY HAPPENED"
+  ],
+  [
+   {
+    "word": [
+     17,
+     10
+    ],
+    "dt": 0.0
+   },
+   9,
+   "TELL US!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   27,
+   "wonder"
+  ],
+  [
+   43,
+   "fun"
+  ]
+ ],
+ "pause": 0.36,
+ "base": "002-maqtanchoq",
+ "who": {
+  "Oyi": "Mom",
+  "Jasur": "Jake",
+  "Bekzod": "Leo"
+ },
+ "map": {
+  "1,6": 7,
+  "2,8": 7,
+  "2,5": 5,
+  "4,1": 2,
+  "5,2": 2,
+  "9,2": 2,
+  "9,4": 4,
+  "10,3": 3,
+  "13,3": 5,
+  "17,8": 10
+ },
+ "tx": {
+  "bubble": [
+   "I'M THE BEST",
+   "OF THEM ALL!"
+  ],
+  "b1": [
+   "YOU'RE GREAT!"
+  ],
+  "b2": [
+   "NO, YOU ARE!"
+  ],
+  "board": [
+   "US",
+   "THEM"
+  ]
+ }
+}

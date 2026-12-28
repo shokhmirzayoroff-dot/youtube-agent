@@ -1,0 +1,150 @@
+{
+ "id": "002-maqtanchoq",
+ "channel": "uz",
+ "language": "uz",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Bu shaharda maqtansang, boshing shishib ketadi 😳🎈 #shorts",
+ "description": "Bu shaharda bitta g'alati qoida bor: kim maqtansa, boshi shishib ketadi. Jasur esa bitta gol urib, uch marta maqtandi...\n\nQaysi do'stingizning boshi bu yerda eng katta bo'lardi? Izohda yozing! 👇\n\nBlok uslubidagi asl o'zbekcha multfilm. Har kuni yangi video, obuna bo'ling! 🔔\n\n#shorts #bushaharda #multfilm #hikoya #uzbekcha",
+ "tags": [
+  "bu shaharda",
+  "blok multfilm",
+  "o'zbekcha multfilm",
+  "hikoya",
+  "kulgili hikoya",
+  "maqtanchoq",
+  "qiziqarli dunyo",
+  "shorts"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.6,
+  0.3,
+  0.45,
+  0.15,
+  1.15,
+  0.2,
+  1.25,
+  0.45,
+  0.2,
+  1.35,
+  0.35,
+  0.25,
+  0.3,
+  0.45,
+  0.85,
+  1.25,
+  1.0,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    4
+   ],
+   "dt": 0.0
+  },
+  "g1": {
+   "end": 4,
+   "dt": 0.1
+  },
+  "g2": {
+   "end": 6,
+   "dt": 0.1
+  },
+  "b1": {
+   "word": [
+    7,
+    3
+   ],
+   "dt": 0.0
+  },
+  "g3": {
+   "end": 9,
+   "dt": 0.12
+  },
+  "b2": {
+   "word": [
+    13,
+    4
+   ],
+   "dt": 0.2
+  },
+  "fall": {
+   "word": [
+    14,
+    3
+   ],
+   "dt": 0.0
+  },
+  "b3": {
+   "end": 14,
+   "dt": 0.15
+  },
+  "g4": {
+   "end": 15,
+   "dt": 0.25
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.4,
+   "SHISHIB KETADI!"
+  ],
+  [
+   {
+    "word": [
+     2,
+     8
+    ],
+    "dt": 0.0
+   },
+   1.2,
+   "1 TA GOL!"
+  ],
+  [
+   "b1",
+   0.8,
+   "BUM!"
+  ],
+  [
+   {
+    "word": [
+     13,
+     3
+    ],
+    "dt": 0.0
+   },
+   0.9,
+   "ASLIDA..."
+  ],
+  [
+   {
+    "word": [
+     17,
+     8
+    ],
+    "dt": 0.0
+   },
+   9,
+   "IZOHDA YOZING!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   27,
+   "wonder"
+  ],
+  [
+   43,
+   "fun"
+  ]
+ ],
+ "pause": 0.36
+}

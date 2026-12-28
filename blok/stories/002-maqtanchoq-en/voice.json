@@ -1,0 +1,82 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Mom": "woman",
+  "Jake": "boy2",
+  "Leo": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] In this town, if you brag... your head gets huge!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] That's why everybody here is so humble. Even the rich guy!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Jake. Today he scored one goal. One damn goal!"
+  },
+  {
+   "who": "Leo",
+   "text": "[cheerful] Nice goal, Jake!"
+  },
+  {
+   "who": "Jake",
+   "text": "[proud, bragging] I know! I'm the best in the whole school!"
+  },
+  {
+   "who": "Leo",
+   "text": "[worried] Dude, stop! Look at your head!"
+  },
+  {
+   "who": "Jake",
+   "text": "[bragging loudly] Forget the school! I'm the best in the whole town!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] His head got so big, he couldn't fit through his own door!"
+  },
+  {
+   "who": "Mom",
+   "text": "[shouting angrily] Jake! Are you bragging again?"
+  },
+  {
+   "who": "Jake",
+   "text": "[proud] No, Mom! I'm just the greatest in the world!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And Jake flew into the sky like a balloon!"
+  },
+  {
+   "who": "Jake",
+   "text": "[terrified, screaming] Holy crap! Mom! Get me down!"
+  },
+  {
+   "who": "Mom",
+   "text": "[shouting] Then tell the truth!"
+  },
+  {
+   "who": "Jake",
+   "text": "[sobbing] I never kicked the ball! It hit me in the face and went in!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] And just like that, his head shrank, and down he came!"
+  },
+  {
+   "who": "Mom",
+   "text": "[proud, happy] Good boy! See? I'm the best damn mom in the world!"
+  },
+  {
+   "who": "Jake",
+   "text": "[scared whisper] Uh, Mom? Look at your head."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Which of your friends would have the biggest head here? Tell us in the comments!"
+  }
+ ]
+}
