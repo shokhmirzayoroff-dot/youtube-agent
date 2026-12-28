@@ -1,0 +1,32 @@
+name: YouTube research
+
+# Read-only: lists public videos and their view counts for the queries in research/<name>.json. Changes nothing on the channels.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "File name in research/ without extension"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Search
+        env:
+          NAME: ${{ inputs.name }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+        run: |
+          [[ "$NAME" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad name"; exit 1; }
+          pip install -q requests
+          python scripts/research.py "research/$NAME.json"

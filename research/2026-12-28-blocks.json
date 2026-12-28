@@ -1,0 +1,21 @@
+[
+ {"q": "minecraft shorts", "length": "short", "days": 45},
+ {"q": "roblox shorts", "length": "short", "days": 45},
+ {"q": "minecraft animation", "length": "short", "days": 60},
+ {"q": "roblox animation", "length": "short", "days": 60},
+ {"q": "minecraft story villager herobrine", "length": "short", "days": 60},
+ {"q": "minecraft facts did you know", "length": "short", "days": 60},
+ {"q": "roblox story brookhaven", "length": "short", "days": 60},
+ {"q": "minecraft vs real life", "length": "short", "days": 60},
+ {"q": "minecraft parkour story voice", "length": "short", "days": 60},
+ {"q": "майнкрафт анимация", "length": "short", "region": "UZ", "days": 60},
+ {"q": "роблокс", "length": "short", "region": "UZ", "days": 45},
+ {"q": "minecraft uzbekcha", "region": "UZ", "days": 180},
+ {"q": "maynkraft o'zbekcha", "region": "UZ", "days": 365},
+ {"q": "roblox uzbekcha", "region": "UZ", "days": 180},
+ {"q": "minecraft o'zbek tilida multfilm", "region": "UZ", "days": 365},
+ {"q": "uzbekcha multfilm shorts", "length": "short", "region": "UZ", "days": 60},
+ {"chart": "20", "region": "US"},
+ {"chart": "20", "region": "KZ"},
+ {"chart": "20", "region": "RU"}
+]
