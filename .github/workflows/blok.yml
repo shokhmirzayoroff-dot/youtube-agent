@@ -1,0 +1,68 @@
+name: Block story Short
+
+# Third daily video ("Bu shaharda..."), one per channel, public at 21:00 Tashkent (16:00 UTC).
+# Started by hand only. A daily schedule is added when the owner has approved the format.
+on:
+  workflow_dispatch:
+    inputs:
+      channel: { description: "both, uz or en", default: both }
+      mode: { description: "none = only build, private = upload as private, schedule = public at 21:00 Tashkent", default: none }
+
+concurrency: blok-short
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: { channel: [uz, en] }
+    if: github.repository_owner == 'shokhmirzayoroff-dot'
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Pick story
+        id: pick
+        run: |
+          D=$(TZ=Asia/Tashkent date +%F); C="${{ github.event.inputs.channel }}"; N=""
+          if [ -z "$C" ] || [ "$C" = both ] || [ "$C" = "${{ matrix.channel }}" ]; then N=$(python3 scripts/next_blok.py "${{ matrix.channel }}" "$D"); fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"; echo "id=$N" >> "$GITHUB_OUTPUT"; echo "Next for $D: ${N:-nothing}"
+      - uses: actions/setup-node@v5
+        if: steps.pick.outputs.id
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v6
+        if: steps.pick.outputs.id
+        with: { python-version: "3.12" }
+      - name: Install
+        if: steps.pick.outputs.id
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy scipy requests playwright
+          python -m playwright install --with-deps chromium
+          cd blok && npm ci --no-audit --no-fund
+      - name: Build
+        if: steps.pick.outputs.id
+        run: python blok/build.py "${{ steps.pick.outputs.id }}"
+      - uses: actions/upload-artifact@v5
+        if: steps.pick.outputs.id
+        with: { name: "blok-${{ matrix.channel }}-${{ steps.pick.outputs.date }}", path: "out/blok/*.mp4", retention-days: 7 }
+      - name: Upload to YouTube
+        if: steps.pick.outputs.id && github.event.inputs.mode != 'none'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_UZ: ${{ secrets.YT_REFRESH_TOKEN_UZ }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: |
+          M="out/blok/${{ steps.pick.outputs.id }}.meta.json"
+          if [ "${{ github.event.inputs.mode }}" = private ]; then python scripts/upload.py "$M" --private; exit 0; fi
+          python scripts/upload.py "$M" --publish-at "${{ steps.pick.outputs.date }}T16:00:00Z"
+          echo "${{ steps.pick.outputs.date }} ${{ matrix.channel }} ${{ steps.pick.outputs.id }}" >> content/blok.log
+          git config user.name "youtube-agent"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/blok.log; git commit -qm "Log block story for ${{ steps.pick.outputs.date }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*3)); done
+          exit 1
