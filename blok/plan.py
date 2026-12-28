@@ -9,7 +9,8 @@ clean = lambda s: re.sub(r"\[[^\]]+\]\s*", "", s).strip()
 
 def words(x16, text):
     """start of every word: align the letters that are heard with the letters of the script"""
-    W = text.split(); H = hear(x16); T = [(c, i) for i, w in enumerate(W) for c in F(N(w)).replace(" ", "")]; n, m = len(T), len(H)
+    W = text.split(); q = np.zeros(4800, np.float32); H = [(c, max(0, a - .3)) for c, a in hear(np.concatenate([q, (x16 * .9 / np.abs(x16).max()).astype(np.float32), q]))]  # silence around a line and full loudness: without them the end is heard badly
+    T = [(c, i) for i, w in enumerate(W) for c in F(N(w)).replace(" ", "")]; n, m = len(T), len(H)
     D = np.zeros((n + 1, m + 1), np.int32); D[:, 0] = range(n + 1); D[0] = range(m + 1)
     for i in range(1, n + 1):
         for j in range(1, m + 1): D[i, j] = min(D[i - 1, j] + 1, D[i, j - 1] + 1, D[i - 1, j - 1] + (T[i - 1][0] != H[j - 1][0]))
@@ -25,10 +26,20 @@ def words(x16, text):
 
 t = st["first"]; lines, X = [], []
 for k, l in enumerate(L):
-    y = load(O + "/" + l["out"].split("/")[-1], SR); a = np.nonzero(np.convolve(np.abs(y), np.ones(480) / 480, "same") > 0.006)[0]; y = y[max(0, a[0] - 1400):a[-1] + 4000]; d = len(y) / SR
+    y = load(O + "/" + l["out"].split("/")[-1], SR); a = np.nonzero(np.convolve(np.abs(y), np.ones(480) / 480, "same") > 0.006)[0]; y = y[max(0, a[0] - 1400):a[-1] + 4000]; 
+    if "pause" in st and k not in st.get("keep", []):  # shorten long silences inside a line
+        e = np.convolve(np.abs(y), np.ones(960) / 960, "same") < .008; keep = np.ones(len(y), bool); i = 0
+        while i < len(y):
+            j = i
+            while j < len(y) and e[j]: j += 1
+            m = int(st["pause"] * SR)
+            if j - i > m and i and j < len(y): keep[i + m // 2:j - m // 2] = False
+            i = max(j, i + 1)
+        y = y[keep].copy()
+    d = len(y) / SR
     f = min(len(y) // 4, 600); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f)
     x16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "f32le", "-"], input=y.astype(np.float32).tobytes(), capture_output=True).stdout, np.float32).copy()
-    w = [[round(t + p, 3), round(t + q, 3), z] for p, q, z in words(x16, clean(l["text"]))]
+    w = [[round(t + p, 3), round(t + q, 3), z] for p, q, z in (words(x16, clean(l["text"])) if str(k) not in st.get("starts", {}) else [[a, b, z] for a, b, z in zip(st["starts"][str(k)], st["starts"][str(k)][1:] + [d], clean(l["text"]).split())])]
     lines.append(dict(who=l["who"], t0=round(t, 3), t1=round(t + d, 3), text=clean(l["text"]), w=w)); X.append((t, y)); t += d + st["gap"][k]
 total = round(t, 2); v = np.zeros(int(total * SR) + SR, np.float32)
 for a, y in X: i = int(a * SR); v[i:i + len(y)] += y

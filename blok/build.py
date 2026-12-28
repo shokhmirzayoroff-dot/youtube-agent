@@ -8,9 +8,9 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; sys.path.insert(0, s
 import cartoon as C
 
 def site(sid):
-    S = HERE / "stories" / sid; out = ROOT / "out" / "blok" / sid; W = out / "site"; W.mkdir(parents=True, exist_ok=True); P = json.loads((S / "plan.json").read_text())
+    S = HERE / "stories" / sid; out = ROOT / "out" / "blok" / sid; W = out / "site"; W.mkdir(parents=True, exist_ok=True); P = json.loads((S / "plan.json").read_text()); st = json.loads((S / "story.json").read_text()); P.update({k: st[k] for k in ("map", "who", "tx", "language") if k in st}); base = st.get("base", sid)
     if not (HERE / "node_modules").exists(): subprocess.run(["npm", "install", "--no-audit", "--no-fund", "--silent"], cwd=HERE, check=True)
-    entry = HERE / f".entry-{sid}.ts"; entry.write_text(f"import story from './stories/{sid}/story';import {{start}} from './src/main';start(story as any);")
+    entry = HERE / f".entry-{sid}.ts"; entry.write_text(f"import story from './stories/{base}/story';import {{start}} from './src/main';start(story as any);")
     try: subprocess.run(["npx", "esbuild", entry.name, "--bundle", "--format=iife", f"--outfile={W / 'story.js'}", "--log-level=warning"], cwd=HERE, check=True)
     finally: entry.unlink()
     for f in ("lib2d.js", "DK_ui.js"): shutil.copy(ROOT / "cartoon/page" / f, W / f)

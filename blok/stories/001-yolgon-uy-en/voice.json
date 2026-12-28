@@ -1,0 +1,78 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Mom": "woman",
+  "Jake": "boy2",
+  "Leo": "young_man2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[mysterious] In this town, if you lie... your house shrinks!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] So a big house doesn't mean you're rich. It means you're not full of crap!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Jake. He had the biggest house on the whole damn street. Until yesterday."
+  },
+  {
+   "who": "Mom",
+   "text": "[calling loudly] Jake! Did you do your homework?"
+  },
+  {
+   "who": "Jake",
+   "text": "[cheerful] Yes, Mom! I did all of it!"
+  },
+  {
+   "who": "Mom",
+   "text": "[suspicious] Hold on. Who ate all the pies?"
+  },
+  {
+   "who": "Jake",
+   "text": "[nervous] No idea. Maybe the cat?"
+  },
+  {
+   "who": "Leo",
+   "text": "[annoyed, on the phone] Dude, where the hell are you? I've been waiting an hour!"
+  },
+  {
+   "who": "Jake",
+   "text": "[sleepy] I'm on my way! Five minutes, I swear!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] His house got so small, his legs popped out the windows!"
+  },
+  {
+   "who": "Mom",
+   "text": "[shouting angrily] Jake, you little turd! Where am I supposed to live now?"
+  },
+  {
+   "who": "Jake",
+   "text": "[sobbing] Mom, I didn't do my homework. And I ate the pies. The cat is innocent!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] And the house began to grow again!"
+  },
+  {
+   "who": "Mom",
+   "text": "[tender] It's okay, sweetie. I'm not mad."
+  },
+  {
+   "who": "Jake",
+   "text": "[scared whisper] Uh, Mom? Look at the house."
+  },
+  {
+   "who": "Mom",
+   "text": "[annoyed] Fine, fine! I'm a little pissed!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] If you lived here, how big would your house be right now? Be honest in the comments!"
+  }
+ ]
+}

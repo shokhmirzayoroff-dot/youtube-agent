@@ -1,0 +1,189 @@
+{
+ "id": "001-yolgon-uy-en",
+ "channel": "en",
+ "language": "en",
+ "madeForKids": false,
+ "category": "1",
+ "title": "If You Lie in This Town, Your House Shrinks 😳🏠 #shorts",
+ "description": "This town has one weird rule: tell a lie and your house shrinks. Jake told three before lunch...\n\nHow big would YOUR house be right now? Be honest in the comments! 👇\n\nOriginal block-style cartoon.\n\n#shorts #animation #funny #story #cartoon",
+ "tags": [
+  "funny animation",
+  "block animation",
+  "short story",
+  "comedy cartoon",
+  "animated story",
+  "weird town",
+  "shorts"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.55,
+  0.3,
+  0.45,
+  0.25,
+  1.55,
+  0.45,
+  1.7,
+  0.2,
+  2.1,
+  0.35,
+  0.35,
+  0.6,
+  1.5,
+  0.95,
+  0.2,
+  1.15,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    8
+   ],
+   "dt": 0.0
+  },
+  "boom1": {
+   "end": 4,
+   "dt": 0.32
+  },
+  "boom2": {
+   "end": 6,
+   "dt": 0.38
+  },
+  "b3a": {
+   "end": 8,
+   "dt": 0.3
+  },
+  "b3b": {
+   "end": 8,
+   "dt": 0.75
+  },
+  "b3c": {
+   "end": 8,
+   "dt": 1.2
+  },
+  "g1": {
+   "word": [
+    12,
+    5
+   ],
+   "dt": 0.12
+  },
+  "g2": {
+   "end": 12,
+   "dt": 0.25
+  },
+  "g3": {
+   "end": 12,
+   "dt": 0.8
+  },
+  "boom4": {
+   "end": 13,
+   "dt": 0.38
+  },
+  "g4": {
+   "end": 15,
+   "dt": 0.25
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.5,
+   "IT SHRINKS!"
+  ],
+  [
+   "boom1",
+   0.85,
+   "BOOM!"
+  ],
+  [
+   "boom2",
+   0.85,
+   "BOOM!"
+  ],
+  [
+   "boom4",
+   0.8,
+   "BOOM!"
+  ],
+  [
+   {
+    "word": [
+     16,
+     12
+    ],
+    "dt": 0.0
+   },
+   9,
+   "BE HONEST!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   35.4,
+   "wonder"
+  ],
+  [
+   51.3,
+   "fun"
+  ]
+ ],
+ "base": "001-yolgon-uy",
+ "who": {
+  "Oyi": "Mom",
+  "Jasur": "Jake",
+  "Bekzod": "Leo"
+ },
+ "map": {
+  "2,3": 5,
+  "2,5": 6,
+  "2,8": 10,
+  "2,9": 12,
+  "5,1": 2,
+  "6,1": 2,
+  "6,2": 4,
+  "8,2": 4,
+  "9,3": 5,
+  "10,1": 4,
+  "10,3": 8,
+  "11,3": 6,
+  "11,6": 9,
+  "11,7": 11,
+  "13,2": 3,
+  "14,1": 2,
+  "16,7": 12,
+  "16,8": 13,
+  "16,10": 16
+ },
+ "tx": {
+  "bubble": [
+   "I HAVE NEVER",
+   "TOLD A LIE!"
+  ],
+  "sign": [
+   "YOUR",
+   "HOUSE?"
+  ],
+  "hw": "Homework:"
+ },
+ "pause": 0.36,
+ "keep": [
+  14
+ ],
+ "starts": {
+  "14": [
+   0.0,
+   0.5,
+   1.5,
+   1.66,
+   1.74,
+   1.8
+  ]
+ }
+}
