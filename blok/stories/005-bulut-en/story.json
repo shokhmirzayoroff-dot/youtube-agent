@@ -1,0 +1,193 @@
+{
+ "id": "005-bulut-en",
+ "channel": "en",
+ "language": "en",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Get Angry in This Town and a Rain Cloud Pops Up Over Your Head 😡🌧️ #shorts",
+ "description": "This town has one weird rule: get angry, and a rain cloud pops up over your head. Jake's dad says he NEVER gets angry...\n\nWhat makes you angry? Tell us in the comments! 👇\n\nOriginal block-style cartoon. New story every day.\n\n#shorts #animation #funny #story #cartoon",
+ "tags": [
+  "funny animation",
+  "block animation",
+  "short story",
+  "comedy cartoon",
+  "animated story",
+  "weird town",
+  "shorts",
+  "angry dad"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.55,
+  0.3,
+  0.2,
+  0.3,
+  0.25,
+  0.35,
+  0.4,
+  0.25,
+  0.4,
+  0.35,
+  0.2,
+  0.35,
+  0.7,
+  0.35,
+  0.5,
+  0.6,
+  0.25,
+  1.2,
+  0.5
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    9
+   ],
+   "dt": 0.0
+  },
+  "pA": {
+   "word": [
+    6,
+    3
+   ],
+   "dt": 0.0
+  },
+  "g1": {
+   "word": [
+    9,
+    4
+   ],
+   "dt": 0.0
+  },
+  "t1": {
+   "word": [
+    9,
+    12
+   ],
+   "dt": 0.05
+  },
+  "t2": {
+   "start": 11
+  },
+  "b1": {
+   "word": [
+    12,
+    5
+   ],
+   "dt": 0.1
+  },
+  "pB": {
+   "word": [
+    15,
+    6
+   ],
+   "dt": 0.0
+  },
+  "gB": {
+   "word": [
+    15,
+    9
+   ],
+   "dt": 0.0
+  },
+  "p9": {
+   "end": 17,
+   "dt": 0.25
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.3,
+   "ANGRY CLOUD!"
+  ],
+  [
+   {
+    "word": [
+     4,
+     7
+    ],
+    "dt": 0.0
+   },
+   1.0,
+   "A ROCK?!"
+  ],
+  [
+   "g1",
+   1.1,
+   "IT'S HUGE!"
+  ],
+  [
+   "b1",
+   1.1,
+   "FLOOD!"
+  ],
+  [
+   {
+    "word": [
+     18,
+     4
+    ],
+    "dt": 0.0
+   },
+   9,
+   "TELL US!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   30,
+   "wonder"
+  ],
+  [
+   46,
+   "fun"
+  ]
+ ],
+ "pause": 0.36,
+ "rain": [
+  [
+   "hook",
+   4.6,
+   1
+  ],
+  [
+   "pA",
+   "t1",
+   0.4
+  ],
+  [
+   "t1",
+   "pB",
+   1
+  ]
+ ],
+ "base": "005-bulut",
+ "who": {
+  "Dada": "Dad",
+  "Oyi": "Mom",
+  "Jasur": "Jake",
+  "Buvi": "Grandma"
+ },
+ "map": {
+  "1,6": 8,
+  "2,3": 5,
+  "4,5": 7,
+  "7,1": 1,
+  "8,2": 3,
+  "9,4": 8,
+  "10,2": 4,
+  "10,3": 5,
+  "11,2": 3,
+  "11,3": 4,
+  "13,4": 5,
+  "14,2": 4,
+  "14,4": 9,
+  "16,2": 8
+ }
+}

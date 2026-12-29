@@ -1,0 +1,169 @@
+{
+ "id": "006-ertaga",
+ "channel": "uz",
+ "language": "uz",
+ "madeForKids": false,
+ "category": "1",
+ "title": "Bu shaharda \"ertaga qilaman\" desang, ishing 2 baravar ko'payadi 😱📚 #shorts",
+ "description": "Bu shaharda bitta g'alati qoida bor: \"ertaga qilaman\" desang, ishing ikki baravar ko'payadi. Zilolaning bitta daftar uy vazifasi bor edi...\n\nSiz nimani ertaga qoldirib yuribsiz? Izohda yozing! 👇\n\nBlok uslubidagi asl o'zbekcha multfilm. Har kuni yangi video, obuna bo'ling! 🔔\n\n#shorts #bushaharda #multfilm #hikoya #uzbekcha",
+ "tags": [
+  "bu shaharda",
+  "blok multfilm",
+  "o'zbekcha multfilm",
+  "hikoya",
+  "kulgili hikoya",
+  "qiziqarli dunyo",
+  "shorts",
+  "uy vazifasi"
+ ],
+ "first": 0.12,
+ "gap": [
+  0.55,
+  0.35,
+  0.25,
+  0.3,
+  0.35,
+  0.25,
+  0.35,
+  0.2,
+  0.25,
+  0.5,
+  0.25,
+  0.55,
+  0.35,
+  0.35,
+  0.5,
+  0.35,
+  0.45,
+  0.15,
+  0.9
+ ],
+ "events": {
+  "hook": {
+   "word": [
+    0,
+    5
+   ],
+   "dt": 0.0
+  },
+  "p2": {
+   "word": [
+    4,
+    2
+   ],
+   "dt": 0.0
+  },
+  "p4": {
+   "word": [
+    6,
+    1
+   ],
+   "dt": 0.0
+  },
+  "p8": {
+   "word": [
+    6,
+    4
+   ],
+   "dt": 0.0
+  },
+  "b1": {
+   "word": [
+    9,
+    2
+   ],
+   "dt": 0.1
+  },
+  "pH": {
+   "word": [
+    14,
+    5
+   ],
+   "dt": 0.0
+  },
+  "p1": {
+   "word": [
+    15,
+    0
+   ],
+   "dt": 0.0
+  },
+  "pZ": {
+   "word": [
+    15,
+    2
+   ],
+   "dt": 0.0
+  },
+  "gB": {
+   "word": [
+    15,
+    3
+   ],
+   "dt": 0.0
+  },
+  "b2": {
+   "start": 17,
+   "dt": 0.55
+  }
+ },
+ "bigs": [
+  [
+   "hook",
+   1.3,
+   "2 BARAVAR!"
+  ],
+  [
+   {
+    "word": [
+     2,
+     4
+    ],
+    "dt": 0.0
+   },
+   1.1,
+   "1 TA DAFTAR"
+  ],
+  [
+   "p8",
+   1.0,
+   "8 TA!"
+  ],
+  [
+   "b1",
+   1.0,
+   "VOY!"
+  ],
+  [
+   "pH",
+   1.0,
+   "YARMI YO'Q!"
+  ],
+  [
+   {
+    "word": [
+     18,
+     5
+    ],
+    "dt": 0.0
+   },
+   9,
+   "IZOHDA YOZING!"
+  ]
+ ],
+ "moods": [
+  [
+   0,
+   "fun"
+  ],
+  [
+   26,
+   "wonder"
+  ],
+  [
+   41,
+   "fun"
+  ]
+ ],
+ "pause": 0.36
+}
