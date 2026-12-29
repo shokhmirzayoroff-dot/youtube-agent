@@ -7,9 +7,11 @@ from voice_google import hear, F, N, load
 S, O = sys.argv[1], sys.argv[2]; SR = 48000; st = json.load(open(S + "/story.json")); L = json.load(open(O + "/lines.json"))
 clean = lambda s: re.sub(r"\[[^\]]+\]\s*", "", s).strip()
 
-def words(x16, text):
+def words(x16, text, near=None):
     """start of every word: align the letters that are heard with the letters of the script"""
     W = text.split(); q = np.zeros(4800, np.float32); H = [(c, max(0, a - .3)) for c, a in hear(np.concatenate([q, (x16 * .9 / np.abs(x16).max()).astype(np.float32), q]))]  # silence around a line and full loudness: without them the end is heard badly
+    if near is not None and len(H) < .6 * len(F(N(text)).replace(" ", "")):  # some lines are heard only next to another line
+        z = lambda a: (a * .9 / np.abs(a).max()).astype(np.float32); H = [(c, max(0, a - .3)) for c, a in hear(np.concatenate([q, z(x16), q, q, z(near), q])) if a - .3 < len(x16) / 16000 + .15]
     T = [(c, i) for i, w in enumerate(W) for c in F(N(w)).replace(" ", "")]; n, m = len(T), len(H)
     D = np.zeros((n + 1, m + 1), np.int32); D[:, 0] = range(n + 1); D[0] = range(m + 1)
     for i in range(1, n + 1):
@@ -39,7 +41,7 @@ for k, l in enumerate(L):
     d = len(y) / SR
     f = min(len(y) // 4, 600); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f)
     x16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "f32le", "-"], input=y.astype(np.float32).tobytes(), capture_output=True).stdout, np.float32).copy()
-    w = [[round(t + p, 3), round(t + q, 3), z] for p, q, z in (words(x16, clean(l["text"])) if str(k) not in st.get("starts", {}) else [[a, b, z] for a, b, z in zip(st["starts"][str(k)], st["starts"][str(k)][1:] + [d], clean(l["text"]).split())])]
+    w = [[round(t + p, 3), round(t + q, 3), z] for p, q, z in (words(x16, clean(l["text"]), load(O + "/" + L[k + 1 if k + 1 < len(L) else 0]["out"].split("/")[-1], 16000)) if str(k) not in st.get("starts", {}) else [[a, b, z] for a, b, z in zip(st["starts"][str(k)], st["starts"][str(k)][1:] + [d], clean(l["text"]).split())])]
     lines.append(dict(who=l["who"], t0=round(t, 3), t1=round(t + d, 3), text=clean(l["text"]), w=w)); X.append((t, y)); t += d + st["gap"][k]
 total = round(t, 2); v = np.zeros(int(total * SR) + SR, np.float32)
 for a, y in X: i = int(a * SR); v[i:i + len(y)] += y

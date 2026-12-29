@@ -22,7 +22,8 @@
    "show": [
     "high voltage",
     "person"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "He was a park ranger in Virginia, in the United States. The first strike came in nineteen forty two.",
@@ -30,14 +31,16 @@
     "evergreen tree",
     "cloud with lightning"
    ],
-   "big": "1942"
+   "big": "1942",
+   "act": "calm"
   },
   {
    "say": "Over the years it took his eyebrows, burned his shoulder, and once set his hair on fire.",
    "show": [
     "fire",
     "flushed face"
-   ]
+   ],
+   "act": "worried"
   },
   {
    "say": "After that, he kept a can of water in his truck. Just in case.",
@@ -45,14 +48,16 @@
     "droplet",
     "delivery truck"
    ],
-   "big": "JUST IN CASE"
+   "big": "JUST IN CASE",
+   "act": "sarcastic"
   },
   {
    "say": "Friends would walk away from him when clouds appeared.",
    "show": [
     "cloud with rain",
     "person running"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "The seventh strike hit in nineteen seventy seven, while he was fishing. He survived them all.",
@@ -60,14 +65,16 @@
     "fishing pole",
     "high voltage"
    ],
-   "big": "7 TIMES"
+   "big": "7 TIMES",
+   "act": "amazed"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "trophy"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

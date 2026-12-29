@@ -22,14 +22,16 @@
    "show": [
     "feather",
     "smirking face"
-   ]
+   ],
+   "act": "playful"
   },
   {
    "say": "Nothing? That's because your brain knows exactly what your hand is about to do.",
    "show": [
     "brain",
     "raised hand"
-   ]
+   ],
+   "act": "curious"
   },
   {
    "say": "A part at the back of the brain predicts the touch and turns the feeling down.",
@@ -37,14 +39,16 @@
     "brain",
     "down arrow"
    ],
-   "big": "CANCELLED"
+   "big": "CANCELLED",
+   "act": "calm"
   },
   {
    "say": "It's useful. Otherwise you'd giggle every time you put on socks.",
    "show": [
     "socks",
     "face with tears of joy"
-   ]
+   ],
+   "act": "laughing"
   },
   {
    "say": "Then scientists built a robot that copied people's own movements, with a tiny delay.",
@@ -52,21 +56,24 @@
     "robot",
     "stopwatch"
    ],
-   "big": "ROBOT"
+   "big": "ROBOT",
+   "act": "curious"
   },
   {
    "say": "The longer the delay, the more it tickled. So yes, you can tickle yourself. You just need a robot.",
    "show": [
     "robot",
     "rolling on the floor laughing"
-   ]
+   ],
+   "act": "laughing"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "feather"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

@@ -20,14 +20,16 @@
    "say": "Har kuni ishlatadigan ikki so'z bobomizning nomidan kelib chiqqanini bilasizmi?",
    "show": [
     "thinking face"
-   ]
+   ],
+   "act": "curious"
   },
   {
    "say": "Muhammad ibn Muso al-Xorazmiy to'qqizinchi asrda Bag'doddagi mashhur Bilimlar uyida ishlagan.",
    "show": [
     "classical building",
     "books"
-   ]
+   ],
+   "act": "serious"
   },
   {
    "say": "Uning al-jabr nomli kitobidan algebra so'zi kelib chiqqan.",
@@ -35,7 +37,8 @@
     "open book",
     "abacus"
    ],
-   "big": "ALGEBRA"
+   "big": "ALGEBRA",
+   "act": "warm"
   },
   {
    "say": "Algoritm so'zi esa uning o'z ismi, al-Xorazmiydan olingan.",
@@ -43,20 +46,23 @@
     "laptop",
     "gear"
    ],
-   "big": "ALGORITM"
+   "big": "ALGORITM",
+   "act": "proud"
   },
   {
    "say": "Bugun har bir kompyuter va telefon algoritmlar asosida ishlaydi!",
    "show": [
     "mobile phone",
     "laptop"
-   ]
+   ],
+   "act": "excited"
   },
   {
    "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

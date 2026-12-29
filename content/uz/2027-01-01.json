@@ -19,14 +19,16 @@
    "say": "Fil haqida hayratlanarli faktlar!",
    "show": [
     "elephant"
-   ]
+   ],
+   "act": "excited"
   },
   {
    "say": "Fil quruqlikdagi eng katta hayvon.",
    "show": [
     "elephant",
     "1st place medal"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Uning xartumida qirq mingga yaqin muskul bor. U bilan ham og'ir yog'ochni ko'taradi, ham bitta yong'oqni oladi.",
@@ -34,14 +36,16 @@
     "elephant",
     "flexed biceps"
    ],
-   "big": "40 000"
+   "big": "40 000",
+   "act": "amazed"
   },
   {
    "say": "Fil katta quloqlarini yelpig'ichdek silkitib, issiqda salqinlanadi.",
    "show": [
     "elephant",
     "sun"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Fil bolasi onasining qornida qariyb yigirma ikki oy yuradi. Bu hayvonlar orasida eng uzun muddatlardan biri.",
@@ -49,13 +53,15 @@
     "baby",
     "calendar"
    ],
-   "big": "22 OY"
+   "big": "22 OY",
+   "act": "amazed"
   },
   {
    "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

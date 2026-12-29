@@ -22,7 +22,8 @@
    "show": [
     "party popper",
     "person lifting weights"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "In ancient Babylon, the new year began in spring, when the crops were planted.",
@@ -30,7 +31,8 @@
     "seedling",
     "classical building"
    ],
-   "big": "BABYLON"
+   "big": "BABYLON",
+   "act": "calm"
   },
   {
    "say": "During a festival of about twelve days, people made promises to their gods.",
@@ -38,21 +40,24 @@
     "raised hand",
     "fire"
    ],
-   "big": "12 DAYS"
+   "big": "12 DAYS",
+   "act": "curious"
   },
   {
    "say": "A popular one was to pay your debts and return the farm tools you had borrowed.",
    "show": [
     "hammer",
     "money bag"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Keep your word, and the gods would be kind to you. Forget it, and good luck.",
    "show": [
     "high voltage",
     "worried face"
-   ]
+   ],
+   "act": "sarcastic"
   },
   {
    "say": "So before you promise to run a marathon, maybe give your neighbour his ladder back.",
@@ -60,14 +65,16 @@
     "ladder",
     "face with tears of joy"
    ],
-   "big": "THE LADDER"
+   "big": "THE LADDER",
+   "act": "teasing"
   },
   {
    "say": "Happy New Year! Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "fireworks"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

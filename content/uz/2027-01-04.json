@@ -20,7 +20,8 @@
    "show": [
     "light bulb",
     "dashing away"
-   ]
+   ],
+   "act": "curious"
   },
   {
    "say": "Yorug'lik bir soniyada uch yuz ming kilometr yo'l bosadi.",
@@ -28,14 +29,16 @@
     "stopwatch",
     "dashing away"
    ],
-   "big": "300 000 KM/S"
+   "big": "300 000 KM/S",
+   "act": "amazed"
   },
   {
    "say": "Bir soniyada yorug'lik Yer atrofini yetti martadan ko'proq aylanib chiqa oladi!",
    "show": [
     "globe showing europe-africa"
    ],
-   "big": "7 MARTA"
+   "big": "7 MARTA",
+   "act": "excited"
   },
   {
    "say": "Quyosh nuri bizgacha taxminan sakkiz daqiqada yetib keladi.",
@@ -43,20 +46,23 @@
     "sun",
     "hourglass not done"
    ],
-   "big": "8 DAQIQA"
+   "big": "8 DAQIQA",
+   "act": "calm"
   },
   {
    "say": "Demak, Quyoshga qaraganingizda uni sakkiz daqiqa oldingi holatida ko'rasiz!",
    "show": [
     "sun",
     "eye"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

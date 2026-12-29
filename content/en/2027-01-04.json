@@ -22,7 +22,8 @@
    "show": [
     "octopus",
     "oncoming fist"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "In the Red Sea, octopuses and fish often hunt together as a team.",
@@ -30,14 +31,16 @@
     "octopus",
     "tropical fish"
    ],
-   "big": "TEAMWORK"
+   "big": "TEAMWORK",
+   "act": "calm"
   },
   {
    "say": "The fish search, the octopus reaches into the cracks, and everyone gets a snack.",
    "show": [
     "fish",
     "shrimp"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "But sometimes a fish gets a quick, sharp punch from one arm.",
@@ -45,14 +48,16 @@
     "boxing glove",
     "fish"
    ],
-   "big": "PUNCH!"
+   "big": "PUNCH!",
+   "act": "surprised"
   },
   {
    "say": "Often it is about food. A lazy partner gets pushed out of the way.",
    "show": [
     "thinking face",
     "fish"
-   ]
+   ],
+   "act": "calm"
   },
   {
    "say": "But in some cases the octopus gained nothing at all. The researchers suggested it might simply be spite.",
@@ -60,14 +65,16 @@
     "face with raised eyebrow",
     "octopus"
    ],
-   "big": "SPITE?"
+   "big": "SPITE?",
+   "act": "laughing"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "rolling on the floor laughing"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

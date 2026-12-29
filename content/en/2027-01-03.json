@@ -22,7 +22,8 @@
    "show": [
     "rocket",
     "up arrow"
-   ]
+   ],
+   "act": "playful"
   },
   {
    "say": "In space, astronauts can grow by up to three percent. For many, that is about five centimetres.",
@@ -30,28 +31,32 @@
     "astronaut",
     "straight ruler"
    ],
-   "big": "+5 CM"
+   "big": "+5 CM",
+   "act": "amazed"
   },
   {
    "say": "On Earth, gravity squeezes the soft discs in your spine all day long.",
    "show": [
     "bone",
     "down arrow"
-   ]
+   ],
+   "act": "calm"
   },
   {
    "say": "Up there nothing squeezes them, so the spine relaxes and stretches out.",
    "show": [
     "person in lotus position",
     "sparkles"
-   ]
+   ],
+   "act": "relaxed"
   },
   {
    "say": "Spacesuits are fitted with this in mind. Nobody wants tight trousers on a spacewalk.",
    "show": [
     "jeans",
     "astronaut"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "The catch? Back on Earth, gravity takes every centimetre back.",
@@ -59,14 +64,16 @@
     "globe showing asia-australia",
     "crying face"
    ],
-   "big": "ALL GONE"
+   "big": "ALL GONE",
+   "act": "sarcastic"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "ringed planet"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

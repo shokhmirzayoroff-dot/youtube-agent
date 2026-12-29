@@ -22,7 +22,8 @@
    "show": [
     "stopwatch",
     "crossed swords"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "Zanzibar, eighteen ninety six. A new sultan takes the throne without British permission.",
@@ -30,7 +31,8 @@
     "crown",
     "desert island"
    ],
-   "big": "1896"
+   "big": "1896",
+   "act": "serious"
   },
   {
    "say": "Britain parks warships in front of his palace and gives him until nine in the morning to leave.",
@@ -38,14 +40,16 @@
     "ship",
     "alarm clock"
    ],
-   "big": "9:00"
+   "big": "9:00",
+   "act": "serious"
   },
   {
    "say": "He answers that he does not believe they would really open fire.",
    "show": [
     "speaking head",
     "smirking face"
-   ]
+   ],
+   "act": "confident"
   },
   {
    "say": "At two minutes past nine, they open fire.",
@@ -53,7 +57,8 @@
     "collision",
     "ship"
    ],
-   "big": "9:02"
+   "big": "9:02",
+   "act": "sarcastic"
   },
   {
    "say": "About thirty eight minutes later the flag was down, and the war was finished.",
@@ -61,14 +66,16 @@
     "white flag",
     "stopwatch"
    ],
-   "big": "38 MIN"
+   "big": "38 MIN",
+   "act": "amused"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "scroll"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

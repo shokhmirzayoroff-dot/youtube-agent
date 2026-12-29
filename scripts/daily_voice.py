@@ -7,6 +7,7 @@ import sys, os, json, re, subprocess, numpy as np
 from pathlib import Path
 TTS = "/home/claude/nb/tts"; sys.path.insert(0, TTS); os.chdir(TTS)
 from voice_google import hear, load, F, N
+from untag import untag
 ROOT = Path(__file__).resolve().parent.parent; SR = 48000; ROLE = dict(uz="boy", en="boy2")
 a = sys.argv[1:]; take = "1"
 if "--take" in a: i = a.index("--take"); take = a[i + 1]; del a[i:i + 2]
@@ -46,7 +47,9 @@ r = subprocess.run([sys.executable, "voice_google.py", O + "/scene.json", O, tak
 if r.returncode: sys.exit(1)
 bad = {}; done = {}; E = [int(q) for q in re.findall(r"^(?:OK|\?\?) +(\d+)% ", r.stdout, re.M)]; assert len(E) == len(L)  # heard inside the whole recording
 for l, o, e0 in zip(L, json.load(open(O + "/lines.json")), E):
-    y = load(o["out"], SR); x = load(o["out"], 16000); p = np.zeros(4800, np.float32); H = [(c, max(0, t - .3)) for c, t in hear(np.concatenate([p, (x * .9 / np.abs(x).max()).astype(np.float32), p]))]
+    y = load(o["out"], SR); x = load(o["out"], 16000); y, cut = untag(y, x, S[days.index(l["d"])][1]["scenes"][l["k"]]["say"])
+    if cut: print("acting word cut", l["d"], l["k"], cut); x = y[:len(y) // 3 * 3].reshape(-1, 3).mean(1).astype(np.float32); e0 = 100
+    p = np.zeros(4800, np.float32); H = [(c, max(0, t - .3)) for c, t in hear(np.concatenate([p, (x * .9 / np.abs(x).max()).astype(np.float32), p]))]
     say = S[days.index(l["d"])][1]["scenes"][l["k"]]["say"]; w = F(N(say)).replace(" ", ""); h = "".join(c for c, _ in H); e = 100 * dist(h, w) / max(1, len(w)); e = min(e, e0) if e < 40 else e; lim = 14 if ch == "uz" and l["who"] == "Host" else 24
     if e > lim: bad.setdefault(l["d"], []).append((l["k"], round(e), h))
     done.setdefault(l["d"], []).append((say, y, words(H, say, len(y) / SR)))

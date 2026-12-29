@@ -19,7 +19,8 @@
    "say": "Haftaning eng qiziq fakti: Venerada bir kun bir yildan uzunroq!",
    "show": [
     "ringed planet"
-   ]
+   ],
+   "act": "excited"
   },
   {
    "say": "Venera o'z o'qi atrofida juda sekin aylanadi. Bir aylanish Yerning ikki yuz qirqdan ortiq kuniga teng.",
@@ -27,7 +28,8 @@
     "repeat button",
     "calendar"
    ],
-   "big": "243 KUN"
+   "big": "243 KUN",
+   "act": "calm"
   },
   {
    "say": "Quyosh atrofini esa u ikki yuz yigirma besh kunda aylanib chiqadi.",
@@ -35,27 +37,31 @@
     "sun",
     "calendar"
    ],
-   "big": "225 KUN"
+   "big": "225 KUN",
+   "act": "curious"
   },
   {
    "say": "Bundan tashqari, Venerada Quyosh g'arbdan chiqib, sharqdan botadi!",
    "show": [
     "sunrise",
     "upside-down face"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Venera Quyosh tizimidagi eng issiq sayyora hamdir.",
    "show": [
     "fire",
     "thermometer"
-   ]
+   ],
+   "act": "serious"
   },
   {
    "say": "Qaysi fakt sizni hayratga soldi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

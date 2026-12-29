@@ -22,7 +22,8 @@
    "show": [
     "cat",
     "top hat"
-   ]
+   ],
+   "act": "amazed"
   },
   {
    "say": "Talkeetna is a small town in Alaska, with fewer than a thousand people and no real mayor.",
@@ -30,7 +31,8 @@
     "snow-capped mountain",
     "house"
    ],
-   "big": "ALASKA"
+   "big": "ALASKA",
+   "act": "warm"
   },
   {
    "say": "In nineteen ninety seven a ginger kitten called Stubbs was found, and he became the honorary mayor.",
@@ -38,21 +40,24 @@
     "cat face",
     "ballot box with ballot"
    ],
-   "big": "1997"
+   "big": "1997",
+   "act": "amused"
   },
   {
    "say": "His office was the general store. Every afternoon he walked to the pub next door.",
    "show": [
     "convenience store",
     "paw prints"
-   ]
+   ],
+   "act": "calm"
   },
   {
    "say": "There he drank water with catnip, served in a wine glass.",
    "show": [
     "wine glass",
     "herb"
-   ]
+   ],
+   "act": "amused"
   },
   {
    "say": "He raised no taxes, started no wars, and slept through every meeting. People travelled far to meet him.",
@@ -60,14 +65,16 @@
     "sleeping face",
     "airplane"
    ],
-   "big": "0 SCANDALS"
+   "big": "0 SCANDALS",
+   "act": "laughing"
   },
   {
    "say": "Follow for one strange true story every day.",
    "show": [
     "glowing star",
     "cat"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

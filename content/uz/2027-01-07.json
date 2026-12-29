@@ -21,40 +21,46 @@
    "show": [
     "seedling",
     "flexed biceps"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Bu nimani anglatadi?",
    "show": [
     "thinking face"
-   ]
+   ],
+   "act": "curious"
   },
   {
    "say": "Bugun qilgan mehnatingiz ertaga sizga rohat va quvonch keltiradi.",
    "show": [
     "flexed biceps",
     "light bulb"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Masalan: Dehqon bahorda yerni ekib, kuzda mo'l hosil yig'adi.",
    "show": [
     "sheaf of rice",
     "smiling face with smiling eyes"
-   ]
+   ],
+   "act": "calm"
   },
   {
    "say": "Esda tuting: Mehnatning tagi — rohat!",
    "show": [
     "sparkles",
     "red heart"
-   ]
+   ],
+   "act": "warm"
   },
   {
    "say": "Sizning sevimli maqolingiz qaysi? Izohda yozing va obuna bo'ling!",
    "show": [
     "bell"
-   ]
+   ],
+   "act": "cheerful"
   }
  ]
 }

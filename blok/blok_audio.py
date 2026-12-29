@@ -1,5 +1,5 @@
 """Sound of a block-style Short: voice.mp3 on top, music written from scratch, effects on the events of plan.json.
-Event names decide the effect: hook/b* = the house drops, g* = it grows, p* = a small pop, r* = an alarm clock rings, o* = power goes off. story.json may give "moods": [[from second, "fun"|"wonder"|"east"], ...]."""
+Event names decide the effect: hook/b* = the house drops, g* = it grows, p* = a small pop, r* = an alarm clock rings, o* = power goes off, t* = thunder. "rain": [[from, to, 0..1], ...] in story.json (seconds or event names) = rain. story.json may give "moods": [[from second, "fun"|"wonder"|"east"], ...]."""
 import json, subprocess, zlib
 import numpy as np, scipy.io.wavfile as wf
 from cartoon_audio import SR, tt, nz, filt, hz, whoosh, pop, boing, hit, ding, swish, ambience, music
@@ -25,9 +25,13 @@ def mix(S, P, out):
         elif name[0] == "p": put(t, pop(), .16); put(t + .03, boing(), .05, .2)
         elif name[0] == "r": [put(t + i * .085, ding(88 + 5 * (i % 2)), .07, -.1) for i in range(14)]
         elif name[0] == "o": q = tt(.7); put(t, nz(np.sin(2 * np.pi * np.cumsum(620 * np.exp(-q * 3.4)) / SR) * np.exp(-q * 3)), .12)
+        elif name[0] == "t": q = tt(1.9); put(t, nz(filt(R.standard_normal(len(q)), 30, 420) * np.exp(-q * 1.9) * (1 + .7 * np.sin(q * 21) * np.exp(-q))), .34)
         else: drops.append(t); put(t - .3, crush(R), .07); put(t, hit(R), .40); put(t + .05, rubble(R), .12, .15); put(t + .06, boing(), .06, -.2)
     for l in P["lines"][1:]: put(l["t0"] - .17, swish(R), .03, R.uniform(-.4, .4))
     for t, kind in st.get("fx", []): put(t, dict(pop=pop, boing=boing, ding=ding)[kind](), .1)
+    ev = lambda q: P["E"][q] if isinstance(q, str) else q
+    for x0, x1, g in st.get("rain", []):
+        x0, x1 = ev(x0), ev(x1); q = tt(x1 - x0); put(x0, filt(R.standard_normal(len(q)), 900, 7000) * (.75 + .25 * np.sin(q * 2.1)) * np.clip(np.minimum(q / .5, (x1 - x0 - q) / .6), 0, 1), .05 * g, R.uniform(-.1, .1))
     moods = st.get("moods") or [[0, "fun"]]; M = np.zeros((n, 2))
     for j, (a, m) in enumerate(moods):
         b = moods[j + 1][0] if j + 1 < len(moods) else P["total"]; q = music(b - a, seed, m); i = int(a * SR); c = min(len(q), n - i); M[i:i + c] += q[:c]
