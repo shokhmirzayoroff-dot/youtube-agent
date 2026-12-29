@@ -38,7 +38,7 @@ def main(sid, args):
     import blok_audio; blok_audio.mix(S, P, out / "mix.wav")
     n = C.render(W, P["total"], out / "fr", int(os.environ.get("CARTOON_WORKERS", max(2, os.cpu_count() or 2)))); st = json.loads((S / "story.json").read_text()); final = ROOT / "out" / "blok" / f"{sid}.mp4"
     C.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(C.FPS), "-i", str(out / "fr/f%05d.jpg"), "-i", str(out / "mix.wav"), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
-           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{n / C.FPS:.3f}", "-movflags", "+faststart", str(final)])
+           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.82:level=false", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{n / C.FPS:.3f}", "-movflags", "+faststart", str(final)])
     (final.with_suffix(".meta.json")).write_text(json.dumps({k: st[k] for k in ("channel", "language", "madeForKids", "category", "title", "description", "tags")} | {"video": final.name}, ensure_ascii=False, indent=1)); print("DONE", final)
 
 if __name__ == "__main__": sys.path.insert(0, str(HERE)); main(sys.argv[1], sys.argv[2:])
