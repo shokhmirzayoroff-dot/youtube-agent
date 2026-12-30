@@ -1,0 +1,338 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Aziz": "young_man",
+  "Oyi": "woman",
+  "Dada": "man",
+  "Buvi": "old_woman",
+  "Jasur": "boy",
+  "Qoshni": "man2",
+  "Nilufar": "young_woman",
+  "Qaynota": "man3",
+  "Oshpaz": "man4",
+  "Qorovul": "old_man2",
+  "Boshlovchi": "young_man2",
+  "Xola": "woman2",
+  "Mudira": "woman3",
+  "Soxta": "man4"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[playful] Bu oila kichkina to'y qilmoqchi edi. Atigi yigirma kishi."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Lekin to'yga besh yuz kishi keldi!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[shy] Dada, oyi... Men uylanmoqchiman."
+  },
+  {
+   "who": "Oyi",
+   "text": "[screaming happily] Voy, bolam! Nihoyat!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[serious] Faqat bitta shartim bor. To'y kichkina bo'ladi. Yigirma kishi."
+  },
+  {
+   "who": "Dada",
+   "text": "[confident] To'g'ri aytasan! Dabdaba kimga kerak? Yigirma kishi, vassalom!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[sly] Yigirma kishi? Mayli, bolam, mayli..."
+  },
+  {
+   "who": "N",
+   "text": "[amused] Buvining mayli degani juda xavfli edi."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Ertasi kuni oila ro'yxat yozishga o'tirdi."
+  },
+  {
+   "who": "Oyi",
+   "text": "[thoughtful] Ikkita amaki, uchta xola, hammasi bolalari bilan."
+  },
+  {
+   "who": "Jasur",
+   "text": "[surprised] Oyi, bu o'ttiz besh kishi bo'ldi-ku!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[offended] Mening dugonalarim-chi? Ular meni o'z to'yiga aytgan!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[worried] Buvi, nechta dugonangiz bor?"
+  },
+  {
+   "who": "Buvi",
+   "text": "[proud] Ko'p emas. Bitta avtobus."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Avtobusga ellik kishi sig'ar ekan. Jami sakson besh."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Dada non olgani ko'chaga chiqdi. Eshik oldida qo'shnisi turgan edi."
+  },
+  {
+   "who": "Qoshni",
+   "text": "[suspicious] To'y bo'layotgan emish? Bizga hech kim aytmadi."
+  },
+  {
+   "who": "Dada",
+   "text": "[nervous] Yo'g'-e, qo'shni! Siz ro'yxatda birinchisiz!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Buni butun ko'cha eshitib turgan ekan."
+  },
+  {
+   "who": "Xola",
+   "text": "[shouting happily] Biz ham boramiz!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Dada uyga bitta non va yuzta mehmon bilan qaytdi."
+  },
+  {
+   "who": "Aziz",
+   "text": "[shocked] Dada! Bir yuz sakson besh kishi bo'ldi!"
+  },
+  {
+   "who": "Dada",
+   "text": "[embarrassed] Nima qilay, o'g'lim? Salom berishdi-da!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Ular to'yxona ko'rgani borishdi."
+  },
+  {
+   "who": "Aziz",
+   "text": "[hopeful] Opa, bizga eng kichkina zal kerak. Yigirma kishilik."
+  },
+  {
+   "who": "Mudira",
+   "text": "[laughing hard] Ha-ha-ha! Yigirma? Uka, bizda ofitsiantlarning o'zi yigirmata!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[worried] Unda... eng kichkinasi qanaqa?"
+  },
+  {
+   "who": "Mudira",
+   "text": "[proud] Besh yuz kishilik. Bitta stol ham bo'sh qolmasin, uyat bo'ladi!"
+  },
+  {
+   "who": "Dada",
+   "text": "[whispering] O'g'lim, eshitdingmi? Uyat bo'larkan."
+  },
+  {
+   "who": "N",
+   "text": "[hopeful] Oxirgi umid kelin tomondan edi. Nilufar ham kichkina to'y xohlardi."
+  },
+  {
+   "who": "Nilufar",
+   "text": "[cheerful] Xavotir olmang! Dadam va'da berdi. Bizdan faqat o'n kishi!"
+  },
+  {
+   "who": "Qaynota",
+   "text": "[booming voice] Ha, o'n kishi! Har biri o'ttiztadan odam olib keladi!"
+  },
+  {
+   "who": "Jasur",
+   "text": "[counting slowly] Bir yuz sakson besh, yana uch yuz... To'rt yuz sakson besh!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[crying] Men uylanmayman! Uylanmayman!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[soothing] Yig'lama, bolam. Yumaloq qilib, besh yuz qilamiz."
+  },
+  {
+   "who": "N",
+   "text": "[serious] Besh yuz mehmonga pul kerak. Mashina sotildi. Televizor sotildi."
+  },
+  {
+   "who": "Jasur",
+   "text": "[angry] Velosipedim qani?!"
+  },
+  {
+   "who": "Dada",
+   "text": "[embarrassed] O'g'lim, velosipeding o'n ikkita mehmonga yetdi."
+  },
+  {
+   "who": "N",
+   "text": "[excited] Va nihoyat, to'y kuni keldi!"
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Osh qozoni shunaqa katta ediki, oshpaz ichiga narvon bilan tushdi."
+  },
+  {
+   "who": "Oshpaz",
+   "text": "[shouting] Tuzi yetdimi? Kim tatib ko'radi?"
+  },
+  {
+   "who": "Jasur",
+   "text": "[shouting] Amaki, avval o'zingiz chiqib oling!"
+  },
+  {
+   "who": "N",
+   "text": "[excited] Karnay chalindi, va mehmonlar kela boshladi."
+  },
+  {
+   "who": "N",
+   "text": "[amazed] Bitta avtobus. Ikkita avtobus. Beshta avtobus! Birov traktorda keldi!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[cheerful] Voy, dugonalarim! Kelinglar, kelinglar!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Kuyov gul ko'tarib, to'yxona eshigiga keldi."
+  },
+  {
+   "who": "Qorovul",
+   "text": "[stern] To'xtang! Taklifnomangiz bormi?"
+  },
+  {
+   "who": "Aziz",
+   "text": "[shocked] Qanaqa taklifnoma? Men kuyovman-ku!"
+  },
+  {
+   "who": "Qorovul",
+   "text": "[bored] Siz bugun beshinchi kuyovsiz, uka. Navbatga turing."
+  },
+  {
+   "who": "Aziz",
+   "text": "[angry] Sizlar kimsizlar?"
+  },
+  {
+   "who": "Soxta",
+   "text": "[cheerful] Biz ham kuyovmiz! Kuyovga oshni birinchi berisharkan!"
+  },
+  {
+   "who": "Aziz",
+   "text": "[desperate] Nilufar! Meni o'zimning to'yimga qo'yishmayapti!"
+  },
+  {
+   "who": "Nilufar",
+   "text": "[laughing] Men ham tashqaridaman! Menga ham joy qolmabdi!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Ichkarida esa besh yuz kishi o'ynayotgan edi."
+  },
+  {
+   "who": "Boshlovchi",
+   "text": "[announcer voice] Aziz mehmonlar! Kelin bilan kuyovni olqishlaymiz!"
+  },
+  {
+   "who": "Boshlovchi",
+   "text": "[confused] Shoshmang... Kelin bilan kuyov qani?"
+  },
+  {
+   "who": "Xola",
+   "text": "[curious] Kimning to'yi edi o'zi?"
+  },
+  {
+   "who": "Qoshni",
+   "text": "[happy] Bilmadim. Lekin oshi zo'r ekan!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Keyin tabriklar boshlandi. Har mehmon ikki daqiqadan gapirsa, o'n olti soat ketar ekan."
+  },
+  {
+   "who": "Qaynota",
+   "text": "[solemn] Gapni cho'zmayman. Bir ming to'qqiz yuz yetmishinchi yilda, qish edi..."
+  },
+  {
+   "who": "Boshlovchi",
+   "text": "[panicking] Musiqa! Tezroq musiqa!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Jasur esa ertalabdan beri choy tashirdi."
+  },
+  {
+   "who": "Jasur",
+   "text": "[exhausted] Velosipedim bo'lganda, tezroq tashirdim!"
+  },
+  {
+   "who": "N",
+   "text": "[warm] Kelin bilan kuyov esa oshxonada, qozonning yonida o'tirardi."
+  },
+  {
+   "who": "Aziz",
+   "text": "[sad] Kechir meni, Nilufar. Kichkina to'y qilolmadik."
+  },
+  {
+   "who": "Nilufar",
+   "text": "[gentle] Aziz, atrofingga qara. Sanab ko'r."
+  },
+  {
+   "who": "N",
+   "text": "[touched] Dadasi, oyisi, buvisi, ukasi, eng yaqin odamlari. Oshxonada roppa-rosa yigirma kishi bor edi."
+  },
+  {
+   "who": "Aziz",
+   "text": "[laughing happily] Mana bu mening kichkina to'yim!"
+  },
+  {
+   "who": "Dada",
+   "text": "[tearful] Baxtli bo'linglar, bolalarim. Yaxshi kuningda hamma keladi. Yoningda qolganini sana."
+  },
+  {
+   "who": "N",
+   "text": "[amused] Sovg'alar ham ajoyib edi. Bir yuz qirqta choynak!"
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Ertasi kuni butun oila besh yuzta lagan yuvdi."
+  },
+  {
+   "who": "Dada",
+   "text": "[tired] Keyingi safar bir martalik idish olamiz."
+  },
+  {
+   "who": "Aziz",
+   "text": "[shocked] Qanaqa keyingi safar?!"
+  },
+  {
+   "who": "N",
+   "text": "[playful] Bir yildan keyin Aziz ota bo'ldi."
+  },
+  {
+   "who": "Aziz",
+   "text": "[firm] Beshik to'yi kichkina bo'ladi! Faqat yigirma kishi!"
+  },
+  {
+   "who": "Buvi",
+   "text": "[sly] Mayli, bolam, mayli..."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Avtobuslar allaqachon yo'lga chiqqan edi."
+  },
+  {
+   "who": "N",
+   "text": "[friendly] Siz borgan eng katta to'yda nechta mehmon bor edi? Izohda yozing!"
+  }
+ ],
+ "parts": [
+  21,
+  24,
+  33
+ ]
+}

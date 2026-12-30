@@ -1,0 +1,267 @@
+{
+ "cast": {
+  "N": "narrator",
+  "Lustig": "man4",
+  "Lady": "woman",
+  "Dealer": "man2",
+  "Poisson": "young_man",
+  "Capone": "man",
+  "Sheriff": "man3",
+  "Woman": "woman2"
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "[deadpan] In nineteen twenty-five, a man sold the Eiffel Tower."
+  },
+  {
+   "who": "N",
+   "text": "[amused] It was not his."
+  },
+  {
+   "who": "N",
+   "text": "[playful] And the story goes that he came back, and tried to sell it again."
+  },
+  {
+   "who": "N",
+   "text": "[warm] Meet Victor Lustig. That was probably not his real name. He used dozens of them."
+  },
+  {
+   "who": "Lustig",
+   "text": "[charming] Count Victor Lustig. Enchanted."
+  },
+  {
+   "who": "N",
+   "text": "[deadpan] He was not a count, either."
+  },
+  {
+   "who": "N",
+   "text": "[playful] He started on ocean liners, where the passengers were rich, bored, and could not leave."
+  },
+  {
+   "who": "N",
+   "text": "[curious] His favorite trick was a beautiful wooden box."
+  },
+  {
+   "who": "Lustig",
+   "text": "[whispering] It copies money, madame. One hundred dollars goes in..."
+  },
+  {
+   "who": "N",
+   "text": "[amused] Six hours later, two hundred-dollar bills came out. Both looked perfect."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Of course they did. They were both real. He had hidden the second one inside."
+  },
+  {
+   "who": "Lady",
+   "text": "[excited] I must have it! Name your price!"
+  },
+  {
+   "who": "N",
+   "text": "[deadpan] She paid thousands. The box made one or two more bills. After that, it made plain paper."
+  },
+  {
+   "who": "Lady",
+   "text": "[screaming angrily] Where is that damn count?"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Gone. He was always gone."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Then, in Paris, he opened a newspaper. The Eiffel Tower was rusting, and the repairs cost a fortune."
+  },
+  {
+   "who": "Lustig",
+   "text": "[delighted] Oh. Oh, that is good."
+  },
+  {
+   "who": "N",
+   "text": "[serious] It sounds crazy now. But the tower was only built to stand for twenty years."
+  },
+  {
+   "who": "N",
+   "text": "[amused] So Victor printed some fake government letters, and invited a few scrap metal dealers to a very expensive hotel."
+  },
+  {
+   "who": "Lustig",
+   "text": "[serious] Gentlemen. What I tell you now is a state secret."
+  },
+  {
+   "who": "Lustig",
+   "text": "[dramatic] France is selling the Eiffel Tower. For scrap."
+  },
+  {
+   "who": "Dealer",
+   "text": "[gasps] The whole tower?"
+  },
+  {
+   "who": "Lustig",
+   "text": "[calm] Seven thousand tons. The stairs are included."
+  },
+  {
+   "who": "N",
+   "text": "[playful] He drove them there in a limousine and let them look up."
+  },
+  {
+   "who": "N",
+   "text": "[quietly] But Victor was not watching the tower. He was watching the men."
+  },
+  {
+   "who": "N",
+   "text": "[warm] One of them was called André Poisson. He was nervous, and he badly wanted to be important."
+  },
+  {
+   "who": "Poisson",
+   "text": "[worried] Why is it so secret? Why must it be so fast?"
+  },
+  {
+   "who": "N",
+   "text": "[amused] Good questions. So Victor did something brilliant. He asked for a bribe."
+  },
+  {
+   "who": "Lustig",
+   "text": "[sighing] Monsieur, a public servant earns so little..."
+  },
+  {
+   "who": "Poisson",
+   "text": "[laughing with relief] Ah! You are corrupt! So you are a real official!"
+  },
+  {
+   "who": "N",
+   "text": "[deadpan] Poisson paid for the tower. Then he paid the bribe, too."
+  },
+  {
+   "who": "N",
+   "text": "[playful] Victor ran to Austria. Every morning he checked the newspapers. Nothing."
+  },
+  {
+   "who": "Poisson",
+   "text": "[sobbing] I bought... the Eiffel Tower."
+  },
+  {
+   "who": "N",
+   "text": "[gentle] Poor Poisson was too embarrassed to tell the police."
+  },
+  {
+   "who": "Lustig",
+   "text": "[laughing] Then it is still for sale!"
+  },
+  {
+   "who": "N",
+   "text": "[amused] So he went back. New dealers, same tower. This time, somebody called the police."
+  },
+  {
+   "who": "Lustig",
+   "text": "[panicking] Time to see America!"
+  },
+  {
+   "who": "N",
+   "text": "[tense] In Chicago, he found the most dangerous customer in the world. Al Capone."
+  },
+  {
+   "who": "Lustig",
+   "text": "[smooth] Give me fifty thousand dollars. In two months, I will double it."
+  },
+  {
+   "who": "Capone",
+   "text": "[threatening] And if you don't?"
+  },
+  {
+   "who": "N",
+   "text": "[deadpan] Victor locked the money in a box, and did absolutely nothing for two months."
+  },
+  {
+   "who": "Lustig",
+   "text": "[sad] Mr. Capone, my plan failed. Here is every dollar."
+  },
+  {
+   "who": "Capone",
+   "text": "[surprised] An honest man? Here. Take five thousand."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] Five thousand was the plan."
+  },
+  {
+   "who": "N",
+   "text": "[playful] He even sold the money box to a Texas sheriff. The sheriff was pissed, and followed him all the way to Chicago."
+  },
+  {
+   "who": "Sheriff",
+   "text": "[shouting angrily] This crappy box is broken!"
+  },
+  {
+   "who": "Lustig",
+   "text": "[calm] Broken? Sheriff, you are using it wrong. Here, take your money back."
+  },
+  {
+   "who": "N",
+   "text": "[laughing] The money he gave back was fake."
+  },
+  {
+   "who": "N",
+   "text": "[serious] And fake money is what finished him. He made so much of it that the Secret Service came. In nineteen thirty-five, they locked him up in New York."
+  },
+  {
+   "who": "N",
+   "text": "[amused] The day before his trial, he tied his bedsheets together, and climbed out of the window."
+  },
+  {
+   "who": "Woman",
+   "text": "[confused] Is that man cleaning the windows?"
+  },
+  {
+   "who": "Lustig",
+   "text": "[cheerful] Yes, madame! Lovely day!"
+  },
+  {
+   "who": "N",
+   "text": "[deadpan] They found him in Pittsburgh, twenty-seven days later."
+  },
+  {
+   "who": "Lustig",
+   "text": "[sighing] Well, boys. Here I am."
+  },
+  {
+   "who": "N",
+   "text": "[serious] Twenty years. Alcatraz. He died in nineteen forty-seven."
+  },
+  {
+   "who": "N",
+   "text": "[amused] On his death certificate, somebody had to write his job. They wrote: apprentice salesman."
+  },
+  {
+   "who": "Lustig",
+   "text": "[offended] Apprentice?"
+  },
+  {
+   "who": "N",
+   "text": "[quietly] One last thing. Most of the tower story comes from one book. It was printed in nineteen sixty-one, long after he died."
+  },
+  {
+   "who": "N",
+   "text": "[curious] And nobody has found good proof that Monsieur Poisson ever existed."
+  },
+  {
+   "who": "N",
+   "text": "[amused] So maybe Victor never sold the tower at all. Maybe he sold us the story."
+  },
+  {
+   "who": "Lustig",
+   "text": "[charming] Would you like to buy it?"
+  },
+  {
+   "who": "N",
+   "text": "[friendly] Would you have fallen for it? Be honest. Tell us in the comments."
+  }
+ ],
+ "parts": [
+  20,
+  20,
+  22
+ ]
+}
