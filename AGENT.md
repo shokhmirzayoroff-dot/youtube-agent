@@ -41,6 +41,8 @@ were replaced on 2026-12-24). Do not write children's scripts for this channel a
 
 ## ElevenLabs: always ask first
 
+User, 2026-12-30: ElevenLabs only with their permission, otherwise always the free voices; and when it is allowed, take ONE variant only, never two.
+
 User's rule since 2026-12-24: before any ElevenLabs generation (speech, sound effects, music, images, video) ask the user and say how many
 credits it will cost (`estimate_only`). Generate only after a yes. The daily cartoons and the Friday films use free voices and need none.
 
