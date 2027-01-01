@@ -12,8 +12,8 @@ Roblox or Minecraft name, logo or characters, in the picture, title, tags or des
 | `uz-01-afandi-2026-yilda` | Qiziqarli Dunyo | approved; uploaded as https://www.youtube.com/watch?v=8KsnmeVrrlw, public from 2026-12-24 20:00 Tashkent; cover set after the channel was verified by phone |
 | `en-01-worst-race-ever-run` | English channel | approved; uploaded as https://www.youtube.com/watch?v=DHWzx0nzVXE, public from 2026-12-24 20:00 Tashkent; cover set |
 | `uz-hit-the-books-3d` (vertical Short, 59 s, Blender remake of the 2D special of 2026-12-26) | Qiziqarli Dunyo | approved 2026-12-27; uploaded as https://youtube.com/shorts/ts_ZmQplOuY, public from 2026-12-27 20:00 Tashkent; do not upload it again |
-| Uzbek 2: the small wedding that grew to 500 guests | Qiziqarli Dunyo | next: Friday 2027-01-01 |
-| English 2: Victor Lustig, the man who sold the Eiffel Tower | English channel | next: Friday 2027-01-01; check the facts first |
+| `uz-02-kichkina-toy` (block style, 4:32): the small wedding that grew to 500 guests | Qiziqarli Dunyo | uploaded as https://www.youtube.com/watch?v=nHs5-cRy6_o, public from 2027-01-01 20:00 Tashkent; cover set; do not upload it again |
+| `en-02-eiffel-tower` (block style, 3:56): Victor Lustig, the man who sold the Eiffel Tower | English channel | uploaded as https://www.youtube.com/watch?v=5nZqDa-kEIE, public from 2027-01-01 20:00 Tashkent; cover set; do not upload it again |
 
 - `<name>.md` = script, `<name>.json` = title, description, tags, cover; `thumbs/` = covers; `storyboard/` = storyboards.
 - `src/afandi`, `src/marathon` = sets, scenes, cameras, overlays, music and sound scripts. They build on the

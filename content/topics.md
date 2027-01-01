@@ -106,3 +106,5 @@ One line per published video. The weekly agent reads this before choosing topics
 | 2027-03-25 | Nima eksang, shuni o'rasan: bu maqol nimani anglatadi? 📜 | Your Voice Does Not Sound Like You Think 🎙️ |
 | 2027-03-26 | Flamingo pushti bo'lib tug'ilmaydi! 🦩 | This Animal Goes to the Toilet Once a Week 🦥 |
 | 2027-03-27 | Butterflies in my stomach — inglizcha ibora 🦋 Ingliz tili 1 daqiqada | Dull, Boring and Bland Are Real Places. And Friends. 😐 |
+
+Friday films (never repeat): Afandi in 2026 · the 1904 Olympic marathon · the small wedding with 500 guests · Victor Lustig and the Eiffel Tower
